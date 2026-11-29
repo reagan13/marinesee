@@ -1,0 +1,122 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Phase 2 Run Record (phase-scoped, D-012; no test metrics)",
+  "type": "object",
+  "required": [
+    "schema_version", "experiment_id", "condition_id", "phase", "owner", "date",
+    "recorded_at", "started_at", "finished_at", "run_id", "commit", "data_root",
+    "manifest_sha256", "split_fingerprint", "seed", "feature_version", "feature_length",
+    "test_access_decision", "config", "changed_factor", "control_id", "command",
+    "environment", "counts", "real_vs_treated_train_counts", "validation_metrics",
+    "train_metrics", "confusion_matrix_val", "test_access", "runtime", "artifacts",
+    "known_limitations", "acceptance_status", "recommended_next_action"
+  ],
+  "not": {
+    "anyOf": [
+      {"required": ["test_metrics"]},
+      {"required": ["test_accuracy"]},
+      {"required": ["test_report"]},
+      {"required": ["confusion_matrix_test"]}
+    ]
+  },
+  "properties": {
+    "schema_version": {"type": "string"},
+    "experiment_id": {"type": "string"},
+    "condition_id": {"type": "string"},
+    "phase": {"type": "string", "const": "phase-02-imbalance"},
+    "owner": {"type": "string", "const": "Agent 2"},
+    "date": {"type": "string"},
+    "recorded_at": {"type": "string"},
+    "started_at": {"type": "string"},
+    "finished_at": {"type": "string"},
+    "run_id": {"type": "string"},
+    "commit": {"type": "string"},
+    "data_root": {"type": "string"},
+    "manifest_sha256": {"type": "string"},
+    "split_fingerprint": {"type": "string"},
+    "seed": {"type": "integer"},
+    "feature_version": {"type": "string", "const": "v3"},
+    "feature_length": {"type": "integer", "const": 156},
+    "test_access_decision": {"type": "string"},
+    "config": {
+      "type": "object",
+      "required": ["best_params", "max_per_class", "variant", "image_size", "tuning_metric", "augment", "imbalance_treatment"],
+      "properties": {
+        "best_params": {
+          "type": "object",
+          "required": ["kernel", "C", "gamma"],
+          "properties": {
+            "kernel": {"type": "string"},
+            "C": {"type": "number"},
+            "gamma": {"type": ["number", "string", "null"]}
+          }
+        },
+        "max_per_class": {"type": "integer"},
+        "variant": {"type": "string"},
+        "image_size": {"type": "integer"},
+        "tuning_metric": {"type": "string"},
+        "augment": {"type": "object"},
+        "imbalance_treatment": {"type": "object"}
+      }
+    },
+    "changed_factor": {"type": "string"},
+    "control_id": {"type": "string"},
+    "command": {"type": "string"},
+    "environment": {
+      "type": "object",
+      "required": ["python", "platform", "numpy", "sklearn", "skimage", "scipy", "PIL", "joblib", "tqdm"]
+    },
+    "counts": {
+      "type": "object",
+      "required": ["listed", "kept_after_dedup", "duplicates_dropped", "after_cap", "train", "val", "test"]
+    },
+    "real_vs_treated_train_counts": {
+      "type": "object",
+      "required": ["real", "base_augmented", "extra", "treated_total", "treated_by_class"]
+    },
+    "validation_metrics": {"$ref": "#/$defs/metrics"},
+    "train_metrics": {"$ref": "#/$defs/metrics"},
+    "confusion_matrix_val": {"type": "array"},
+    "test_access": {
+      "type": "object",
+      "required": ["accessed", "decision", "note"],
+      "properties": {
+        "accessed": {"const": false},
+        "decision": {"type": "string"},
+        "note": {"type": "string"}
+      }
+    },
+    "runtime": {
+      "type": "object",
+      "required": ["fit_seconds", "elapsed_seconds"],
+      "properties": {
+        "fit_seconds": {"type": "number"},
+        "elapsed_seconds": {"type": "number"}
+      }
+    },
+    "artifacts": {
+      "type": "object",
+      "required": ["model", "metrics", "run_record", "val_confusion_matrix"]
+    },
+    "known_limitations": {"type": "array", "items": {"type": "string"}},
+    "acceptance_status": {"type": "string"},
+    "recommended_next_action": {"type": "string"}
+  },
+  "$defs": {
+    "metrics": {
+      "type": "object",
+      "required": ["accuracy", "macro_f1", "per_class"],
+      "properties": {
+        "accuracy": {"type": "number"},
+        "macro_f1": {"type": "number"},
+        "per_class": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "required": ["precision", "recall", "f1", "support"]
+          }
+        }
+      }
+    }
+  }
+}

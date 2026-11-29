@@ -1,0 +1,920 @@
+{
+  "flags": [
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:28784598",
+      "oof_confidence": 0.000426,
+      "oof_margin": -0.778395,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/28784598_4_inat.jpg",
+      "working_label": "Halodule pinifolia"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:340711278",
+      "oof_confidence": 0.012074,
+      "oof_margin": -0.755041,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Syringodium isoetifolium dataset (all)/inaturalist/340711278_2_inat.jpg",
+      "working_label": "Syringodium isoetifolium"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:133704230",
+      "oof_confidence": 0.036709,
+      "oof_margin": -0.738281,
+      "oof_prediction": "Halodule pinifolia",
+      "path": "assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/133704230_1_inat.jpg",
+      "working_label": "Halophila ovalis"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:27458160",
+      "oof_confidence": 0.001174,
+      "oof_margin": -0.735255,
+      "oof_prediction": "Enhalus acoroides",
+      "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/27458160_8_inat.jpg",
+      "working_label": "Halodule uninervis"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:330855663",
+      "oof_confidence": 0.001172,
+      "oof_margin": -0.732967,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Syringodium isoetifolium dataset (all)/inaturalist/330855663_1_inat.jpg",
+      "working_label": "Syringodium isoetifolium"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:110679443",
+      "oof_confidence": 0.000421,
+      "oof_margin": -0.730581,
+      "oof_prediction": "Cymodocea rotundata",
+      "path": "assets/species/Seagrass/Syringodium isoetifolium dataset (all)/inaturalist/110679443_9_inat.jpeg",
+      "working_label": "Syringodium isoetifolium"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:169147806",
+      "oof_confidence": 0.038068,
+      "oof_margin": -0.728224,
+      "oof_prediction": "Cymodocea rotundata",
+      "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/169147806_1_inat.jpeg",
+      "working_label": "Enhalus acoroides"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:33633071",
+      "oof_confidence": 0.01281,
+      "oof_margin": -0.728197,
+      "oof_prediction": "Halodule uninervis",
+      "path": "assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/33633071_5_inat.jpg",
+      "working_label": "Halophila ovalis"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:214300933",
+      "oof_confidence": 0.012961,
+      "oof_margin": -0.727698,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/214300933_1_inat.jpeg",
+      "working_label": "Halodule uninervis"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:324321796",
+      "oof_confidence": 0.003765,
+      "oof_margin": -0.726282,
+      "oof_prediction": "Enhalus acoroides",
+      "path": "assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/324321796_2_inat.jpg",
+      "working_label": "Thalassia hemprichii"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:190104357",
+      "oof_confidence": 0.00038,
+      "oof_margin": -0.717458,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Cymodocea serrulata dataset (all)/inaturalist/190104357_3_inat.jpeg",
+      "working_label": "Cymodocea serrulata"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:328174196",
+      "oof_confidence": 0.035953,
+      "oof_margin": -0.715394,
+      "oof_prediction": "Enhalus acoroides",
+      "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/328174196_2_inat.jpg",
+      "working_label": "Halodule uninervis"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:143346770",
+      "oof_confidence": 0.034715,
+      "oof_margin": -0.714086,
+      "oof_prediction": "Cymodocea rotundata",
+      "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/143346770_8_inat.jpeg",
+      "working_label": "Enhalus acoroides"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:71567467",
+      "oof_confidence": 0.031523,
+      "oof_margin": -0.713949,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/71567467_1_inat.jpeg",
+      "working_label": "Halophila ovalis"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:169147806",
+      "oof_confidence": 0.034998,
+      "oof_margin": -0.713124,
+      "oof_prediction": "Halophila ovalis",
+      "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/169147806_4_inat.jpeg",
+      "working_label": "Enhalus acoroides"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:36160818",
+      "oof_confidence": 0.003308,
+      "oof_margin": -0.710325,
+      "oof_prediction": "Enhalus acoroides",
+      "path": "assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/36160818_2_inat.jpg",
+      "working_label": "Thalassia hemprichii"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:252234971",
+      "oof_confidence": 0.003118,
+      "oof_margin": -0.709788,
+      "oof_prediction": "Halodule uninervis",
+      "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/252234971_2_inat.jpeg",
+      "working_label": "Enhalus acoroides"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:342894988",
+      "oof_confidence": 0.000376,
+      "oof_margin": -0.707667,
+      "oof_prediction": "Cymodocea rotundata",
+      "path": "assets/species/Seagrass/Syringodium isoetifolium dataset (all)/inaturalist/342894988_1_inat.jpg",
+      "working_label": "Syringodium isoetifolium"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:252194052",
+      "oof_confidence": 0.035193,
+      "oof_margin": -0.70681,
+      "oof_prediction": "Halodule pinifolia",
+      "path": "assets/species/Seagrass/Syringodium isoetifolium dataset (all)/inaturalist/252194052_3_inat.jpeg",
+      "working_label": "Syringodium isoetifolium"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:337135661",
+      "oof_confidence": 0.000999,
+      "oof_margin": -0.706617,
+      "oof_prediction": "Halophila ovalis",
+      "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/337135661_1_inat.jpg",
+      "working_label": "Halodule uninervis"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:272548178",
+      "oof_confidence": 0.009145,
+      "oof_margin": -0.706541,
+      "oof_prediction": "Halophila ovalis",
+      "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/272548178_1_inat.jpg",
+      "working_label": "Enhalus acoroides"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:39784288",
+      "oof_confidence": 0.001014,
+      "oof_margin": -0.706054,
+      "oof_prediction": "Enhalus acoroides",
+      "path": "assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/39784288_3_inat.jpeg",
+      "working_label": "Halophila ovalis"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:188880816",
+      "oof_confidence": 0.003024,
+      "oof_margin": -0.704122,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/188880816_1_inat.jpeg",
+      "working_label": "Halodule uninervis"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:325451878",
+      "oof_confidence": 0.00108,
+      "oof_margin": -0.703607,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/325451878_2_inat.jpg",
+      "working_label": "Halodule uninervis"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:307697860",
+      "oof_confidence": 0.000404,
+      "oof_margin": -0.702633,
+      "oof_prediction": "Cymodocea rotundata",
+      "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/307697860_1_inat.jpg",
+      "working_label": "Halodule uninervis"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:197476125",
+      "oof_confidence": 0.035311,
+      "oof_margin": -0.702423,
+      "oof_prediction": "Halodule uninervis",
+      "path": "assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/197476125_1_inat.jpeg",
+      "working_label": "Cymodocea rotundata"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:111311525",
+      "oof_confidence": 0.000389,
+      "oof_margin": -0.701727,
+      "oof_prediction": "Halophila ovalis",
+      "path": "assets/species/Seagrass/Cymodocea serrulata dataset (all)/inaturalist/111311525_9_inat.jpeg",
+      "working_label": "Cymodocea serrulata"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:257226958",
+      "oof_confidence": 0.001085,
+      "oof_margin": -0.701714,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Cymodocea serrulata dataset (all)/inaturalist/257226958_1_inat.png",
+      "working_label": "Cymodocea serrulata"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:174647492",
+      "oof_confidence": 0.034661,
+      "oof_margin": -0.701231,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/174647492_5_inat.jpeg",
+      "working_label": "Halophila ovalis"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:100367447",
+      "oof_confidence": 0.035148,
+      "oof_margin": -0.699767,
+      "oof_prediction": "Syringodium isoetifolium",
+      "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/100367447_3_inat.jpeg",
+      "working_label": "Halodule uninervis"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:106888077",
+      "oof_confidence": 0.011474,
+      "oof_margin": -0.699036,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/106888077_1_inat.jpg",
+      "working_label": "Enhalus acoroides"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:320747357",
+      "oof_confidence": 0.034047,
+      "oof_margin": -0.697765,
+      "oof_prediction": "Cymodocea serrulata",
+      "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/320747357_1_inat.jpg",
+      "working_label": "Halodule uninervis"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:14350115",
+      "oof_confidence": 0.034326,
+      "oof_margin": -0.697686,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Syringodium isoetifolium dataset (all)/inaturalist/14350115_1_inat.jpg",
+      "working_label": "Syringodium isoetifolium"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:144013765",
+      "oof_confidence": 0.035825,
+      "oof_margin": -0.696244,
+      "oof_prediction": "Halodule uninervis",
+      "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/144013765_2_inat.jpeg",
+      "working_label": "Enhalus acoroides"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:111311525",
+      "oof_confidence": 0.003797,
+      "oof_margin": -0.695218,
+      "oof_prediction": "Enhalus acoroides",
+      "path": "assets/species/Seagrass/Cymodocea serrulata dataset (all)/inaturalist/111311525_1_inat.jpeg",
+      "working_label": "Cymodocea serrulata"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:96337836",
+      "oof_confidence": 0.035676,
+      "oof_margin": -0.69412,
+      "oof_prediction": "Halophila ovalis",
+      "path": "assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/96337836_9_inat.jpg",
+      "working_label": "Thalassia hemprichii"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:1034866",
+      "oof_confidence": 0.0116,
+      "oof_margin": -0.691072,
+      "oof_prediction": "Cymodocea rotundata",
+      "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/1034866_1_inat.jpg",
+      "working_label": "Halodule uninervis"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:367381032",
+      "oof_confidence": 0.002926,
+      "oof_margin": -0.677648,
+      "oof_prediction": "Halophila ovalis",
+      "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/367381032_8_inat.jpg",
+      "working_label": "Halodule uninervis"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:337135661",
+      "oof_confidence": 0.001013,
+      "oof_margin": -0.675747,
+      "oof_prediction": "Syringodium isoetifolium",
+      "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/337135661_7_inat.jpg",
+      "working_label": "Halodule uninervis"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:148109306",
+      "oof_confidence": 0.000355,
+      "oof_margin": -0.673436,
+      "oof_prediction": "Syringodium isoetifolium",
+      "path": "assets/species/Seagrass/Cymodocea serrulata dataset (all)/inaturalist/148109306_1_inat.jpg",
+      "working_label": "Cymodocea serrulata"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:326891855",
+      "oof_confidence": 0.008915,
+      "oof_margin": -0.672576,
+      "oof_prediction": "Halophila ovalis",
+      "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/326891855_1_inat.jpg",
+      "working_label": "Enhalus acoroides"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:174647492",
+      "oof_confidence": 0.011189,
+      "oof_margin": -0.670689,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/174647492_6_inat.jpeg",
+      "working_label": "Halophila ovalis"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:315848847",
+      "oof_confidence": 0.09063,
+      "oof_margin": -0.667666,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Syringodium isoetifolium dataset (all)/inaturalist/315848847_1_inat.jpg",
+      "working_label": "Syringodium isoetifolium"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:328615684",
+      "oof_confidence": 0.010842,
+      "oof_margin": -0.666942,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/328615684_3_inat.jpg",
+      "working_label": "Enhalus acoroides"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:196080441",
+      "oof_confidence": 0.000994,
+      "oof_margin": -0.666024,
+      "oof_prediction": "Halodule uninervis",
+      "path": "assets/species/Seagrass/Syringodium isoetifolium dataset (all)/inaturalist/196080441_1_inat.jpg",
+      "working_label": "Syringodium isoetifolium"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:120929227",
+      "oof_confidence": 0.00284,
+      "oof_margin": -0.665212,
+      "oof_prediction": "Halophila ovalis",
+      "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/120929227_1_inat.jpeg",
+      "working_label": "Halodule uninervis"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:196080441",
+      "oof_confidence": 0.002826,
+      "oof_margin": -0.6645,
+      "oof_prediction": "Halodule uninervis",
+      "path": "assets/species/Seagrass/Syringodium isoetifolium dataset (all)/inaturalist/196080441_2_inat.jpg",
+      "working_label": "Syringodium isoetifolium"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:265268299",
+      "oof_confidence": 0.003017,
+      "oof_margin": -0.664363,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/265268299_1_inat.jpeg",
+      "working_label": "Halodule uninervis"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:153905837",
+      "oof_confidence": 0.011976,
+      "oof_margin": -0.664047,
+      "oof_prediction": "Syringodium isoetifolium",
+      "path": "assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/153905837_1_inat.jpeg",
+      "working_label": "Cymodocea rotundata"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:125930350",
+      "oof_confidence": 0.092086,
+      "oof_margin": -0.664017,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/125930350_2_inat.jpg",
+      "working_label": "Halophila ovalis"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:209976765",
+      "oof_confidence": 0.003576,
+      "oof_margin": -0.663441,
+      "oof_prediction": "Enhalus acoroides",
+      "path": "assets/species/Seagrass/Syringodium isoetifolium dataset (all)/inaturalist/209976765_1_inat.jpg",
+      "working_label": "Syringodium isoetifolium"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:120773034",
+      "oof_confidence": 0.002862,
+      "oof_margin": -0.662329,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/120773034_1_inat.jpeg",
+      "working_label": "Halophila ovalis"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:388420356",
+      "oof_confidence": 0.011282,
+      "oof_margin": -0.66012,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/388420356_1_inat.jpg",
+      "working_label": "Cymodocea rotundata"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:341897123",
+      "oof_confidence": 0.000409,
+      "oof_margin": -0.659849,
+      "oof_prediction": "Halodule pinifolia",
+      "path": "assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/341897123_1_inat.jpg",
+      "working_label": "Cymodocea rotundata"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:325972571",
+      "oof_confidence": 0.003727,
+      "oof_margin": -0.659013,
+      "oof_prediction": "Halodule uninervis",
+      "path": "assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/325972571_3_inat.jpg",
+      "working_label": "Halodule pinifolia"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:145554566",
+      "oof_confidence": 0.011004,
+      "oof_margin": -0.658824,
+      "oof_prediction": "Syringodium isoetifolium",
+      "path": "assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/145554566_1_inat.jpeg",
+      "working_label": "Halophila ovalis"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:20544708",
+      "oof_confidence": 0.003628,
+      "oof_margin": -0.656905,
+      "oof_prediction": "Syringodium isoetifolium",
+      "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/20544708_1_inat.jpg",
+      "working_label": "Halodule uninervis"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:377676172",
+      "oof_confidence": 0.101211,
+      "oof_margin": -0.65629,
+      "oof_prediction": "Syringodium isoetifolium",
+      "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/377676172_1_inat.jpg",
+      "working_label": "Halodule uninervis"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:144344560",
+      "oof_confidence": 0.09371,
+      "oof_margin": -0.655046,
+      "oof_prediction": "Halodule uninervis",
+      "path": "assets/species/Seagrass/Cymodocea serrulata dataset (all)/inaturalist/144344560_1_inat.jpeg",
+      "working_label": "Cymodocea serrulata"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:106888067",
+      "oof_confidence": 0.002989,
+      "oof_margin": -0.654887,
+      "oof_prediction": "Halophila ovalis",
+      "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/106888067_1_inat.jpg",
+      "working_label": "Enhalus acoroides"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:122147318",
+      "oof_confidence": 0.029285,
+      "oof_margin": -0.654524,
+      "oof_prediction": "Syringodium isoetifolium",
+      "path": "assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/122147318_1_inat.jpeg",
+      "working_label": "Cymodocea rotundata"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:370598723",
+      "oof_confidence": 0.023562,
+      "oof_margin": -0.654366,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/370598723_1_inat.jpg",
+      "working_label": "Halodule uninervis"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:337135661",
+      "oof_confidence": 0.000978,
+      "oof_margin": -0.651772,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/337135661_6_inat.jpg",
+      "working_label": "Halodule uninervis"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:336230404",
+      "oof_confidence": 0.092041,
+      "oof_margin": -0.651762,
+      "oof_prediction": "Enhalus acoroides",
+      "path": "assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/336230404_1_inat.jpg",
+      "working_label": "Thalassia hemprichii"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:138647533",
+      "oof_confidence": 0.003673,
+      "oof_margin": -0.651691,
+      "oof_prediction": "Halodule uninervis",
+      "path": "assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/138647533_4_inat.jpeg",
+      "working_label": "Halodule pinifolia"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:255187965",
+      "oof_confidence": 0.00347,
+      "oof_margin": -0.651555,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/255187965_1_inat.jpg",
+      "working_label": "Enhalus acoroides"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:390248441",
+      "oof_confidence": 0.000121,
+      "oof_margin": -0.651391,
+      "oof_prediction": "Halophila ovalis",
+      "path": "assets/species/Seagrass/Halophila minor dataset (all)/inaturalist/390248441_2_inat.jpg",
+      "working_label": "Halophila minor"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:273743240",
+      "oof_confidence": 0.001006,
+      "oof_margin": -0.651383,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/273743240_1_inat.jpeg",
+      "working_label": "Cymodocea rotundata"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:20325466",
+      "oof_confidence": 0.096254,
+      "oof_margin": -0.650706,
+      "oof_prediction": "Syringodium isoetifolium",
+      "path": "assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/20325466_1_inat.jpeg",
+      "working_label": "Cymodocea rotundata"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:19727454",
+      "oof_confidence": 0.007232,
+      "oof_margin": -0.650334,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/19727454_1_inat.jpg",
+      "working_label": "Cymodocea rotundata"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:370897944",
+      "oof_confidence": 0.008738,
+      "oof_margin": -0.650308,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/370897944_1_inat.jpg",
+      "working_label": "Halodule uninervis"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:33633152",
+      "oof_confidence": 0.000991,
+      "oof_margin": -0.650303,
+      "oof_prediction": "Halodule uninervis",
+      "path": "assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/33633152_3_inat.jpg",
+      "working_label": "Halodule pinifolia"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:340949973",
+      "oof_confidence": 0.00287,
+      "oof_margin": -0.649774,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/340949973_1_inat.jpg",
+      "working_label": "Cymodocea rotundata"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:19727712",
+      "oof_confidence": 0.000331,
+      "oof_margin": -0.649443,
+      "oof_prediction": "Halophila ovalis",
+      "path": "assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/19727712_1_inat.jpg",
+      "working_label": "Halodule pinifolia"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:391334141",
+      "oof_confidence": 0.00292,
+      "oof_margin": -0.649402,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/391334141_1_inat.jpg",
+      "working_label": "Enhalus acoroides"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:175504193",
+      "oof_confidence": 0.000337,
+      "oof_margin": -0.64907,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/175504193_1_inat.jpg",
+      "working_label": "Cymodocea rotundata"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:66131775",
+      "oof_confidence": 0.02847,
+      "oof_margin": -0.649023,
+      "oof_prediction": "Halodule pinifolia",
+      "path": "assets/species/Seagrass/Syringodium isoetifolium dataset (all)/inaturalist/66131775_2_inat.jpeg",
+      "working_label": "Syringodium isoetifolium"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:190523237",
+      "oof_confidence": 0.029927,
+      "oof_margin": -0.648888,
+      "oof_prediction": "Syringodium isoetifolium",
+      "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/190523237_2_inat.jpg",
+      "working_label": "Halodule uninervis"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:39697431",
+      "oof_confidence": 0.000918,
+      "oof_margin": -0.648778,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Cymodocea serrulata dataset (all)/inaturalist/39697431_1_inat.jpeg",
+      "working_label": "Cymodocea serrulata"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:352410467",
+      "oof_confidence": 0.010127,
+      "oof_margin": -0.648619,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/352410467_1_inat.jpg",
+      "working_label": "Halodule uninervis"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:57307787",
+      "oof_confidence": 0.000351,
+      "oof_margin": -0.648519,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Cymodocea serrulata dataset (all)/inaturalist/57307787_2_inat.jpeg",
+      "working_label": "Cymodocea serrulata"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:16989429",
+      "oof_confidence": 0.000328,
+      "oof_margin": -0.648314,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/16989429_1_inat.jpeg",
+      "working_label": "Halodule pinifolia"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:277618587",
+      "oof_confidence": 0.000324,
+      "oof_margin": -0.648007,
+      "oof_prediction": "Syringodium isoetifolium",
+      "path": "assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/277618587_1_inat.jpeg",
+      "working_label": "Halodule pinifolia"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:367381032",
+      "oof_confidence": 0.000964,
+      "oof_margin": -0.647817,
+      "oof_prediction": "Halophila ovalis",
+      "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/367381032_10_inat.jpg",
+      "working_label": "Halodule uninervis"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:192629049",
+      "oof_confidence": 0.007175,
+      "oof_margin": -0.647757,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Cymodocea serrulata dataset (all)/inaturalist/192629049_1_inat.jpeg",
+      "working_label": "Cymodocea serrulata"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:14350116",
+      "oof_confidence": 0.000958,
+      "oof_margin": -0.647753,
+      "oof_prediction": "Enhalus acoroides",
+      "path": "assets/species/Seagrass/Cymodocea serrulata dataset (all)/inaturalist/14350116_2_inat.jpg",
+      "working_label": "Cymodocea serrulata"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:196737081",
+      "oof_confidence": 0.000354,
+      "oof_margin": -0.647668,
+      "oof_prediction": "Halodule uninervis",
+      "path": "assets/species/Seagrass/Cymodocea serrulata dataset (all)/inaturalist/196737081_1_inat.jpg",
+      "working_label": "Cymodocea serrulata"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:90526052",
+      "oof_confidence": 0.002841,
+      "oof_margin": -0.647491,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Cymodocea serrulata dataset (all)/inaturalist/90526052_1_inat.jpg",
+      "working_label": "Cymodocea serrulata"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:110679443",
+      "oof_confidence": 0.000331,
+      "oof_margin": -0.647273,
+      "oof_prediction": "Halophila ovalis",
+      "path": "assets/species/Seagrass/Syringodium isoetifolium dataset (all)/inaturalist/110679443_13_inat.jpeg",
+      "working_label": "Syringodium isoetifolium"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:16989429",
+      "oof_confidence": 0.000341,
+      "oof_margin": -0.647133,
+      "oof_prediction": "Halophila ovalis",
+      "path": "assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/16989429_2_inat.jpeg",
+      "working_label": "Halodule pinifolia"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:315848847",
+      "oof_confidence": 0.001123,
+      "oof_margin": -0.646896,
+      "oof_prediction": "Enhalus acoroides",
+      "path": "assets/species/Seagrass/Syringodium isoetifolium dataset (all)/inaturalist/315848847_2_inat.jpg",
+      "working_label": "Syringodium isoetifolium"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:41547438",
+      "oof_confidence": 0.007382,
+      "oof_margin": -0.646528,
+      "oof_prediction": "Syringodium isoetifolium",
+      "path": "assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/41547438_1_inat.jpg",
+      "working_label": "Cymodocea rotundata"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:337135661",
+      "oof_confidence": 0.000915,
+      "oof_margin": -0.646465,
+      "oof_prediction": "Halophila ovalis",
+      "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/337135661_2_inat.jpg",
+      "working_label": "Halodule uninervis"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:337135661",
+      "oof_confidence": 0.000953,
+      "oof_margin": -0.646012,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/337135661_4_inat.jpg",
+      "working_label": "Halodule uninervis"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:66131775",
+      "oof_confidence": 0.027882,
+      "oof_margin": -0.645927,
+      "oof_prediction": "Halodule pinifolia",
+      "path": "assets/species/Seagrass/Syringodium isoetifolium dataset (all)/inaturalist/66131775_1_inat.jpeg",
+      "working_label": "Syringodium isoetifolium"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:153722579",
+      "oof_confidence": 0.000345,
+      "oof_margin": -0.64588,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/153722579_1_inat.jpg",
+      "working_label": "Halodule pinifolia"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:194874310",
+      "oof_confidence": 0.009496,
+      "oof_margin": -0.645868,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/194874310_1_inat.jpeg",
+      "working_label": "Halodule uninervis"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:14350111",
+      "oof_confidence": 0.002928,
+      "oof_margin": -0.64586,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/14350111_3_inat.jpg",
+      "working_label": "Halodule uninervis"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:143027089",
+      "oof_confidence": 0.00284,
+      "oof_margin": -0.645848,
+      "oof_prediction": "Thalassia hemprichii",
+      "path": "assets/species/Seagrass/Cymodocea serrulata dataset (all)/inaturalist/143027089_1_inat.jpg",
+      "working_label": "Cymodocea serrulata"
+    },
+    {
+      "flag_method": "cleanlab",
+      "group": "inaturalist:214535274",
+      "oof_confidence": 0.000415,
+      "oof_margin": -0.645791,
+      "oof_prediction": "Halodule uninervis",
+      "path": "assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/214535274_1_inat.jpg",
+      "working_label": "Halodule pinifolia"
+    }
+  ],
+  "summary": {
+    "flagged_photos": 100,
+    "flagged_photos_before_ranking": 1322,
+    "folds": 5,
+    "group_column": "observation group",
+    "method": "cleanlab_top_margin_100",
+    "oof_accuracy": 0.3361179361179361,
+    "oof_macro_f1": 0.19686303037871003,
+    "svm_settings": {
+      "C": 1,
+      "class_weight": "balanced",
+      "gamma": 0.001,
+      "kernel": "rbf"
+    },
+    "training_photos": 2035
+  }
+}

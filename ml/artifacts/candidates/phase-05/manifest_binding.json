@@ -1,0 +1,89 @@
+{
+  "manifest_sha256": "6c073420a9f086e56c3df2e31a9cf8262129ef821135a240f474e32360a3eba8",
+  "split_fingerprint": "54502bc7fa7bac17ad75086fa685477cab1cd1489d36946451ea473f741127cf",
+  "seed": 42,
+  "image_size": 256,
+  "feature_version": "v3",
+  "feature_length": 156,
+  "counts": {
+    "train_real": 1142,
+    "augmented_copies": 525,
+    "train_total": 1667,
+    "val": 245,
+    "test_counted": 245,
+    "test_loaded": 0,
+    "train_real_by_class": {
+      "cymodocea_rotundata": 104,
+      "cymodocea_serrulata": 58,
+      "enhalus_acoroides": 280,
+      "halodule_pinifolia": 53,
+      "halodule_uninervis": 243,
+      "halophila_minor": 16,
+      "halophila_ovalis": 280,
+      "syringodium_isoetifolium": 108
+    },
+    "train_total_by_class": {
+      "cymodocea_rotundata": 200,
+      "cymodocea_serrulata": 200,
+      "enhalus_acoroides": 280,
+      "halodule_pinifolia": 200,
+      "halodule_uninervis": 243,
+      "halophila_minor": 64,
+      "halophila_ovalis": 280,
+      "syringodium_isoetifolium": 200
+    },
+    "val_by_class": {
+      "cymodocea_rotundata": 23,
+      "cymodocea_serrulata": 13,
+      "enhalus_acoroides": 60,
+      "halodule_pinifolia": 11,
+      "halodule_uninervis": 52,
+      "halophila_minor": 3,
+      "halophila_ovalis": 60,
+      "syringodium_isoetifolium": 23
+    },
+    "test_rows_counted": 245,
+    "test_rows_loaded": 0
+  },
+  "provenance": {
+    "manifest": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-01\\split_manifest.json",
+    "phase4_cache": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\features_cache.npz",
+    "phase4_cache_keys": [
+      "a2_kind",
+      "a2_labels",
+      "a2_source",
+      "cache_version",
+      "counts_json",
+      "image_size",
+      "manifest_sha256",
+      "provenance_json",
+      "seed",
+      "split_fingerprint",
+      "train_labels",
+      "train_rel_paths",
+      "val_labels",
+      "val_rel_paths",
+      "x_masked_train_a2",
+      "x_masked_train_real",
+      "x_masked_val",
+      "x_v3_train_a2",
+      "x_v3_train_real",
+      "x_v3_val",
+      "x_v4_train_a2",
+      "x_v4_train_real",
+      "x_v4_val"
+    ],
+    "feature_version": "v3",
+    "augmentation_control": "A2_current",
+    "test_rows_counted": 245,
+    "test_rows_loaded": 0,
+    "train_features_digest": "065614768fe4e599adeb997a02b3d7b8d1246785034340d84341513a7e31df93",
+    "val_features_digest": "e97debd3d697369e155b89ab65079b8883f38504dec728d63aa7530496ed396c"
+  },
+  "phase4_cache": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\features_cache.npz",
+  "test_access": {
+    "accessed": false,
+    "decision": "locked (D-012/D-015)",
+    "note": "Test rows counted from the manifest only; no test image opened, loaded, featurized, or scored."
+  }
+}

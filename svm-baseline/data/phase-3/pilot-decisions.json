@@ -1,0 +1,839 @@
+﻿[
+    {
+        "id":  1,
+        "path":  "assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/98090203_1_inat.jpg",
+        "action":  "crop",
+        "bounds_percent":  [
+                               0.678,
+                               63.8009,
+                               35.2542,
+                               99.5475
+                           ],
+        "reason":  "Lower-left blades crossing at different angles.",
+        "alternate_crops":  [
+                                {
+                                    "bounds_percent":  [
+                                                           26.4407,
+                                                           59.7285,
+                                                           59.322,
+                                                           92.3077
+                                                       ],
+                                    "reason":  "Foreground curved blade and bright midline."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           57.2881,
+                                                           32.5792,
+                                                           91.1864,
+                                                           64.7059
+                                                       ],
+                                    "reason":  "Right-side fan with long overlapping edges."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           25.0847,
+                                                           21.7195,
+                                                           55.2542,
+                                                           50.2262
+                                                       ],
+                                    "reason":  "Separate middle-left band of blades."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           44.4068,
+                                                           51.1312,
+                                                           70.5085,
+                                                           75.1131
+                                                       ],
+                                    "reason":  "Central strap edges beside the dark patch."
+                                }
+                            ]
+    },
+    {
+        "id":  2,
+        "path":  "assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/363339994_1_inat.jpg",
+        "action":  "crop",
+        "bounds_percent":  [
+                               34.2373,
+                               6.0914,
+                               56.2712,
+                               28.934
+                           ],
+        "reason":  "Upper central clump and its narrow blade tips.",
+        "alternate_crops":  [
+                                {
+                                    "bounds_percent":  [
+                                                           55.2542,
+                                                           15.2284,
+                                                           82.7119,
+                                                           42.6396
+                                                       ],
+                                    "reason":  "Upper-right leaves spreading from a separate center."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           28.4746,
+                                                           39.5939,
+                                                           51.5254,
+                                                           66.4975
+                                                       ],
+                                    "reason":  "Mid-left fan of overlapping blades."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           47.1186,
+                                                           46.7005,
+                                                           70.5085,
+                                                           74.1117
+                                                       ],
+                                    "reason":  "Central blades with crossing edges."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           26.1017,
+                                                           71.066,
+                                                           50.8475,
+                                                           96.4467
+                                                       ],
+                                    "reason":  "Lower-left blades and visible bends."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           52.8814,
+                                                           68.0203,
+                                                           76.2712,
+                                                           97.4619
+                                                       ],
+                                    "reason":  "Lower central blades curving across the sand."
+                                }
+                            ]
+    },
+    {
+        "id":  3,
+        "path":  "assets/species/Seagrass/Cymodocea serrulata dataset (all)/inaturalist/90526052_1_inat.jpg",
+        "action":  "crop",
+        "bounds_percent":  [
+                               25.4237,
+                               36.9369,
+                               52.8814,
+                               78.8288
+                           ],
+        "reason":  "Central upright blades with textured surfaces.",
+        "alternate_crops":  [
+                                {
+                                    "bounds_percent":  [
+                                                           35.9322,
+                                                           2.7027,
+                                                           66.7797,
+                                                           39.6396
+                                                       ],
+                                    "reason":  "Upper dark blade and its margin."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           59.661,
+                                                           30.6306,
+                                                           86.1017,
+                                                           69.8198
+                                                       ],
+                                    "reason":  "Right-side curved blade and nearby leaf edge."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           11.8644,
+                                                           63.964,
+                                                           43.0508,
+                                                           93.6937
+                                                       ],
+                                    "reason":  "Lower-left flattened foreground blade."
+                                }
+                            ]
+    },
+    {
+        "id":  4,
+        "path":  "assets/species/Seagrass/Cymodocea serrulata dataset (all)/inaturalist/203595292_1_inat.jpeg",
+        "action":  "crop",
+        "bounds_percent":  [
+                               28.8136,
+                               0.4525,
+                               53.8983,
+                               58.371
+                           ],
+        "reason":  "Left-center long green blade and its edge.",
+        "alternate_crops":  [
+                                {
+                                    "bounds_percent":  [
+                                                           26.4407,
+                                                           46.6063,
+                                                           52.5424,
+                                                           89.1403
+                                                       ],
+                                    "reason":  "Lower-left junction and spreading blades."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           51.5254,
+                                                           9.5023,
+                                                           69.4915,
+                                                           70.5882
+                                                       ],
+                                    "reason":  "Central upright blade from top toward its base."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           69.1525,
+                                                           1.81,
+                                                           85.7627,
+                                                           62.8959
+                                                       ],
+                                    "reason":  "Separate right-hand blade and visible tip."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           50.5085,
+                                                           41.629,
+                                                           74.2373,
+                                                           71.9457
+                                                       ],
+                                    "reason":  "Middle and right blade bases together."
+                                }
+                            ]
+    },
+    {
+        "id":  5,
+        "path":  "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/217491250_1_inat.jpeg",
+        "action":  "crop",
+        "bounds_percent":  [
+                               4.0678,
+                               0.5076,
+                               49.1525,
+                               30.9645
+                           ],
+        "reason":  "Upper reddish blade surface and margin.",
+        "alternate_crops":  [
+                                {
+                                    "bounds_percent":  [
+                                                           44.4068,
+                                                           6.599,
+                                                           69.1525,
+                                                           50.2538
+                                                       ],
+                                    "reason":  "Upper-right blade where it curves downward."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           21.3559,
+                                                           52.2843,
+                                                           54.2373,
+                                                           100
+                                                       ],
+                                    "reason":  "Lower-left diagonal blade surface."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           46.1017,
+                                                           58.8832,
+                                                           67.1186,
+                                                           100
+                                                       ],
+                                    "reason":  "Separate reddish blade below the crossing."
+                                }
+                            ]
+    },
+    {
+        "id":  6,
+        "path":  "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/146280372_1_inat.jpeg",
+        "action":  "crop",
+        "bounds_percent":  [
+                               1.3559,
+                               0.4525,
+                               31.5254,
+                               73.7557
+                           ],
+        "reason":  "Left foreground blade and long visible edge.",
+        "alternate_crops":  [
+                                {
+                                    "bounds_percent":  [
+                                                           29.1525,
+                                                           1.81,
+                                                           55.9322,
+                                                           66.9683
+                                                       ],
+                                    "reason":  "Central green blade running diagonally."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           54.2373,
+                                                           2.7149,
+                                                           86.4407,
+                                                           59.276
+                                                       ],
+                                    "reason":  "Right-hand reddish blade against water."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           33.8983,
+                                                           59.7285,
+                                                           66.1017,
+                                                           100
+                                                       ],
+                                    "reason":  "Lower green blades and their convergence."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           66.1017,
+                                                           64.7059,
+                                                           99.661,
+                                                           100
+                                                       ],
+                                    "reason":  "Lower-right arched blades and color variation."
+                                }
+                            ]
+    },
+    {
+        "id":  7,
+        "path":  "assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/28784598_1_inat.jpg",
+        "action":  "crop",
+        "bounds_percent":  [
+                               11.1864,
+                               10.8597,
+                               44.7458,
+                               45.7014
+                           ],
+        "reason":  "Upper-left branch junction away from the fingertip.",
+        "alternate_crops":  [
+                                {
+                                    "bounds_percent":  [
+                                                           44.7458,
+                                                           2.2624,
+                                                           78.6441,
+                                                           36.1991
+                                                       ],
+                                    "reason":  "Upper-right narrow strands and visible bends."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           61.6949,
+                                                           33.4842,
+                                                           99.322,
+                                                           64.7059
+                                                       ],
+                                    "reason":  "Right-side diagonal blades crossing on sand."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           37.2881,
+                                                           54.2986,
+                                                           69.4915,
+                                                           83.2579
+                                                       ],
+                                    "reason":  "Middle foreground strands above the dark shadow."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           67.1186,
+                                                           66.5158,
+                                                           99.661,
+                                                           98.19
+                                                       ],
+                                    "reason":  "Lower-right strands along the sand and stones."
+                                }
+                            ]
+    },
+    {
+        "id":  8,
+        "path":  "assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/33633152_1_inat.jpg",
+        "action":  "crop",
+        "bounds_percent":  [
+                               18.0723,
+                               2.2523,
+                               72.8916,
+                               34.6847
+                           ],
+        "reason":  "Upper loop and its curved blade edge.",
+        "alternate_crops":  [
+                                {
+                                    "bounds_percent":  [
+                                                           2.4096,
+                                                           27.4775,
+                                                           43.9759,
+                                                           68.9189
+                                                       ],
+                                    "reason":  "Left-center bends and neighboring narrow strand."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           53.6145,
+                                                           24.7748,
+                                                           98.7952,
+                                                           70.7207
+                                                       ],
+                                    "reason":  "Right-hand long blade along the sand."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           31.9277,
+                                                           46.8468,
+                                                           70.4819,
+                                                           94.1441
+                                                       ],
+                                    "reason":  "Lower-center blades and visible forks."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           2.4096,
+                                                           60.8108,
+                                                           36.747,
+                                                           99.5495
+                                                       ],
+                                    "reason":  "Lower-left hooked strands."
+                                }
+                            ]
+    },
+    {
+        "id":  9,
+        "path":  "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/194698231_1_inat.jpeg",
+        "action":  "crop",
+        "bounds_percent":  [
+                               1.0169,
+                               9.9548,
+                               31.1864,
+                               46.6063
+                           ],
+        "reason":  "Upper-left pair of pale narrow blade edges.",
+        "alternate_crops":  [
+                                {
+                                    "bounds_percent":  [
+                                                           33.8983,
+                                                           0.4525,
+                                                           66.1017,
+                                                           39.819
+                                                       ],
+                                    "reason":  "Upper-middle cluster with parallel leaf margins."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           69.1525,
+                                                           4.0724,
+                                                           99.661,
+                                                           41.629
+                                                       ],
+                                    "reason":  "Upper-right spreading blades."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           1.6949,
+                                                           54.2986,
+                                                           36.2712,
+                                                           98.19
+                                                       ],
+                                    "reason":  "Lower-left blades crossing near a dark base."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           35.9322,
+                                                           46.1538,
+                                                           70.1695,
+                                                           78.2805
+                                                       ],
+                                    "reason":  "Center diagonal blade surfaces."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           66.1017,
+                                                           65.6109,
+                                                           99.661,
+                                                           100
+                                                       ],
+                                    "reason":  "Lower-right separate blades and their edges."
+                                }
+                            ]
+    },
+    {
+        "id":  10,
+        "path":  "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/315226015_1_inat.jpg",
+        "action":  "crop",
+        "bounds_percent":  [
+                               9.8305,
+                               44.7964,
+                               43.7288,
+                               72.8507
+                           ],
+        "reason":  "Left branch and narrow curled tip.",
+        "alternate_crops":  [
+                                {
+                                    "bounds_percent":  [
+                                                           34.9153,
+                                                           20.8145,
+                                                           61.0169,
+                                                           52.9412
+                                                       ],
+                                    "reason":  "Upper hooked blade."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           54.9153,
+                                                           18.0995,
+                                                           94.2373,
+                                                           53.3937
+                                                       ],
+                                    "reason":  "Right-hand blade arch and visible tip."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           21.3559,
+                                                           51.1312,
+                                                           58.6441,
+                                                           73.7557
+                                                       ],
+                                    "reason":  "Lower branch and the point where it joins."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           7.4576,
+                                                           20.8145,
+                                                           94.5763,
+                                                           75.5656
+                                                       ],
+                                    "reason":  "Wider specimen view showing the connections."
+                                }
+                            ]
+    },
+    {
+        "id":  11,
+        "path":  "assets/species/Seagrass/Syringodium isoetifolium dataset (all)/inaturalist/143261827_1_inat.jpeg",
+        "action":  "crop",
+        "bounds_percent":  [
+                               13.5593,
+                               4.0724,
+                               42.7119,
+                               37.1041
+                           ],
+        "reason":  "Upper-left thin curved strands.",
+        "alternate_crops":  [
+                                {
+                                    "bounds_percent":  [
+                                                           55.2542,
+                                                           9.0498,
+                                                           85.0847,
+                                                           45.2489
+                                                       ],
+                                    "reason":  "Upper-right separate loosely curved blades."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           8.8136,
+                                                           39.819,
+                                                           38.9831,
+                                                           71.0407
+                                                       ],
+                                    "reason":  "Left-center strands above the sediment."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           41.0169,
+                                                           29.4118,
+                                                           72.5424,
+                                                           63.8009
+                                                       ],
+                                    "reason":  "Central denser bundle with crossing blades."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           28.8136,
+                                                           65.1584,
+                                                           58.3051,
+                                                           98.19
+                                                       ],
+                                    "reason":  "Lower-center blades with visible curves."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           66.1017,
+                                                           59.276,
+                                                           97.9661,
+                                                           96.3801
+                                                       ],
+                                    "reason":  "Lower-right separate group of curved strands."
+                                }
+                            ]
+    },
+    {
+        "id":  12,
+        "path":  "assets/species/Seagrass/Syringodium isoetifolium dataset (all)/inaturalist/305212042_1_inat.jpg",
+        "action":  "crop",
+        "bounds_percent":  [
+                               13.8554,
+                               15.7658,
+                               47.5904,
+                               49.5495
+                           ],
+        "reason":  "Left foreground loops within the lit area.",
+        "alternate_crops":  [
+                                {
+                                    "bounds_percent":  [
+                                                           37.3494,
+                                                           19.8198,
+                                                           67.4699,
+                                                           51.8018
+                                                       ],
+                                    "reason":  "Central set of narrow curves beside the reflection."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           20.4819,
+                                                           48.1982,
+                                                           65.6627,
+                                                           73.4234
+                                                       ],
+                                    "reason":  "Lower center tangle with individual strands visible."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           51.8072,
+                                                           62.6126,
+                                                           86.747,
+                                                           93.6937
+                                                       ],
+                                    "reason":  "Lower-right extended strands on sand."
+                                }
+                            ]
+    },
+    {
+        "id":  13,
+        "path":  "assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/252977740_1_inat.jpeg",
+        "action":  "crop",
+        "bounds_percent":  [
+                               6.7797,
+                               2.2556,
+                               36.2712,
+                               45.8647
+                           ],
+        "reason":  "Upper-left separated leaves and tips.",
+        "alternate_crops":  [
+                                {
+                                    "bounds_percent":  [
+                                                           27.1186,
+                                                           27.8195,
+                                                           54.2373,
+                                                           76.6917
+                                                       ],
+                                    "reason":  "Center-left cluster and curved blade."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           58.3051,
+                                                           32.3308,
+                                                           90.1695,
+                                                           72.9323
+                                                       ],
+                                    "reason":  "Right cluster with visible broad leaf surfaces."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           56.9492,
+                                                           64.6617,
+                                                           81.3559,
+                                                           99.2481
+                                                       ],
+                                    "reason":  "Lower-right separate curved blade and edge."
+                                }
+                            ]
+    },
+    {
+        "id":  14,
+        "path":  "assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/294739913_1_inat.jpg",
+        "action":  "crop",
+        "bounds_percent":  [
+                               4.4068,
+                               9.5023,
+                               36.6102,
+                               47.0588
+                           ],
+        "reason":  "Upper-left cluster and long blade along the edge.",
+        "alternate_crops":  [
+                                {
+                                    "bounds_percent":  [
+                                                           35.2542,
+                                                           4.9774,
+                                                           68.8136,
+                                                           37.1041
+                                                       ],
+                                    "reason":  "Upper-middle blades against the substrate."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           69.8305,
+                                                           9.0498,
+                                                           99.322,
+                                                           50.6787
+                                                       ],
+                                    "reason":  "Upper-right separate spray of narrow blade angles."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           2.0339,
+                                                           52.9412,
+                                                           33.8983,
+                                                           98.19
+                                                       ],
+                                    "reason":  "Lower-left bent blades and visible tips."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           35.5932,
+                                                           41.1765,
+                                                           70.8475,
+                                                           75.1131
+                                                       ],
+                                    "reason":  "Center leaves crossing in different directions."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           56.6102,
+                                                           66.5158,
+                                                           88.4746,
+                                                           98.19
+                                                       ],
+                                    "reason":  "Lower-center to right cluster with distinct leaf margins."
+                                }
+                            ]
+    },
+    {
+        "id":  15,
+        "path":  "assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/262673716_1_inat.jpeg",
+        "action":  "crop",
+        "bounds_percent":  [
+                               35.5422,
+                               1.3514,
+                               69.8795,
+                               42.3423
+                           ],
+        "reason":  "Upper specimen showing blade and pale base.",
+        "alternate_crops":  [
+                                {
+                                    "bounds_percent":  [
+                                                           7.2289,
+                                                           20.2703,
+                                                           51.2048,
+                                                           55.4054
+                                                       ],
+                                    "reason":  "Left specimen showing its curled blade and base."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           54.8193,
+                                                           34.2342,
+                                                           93.3735,
+                                                           81.5315
+                                                       ],
+                                    "reason":  "Right specimen showing curved blade and attached roots."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           18.6747,
+                                                           50.9009,
+                                                           62.0482,
+                                                           81.0811
+                                                       ],
+                                    "reason":  "Lower-left roots and junction."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           50.6024,
+                                                           58.1081,
+                                                           93.3735,
+                                                           86.9369
+                                                       ],
+                                    "reason":  "Closer view of the right specimen roots and pale junction."
+                                }
+                            ]
+    },
+    {
+        "id":  16,
+        "path":  "assets/species/Seagrass/Halophila minor dataset (all)/inaturalist/390248441_1_inat.jpg",
+        "action":  "crop",
+        "bounds_percent":  [
+                               24.7706,
+                               14.0187,
+                               61.0092,
+                               41.1215
+                           ],
+        "reason":  "Upper leaf with pale midrib.",
+        "alternate_crops":  [
+                                {
+                                    "bounds_percent":  [
+                                                           43.578,
+                                                           40.6542,
+                                                           73.3945,
+                                                           59.3458
+                                                       ],
+                                    "reason":  "Separate narrow leaf crossing the center."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           34.8624,
+                                                           49.0654,
+                                                           66.9725,
+                                                           79.9065
+                                                       ],
+                                    "reason":  "Lower oval leaf and visible vein pattern."
+                                }
+                            ]
+    },
+    {
+        "id":  17,
+        "path":  "assets/species/Seagrass/Halophila minor dataset (all)/inaturalist/218805683_1_inat.jpeg",
+        "action":  "crop",
+        "bounds_percent":  [
+                               32.243,
+                               23.8318,
+                               62.6168,
+                               73.8318
+                           ],
+        "reason":  "Central upright leaf with an intact outline and visible veins.",
+        "alternate_crops":  [
+                                {
+                                    "bounds_percent":  [
+                                                           21.028,
+                                                           68.6916,
+                                                           85.0467,
+                                                           100
+                                                       ],
+                                    "reason":  "Separate lower leaf with lateral veins visible along its edge."
+                                }
+                            ]
+    },
+    {
+        "id":  18,
+        "path":  "assets/species/Seagrass/Halophila minor dataset (all)/inaturalist/138296021_1_inat.jpg",
+        "action":  "crop",
+        "bounds_percent":  [
+                               38.9474,
+                               31.7757,
+                               72.6316,
+                               51.4019
+                           ],
+        "reason":  "Both small blades in context on the sand.",
+        "alternate_crops":  [
+                                {
+                                    "bounds_percent":  [
+                                                           39.6491,
+                                                           33.1776,
+                                                           55.7895,
+                                                           48.5981
+                                                       ],
+                                    "reason":  "Left blade and its oval outline."
+                                },
+                                {
+                                    "bounds_percent":  [
+                                                           55.0877,
+                                                           32.243,
+                                                           72.6316,
+                                                           49.0654
+                                                       ],
+                                    "reason":  "Separate right blade and its curved tip."
+                                }
+                            ]
+    }
+]

@@ -1,0 +1,97 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.ipynb_checkpoints/
+
+# ML data and bulky artifacts
+data/raw/
+data/processed/
+data/images/
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.heic
+# Bundled UI photos (not the training dataset).
+!app/assets/images/
+!app/assets/images/**/*.jpg
+!app/assets/images/**/*.jpeg
+!app/assets/images/**/*.png
+# keep docs/source and small assets; ignore dumps
+assets/models-3d/_cycle_tmp/
+assets/models-3d/_probe/
+assets/models-3d/_source/
+*.blend1
+*.raw
+ml/artifacts/**/*.joblib
+!ml/artifacts/v1/svm_seagrass_v1.joblib
+ml/artifacts/**/*.pkl
+ml/artifacts/**/*.onnx
+ml/artifacts/**/*.pt
+ml/artifacts/**/*.h5
+
+# Local training data and generated APKs are never committed
+/resnet/data/
+/resnet/local-training/
+/svm-baseline/consolidated-originals/
+/app/android-apk/
+
+# Android / Flutter (when app/ is generated)
+app/.gradle/
+app/.idea/
+app/local.properties
+app/**/build/
+app/**/captures/
+*.apk
+*.aab
+*.iml
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# OS / editors
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Local stale/context scratch
+docs/_stale/
+/output/MarineSee-Student-Handoff/
+
+# Large binaries and media live on Google Drive, never in git
+*.mp4
+*.mov
+*.avi
+*.webm
+*.wav
+*.mp3
+*.ogg
+*.flac
+*.m4a
+*.glb
+*.gltf
+*.blend
+*.fbx
+*.obj
+*.onnx
+*.pt
+*.pth
+*.h5
+*.joblib
+*.pkl
+*.npz
+*.pdf
+*.docx
+*.zip
+/svm-baseline/data/readiness/proposed-dataset-manifest.json
+/svm-baseline/data/audit/images/crop-metrics-raw.json
+/svm-baseline/data/audit/images/original-metrics-raw.json
+/svm-baseline/incoming-only/test-features.jsonl

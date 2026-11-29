@@ -1,0 +1,243 @@
+{
+  "schema_version": "phase3-1.0",
+  "phase": "phase-03-augmentation",
+  "owner": "Agent 3",
+  "seed": 42,
+  "commit": "4189a49a41b99ce345230cfa720020f7aa4654d8",
+  "manifest_sha256": "6c073420a9f086e56c3df2e31a9cf8262129ef821135a240f474e32360a3eba8",
+  "split_fingerprint": "54502bc7fa7bac17ad75086fa685477cab1cd1489d36946451ea473f741127cf",
+  "test_rows_counted": 245,
+  "test_rows_loaded": 0,
+  "test_access": {
+    "accessed": false,
+    "decision": "locked (D-012/D-013)"
+  },
+  "decisions_cited": [
+    "D-003",
+    "D-004",
+    "D-008",
+    "D-012",
+    "D-013"
+  ],
+  "feature_source": "phase3_cache",
+  "val_features_digest": "e97debd3d697369e155b89ab65079b8883f38504dec728d63aa7530496ed396c",
+  "hue_stability": {
+    "copies_compared": 50,
+    "max_hue_delta": 0.02380952380952374,
+    "pass": true
+  },
+  "validation_file_hashes": {
+    "checked": 245,
+    "mismatches": [],
+    "pass": true
+  },
+  "checks": {
+    "manifest_hash_match": true,
+    "split_fingerprint_match": true,
+    "order_replay_membership_match": true,
+    "train_counts_match_manifest": true,
+    "val_counts_match_manifest": true,
+    "test_rows_counted_from_manifest": true,
+    "test_rows_loaded_zero": true,
+    "validation_hashes_match_manifest": true,
+    "all_condition_checks_pass": true,
+    "train_only_copies": true,
+    "no_test_key_in_cache": true,
+    "no_test_metric_keys": true,
+    "feature_v3_length_156": true,
+    "same_svm_config": true,
+    "same_validation_matrix": true,
+    "determinism_plans": true,
+    "determinism_features": true,
+    "a2_shared_call_pass": true,
+    "a2_cached_features_sample_match": true,
+    "a2_reproduction_metrics": true,
+    "a2_reproduction_model_arrays": true,
+    "all_6_conditions_run": true,
+    "schemas_valid": true,
+    "negative_schema_test": true,
+    "materiality_threshold_0.005": true,
+    "a4_budget_no_confound": true,
+    "hue_unchanged_numeric": true,
+    "all_pass": true
+  },
+  "all_pass": true,
+  "condition_checks": {
+    "A1_none": {
+      "sources_in_train": true,
+      "labels_match_source": true,
+      "no_source_in_val_or_test": true,
+      "family_membership": true,
+      "no_hue_transform": true,
+      "max_copies_per_photo": true,
+      "copy_budget": true,
+      "requested_vs_achieved": true,
+      "reachability_flags": true,
+      "combined_composition": true,
+      "train_only_arrays": true
+    },
+    "A2_current": {
+      "sources_in_train": true,
+      "labels_match_source": true,
+      "no_source_in_val_or_test": true,
+      "family_membership": true,
+      "no_hue_transform": true,
+      "max_copies_per_photo": true,
+      "copy_budget": true,
+      "requested_vs_achieved": true,
+      "reachability_flags": true,
+      "combined_composition": true,
+      "train_only_arrays": true
+    },
+    "A3_geometric": {
+      "sources_in_train": true,
+      "labels_match_source": true,
+      "no_source_in_val_or_test": true,
+      "family_membership": true,
+      "no_hue_transform": true,
+      "max_copies_per_photo": true,
+      "copy_budget": true,
+      "requested_vs_achieved": true,
+      "reachability_flags": true,
+      "combined_composition": true,
+      "train_only_arrays": true
+    },
+    "A4_photometric": {
+      "sources_in_train": true,
+      "labels_match_source": true,
+      "no_source_in_val_or_test": true,
+      "family_membership": true,
+      "no_hue_transform": true,
+      "max_copies_per_photo": true,
+      "copy_budget": true,
+      "requested_vs_achieved": true,
+      "reachability_flags": true,
+      "combined_composition": true,
+      "train_only_arrays": true
+    },
+    "A5_combined": {
+      "sources_in_train": true,
+      "labels_match_source": true,
+      "no_source_in_val_or_test": true,
+      "family_membership": true,
+      "no_hue_transform": true,
+      "max_copies_per_photo": true,
+      "copy_budget": true,
+      "requested_vs_achieved": true,
+      "reachability_flags": true,
+      "combined_composition": true,
+      "train_only_arrays": true
+    },
+    "A6_targeted": {
+      "sources_in_train": true,
+      "labels_match_source": true,
+      "no_source_in_val_or_test": true,
+      "family_membership": true,
+      "no_hue_transform": true,
+      "max_copies_per_photo": true,
+      "copy_budget": true,
+      "requested_vs_achieved": true,
+      "reachability_flags": true,
+      "combined_composition": true,
+      "train_only_arrays": true
+    }
+  },
+  "schema_results": {
+    "A1_none": {
+      "schema_results": {
+        "run_record": {
+          "valid": true,
+          "errors": [],
+          "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-03\\conditions\\A1_none\\run_record.json"
+        },
+        "metrics": {
+          "valid": true,
+          "errors": [],
+          "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-03\\conditions\\A1_none\\metrics.json"
+        }
+      }
+    },
+    "A2_current": {
+      "schema_results": {
+        "run_record": {
+          "valid": true,
+          "errors": [],
+          "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-03\\conditions\\A2_current\\run_record.json"
+        },
+        "metrics": {
+          "valid": true,
+          "errors": [],
+          "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-03\\conditions\\A2_current\\metrics.json"
+        }
+      }
+    },
+    "A3_geometric": {
+      "schema_results": {
+        "run_record": {
+          "valid": true,
+          "errors": [],
+          "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-03\\conditions\\A3_geometric\\run_record.json"
+        },
+        "metrics": {
+          "valid": true,
+          "errors": [],
+          "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-03\\conditions\\A3_geometric\\metrics.json"
+        }
+      }
+    },
+    "A4_photometric": {
+      "schema_results": {
+        "run_record": {
+          "valid": true,
+          "errors": [],
+          "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-03\\conditions\\A4_photometric\\run_record.json"
+        },
+        "metrics": {
+          "valid": true,
+          "errors": [],
+          "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-03\\conditions\\A4_photometric\\metrics.json"
+        }
+      }
+    },
+    "A5_combined": {
+      "schema_results": {
+        "run_record": {
+          "valid": true,
+          "errors": [],
+          "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-03\\conditions\\A5_combined\\run_record.json"
+        },
+        "metrics": {
+          "valid": true,
+          "errors": [],
+          "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-03\\conditions\\A5_combined\\metrics.json"
+        }
+      }
+    },
+    "A6_targeted": {
+      "schema_results": {
+        "run_record": {
+          "valid": true,
+          "errors": [],
+          "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-03\\conditions\\A6_targeted\\run_record.json"
+        },
+        "metrics": {
+          "valid": true,
+          "errors": [],
+          "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-03\\conditions\\A6_targeted\\metrics.json"
+        }
+      }
+    }
+  },
+  "negative_schema_test": {
+    "valid_record_accepted": true,
+    "test_metrics_rejected": true,
+    "test_access_true_rejected": true,
+    "approved_status_rejected": true,
+    "passed": true
+  },
+  "notes": [
+    "Test rows were counted from the manifest only; no test image was opened.",
+    "Augmentation applies to train rows only; validation and test remain real.",
+    "Ordering replay recovers Phase 1 train order; membership is asserted equal to the manifest."
+  ]
+}

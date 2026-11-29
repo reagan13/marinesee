@@ -1,0 +1,129 @@
+{
+  "baseline_svm_settings": {
+    "C": 1,
+    "class_weight": "balanced",
+    "gamma": 0.001,
+    "kernel": "rbf"
+  },
+  "results": {
+    "group_balanced_full": {
+      "accuracy": 0.24607329842931938,
+      "distinct_training_groups": 1193,
+      "macro_f1": 0.1747628860482634,
+      "per_species_recall": {
+        "Cymodocea rotundata": 0.36,
+        "Cymodocea serrulata": 0.0,
+        "Enhalus acoroides": 0.43956043956043955,
+        "Halodule pinifolia": 0.2857142857142857,
+        "Halodule uninervis": 0.07547169811320754,
+        "Halophila minor": 0.0,
+        "Halophila ovalis": 0.3194444444444444,
+        "Syringodium isoetifolium": 0.15,
+        "Thalassia hemprichii": 0.10227272727272728
+      },
+      "per_species_support": {
+        "Cymodocea rotundata": 25,
+        "Cymodocea serrulata": 9,
+        "Enhalus acoroides": 91,
+        "Halodule pinifolia": 21,
+        "Halodule uninervis": 53,
+        "Halophila minor": 3,
+        "Halophila ovalis": 72,
+        "Syringodium isoetifolium": 20,
+        "Thalassia hemprichii": 88
+      },
+      "sample_weight_max": 9.924559932942163,
+      "sample_weight_min": 0.03675762938126727,
+      "sample_weight_strength": 1.0,
+      "training_rows": 11840,
+      "validation_keys_sha256": "91dbcad49baea70cf99a163b259c5f23804ae4b0dce028a9615eb5b15e1ee112"
+    },
+    "group_balanced_half": {
+      "accuracy": 0.2696335078534031,
+      "distinct_training_groups": 1193,
+      "macro_f1": 0.19320805677598216,
+      "per_species_recall": {
+        "Cymodocea rotundata": 0.28,
+        "Cymodocea serrulata": 0.0,
+        "Enhalus acoroides": 0.38461538461538464,
+        "Halodule pinifolia": 0.2857142857142857,
+        "Halodule uninervis": 0.11320754716981132,
+        "Halophila minor": 0.0,
+        "Halophila ovalis": 0.4166666666666667,
+        "Syringodium isoetifolium": 0.2,
+        "Thalassia hemprichii": 0.17045454545454544
+      },
+      "per_species_support": {
+        "Cymodocea rotundata": 25,
+        "Cymodocea serrulata": 9,
+        "Enhalus acoroides": 91,
+        "Halodule pinifolia": 21,
+        "Halodule uninervis": 53,
+        "Halophila minor": 3,
+        "Halophila ovalis": 72,
+        "Syringodium isoetifolium": 20,
+        "Thalassia hemprichii": 88
+      },
+      "sample_weight_max": 3.445423586118845,
+      "sample_weight_min": 0.20968180203084827,
+      "sample_weight_strength": 0.5,
+      "training_rows": 11840,
+      "validation_keys_sha256": "91dbcad49baea70cf99a163b259c5f23804ae4b0dce028a9615eb5b15e1ee112"
+    },
+    "originals_only_saved_grid17": {
+      "accuracy": 0.3586387434554974,
+      "macro_f1": 0.23745242155543395,
+      "per_species_recall": {
+        "Cymodocea rotundata": 0.12,
+        "Cymodocea serrulata": 0.0,
+        "Enhalus acoroides": 0.2967032967032967,
+        "Halodule pinifolia": 0.2857142857142857,
+        "Halodule uninervis": 0.22641509433962265,
+        "Halophila minor": 0.0,
+        "Halophila ovalis": 0.5,
+        "Syringodium isoetifolium": 0.25,
+        "Thalassia hemprichii": 0.5454545454545454
+      },
+      "per_species_support": {
+        "Cymodocea rotundata": 25,
+        "Cymodocea serrulata": 9,
+        "Enhalus acoroides": 91,
+        "Halodule pinifolia": 21,
+        "Halodule uninervis": 53,
+        "Halophila minor": 3,
+        "Halophila ovalis": 72,
+        "Syringodium isoetifolium": 20,
+        "Thalassia hemprichii": 88
+      }
+    },
+    "originals_plus_crops_saved_grid17": {
+      "accuracy": 0.3036649214659686,
+      "macro_f1": 0.21663550448086932,
+      "per_species_recall": {
+        "Cymodocea rotundata": 0.24,
+        "Cymodocea serrulata": 0.0,
+        "Enhalus acoroides": 0.3076923076923077,
+        "Halodule pinifolia": 0.2857142857142857,
+        "Halodule uninervis": 0.18867924528301888,
+        "Halophila minor": 0.0,
+        "Halophila ovalis": 0.4861111111111111,
+        "Syringodium isoetifolium": 0.2,
+        "Thalassia hemprichii": 0.3068181818181818
+      },
+      "per_species_support": {
+        "Cymodocea rotundata": 25,
+        "Cymodocea serrulata": 9,
+        "Enhalus acoroides": 91,
+        "Halodule pinifolia": 21,
+        "Halodule uninervis": 53,
+        "Halophila minor": 3,
+        "Halophila ovalis": 72,
+        "Syringodium isoetifolium": 20,
+        "Thalassia hemprichii": 88
+      }
+    }
+  },
+  "training_set": "2035 originals plus 9805 approved crops",
+  "validation_photos": 382,
+  "weighting": "inverse frequency of observation group across all training rows; class_weight=balanced retained"
+}

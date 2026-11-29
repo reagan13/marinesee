@@ -1,0 +1,2051 @@
+[
+  {
+    "group": "inaturalist:102223857",
+    "observation_ids": [
+      "102223857"
+    ],
+    "outcome_changed": true,
+    "photos": [
+      {
+        "blur_variance": 5610.721068028693,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.5911146666666667,
+        "largest_plant_fraction": 0.23596378600823045,
+        "model_prediction": "Syringodium isoetifolium",
+        "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/102223857_1_inat.jpg",
+        "plant_fraction": 0.4321037037037037
+      },
+      {
+        "blur_variance": 510.8573230938211,
+        "correct": true,
+        "flags": [],
+        "frame_density_score": 0.5572408888888889,
+        "largest_plant_fraction": 0.18483621399176955,
+        "model_prediction": "Enhalus acoroides",
+        "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/102223857_2_inat.jpg",
+        "plant_fraction": 0.3850567901234568
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Enhalus acoroides"
+  },
+  {
+    "group": "inaturalist:121211274",
+    "observation_ids": [
+      "121211274"
+    ],
+    "outcome_changed": true,
+    "photos": [
+      {
+        "blur_variance": 677.1424368710562,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.3998426666666667,
+        "largest_plant_fraction": 0.06717592592592593,
+        "model_prediction": "Halophila ovalis",
+        "path": "assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/121211274_1_inat.jpeg",
+        "plant_fraction": 0.16644814814814815
+      },
+      {
+        "blur_variance": 621.1911090698732,
+        "correct": true,
+        "flags": [],
+        "frame_density_score": 0.46899066666666667,
+        "largest_plant_fraction": 0.21059814814814815,
+        "model_prediction": "Thalassia hemprichii",
+        "path": "assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/121211274_2_inat.jpeg",
+        "plant_fraction": 0.262487037037037
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Thalassia hemprichii"
+  },
+  {
+    "group": "inaturalist:121832681",
+    "observation_ids": [
+      "121832681"
+    ],
+    "outcome_changed": true,
+    "photos": [
+      {
+        "blur_variance": 259.4983669820439,
+        "correct": false,
+        "flags": [
+          "small_foreground",
+          "background_heavy",
+          "low_plant_density"
+        ],
+        "frame_density_score": 0.2860786666666667,
+        "largest_plant_fraction": 0.0037851851851851853,
+        "model_prediction": "Enhalus acoroides",
+        "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/121832681_1_inat.jpeg",
+        "plant_fraction": 0.008442592592592592
+      },
+      {
+        "blur_variance": 41.08737789814814,
+        "correct": false,
+        "flags": [
+          "small_foreground",
+          "background_heavy",
+          "low_plant_density"
+        ],
+        "frame_density_score": 0.28580000000000005,
+        "largest_plant_fraction": 0.0034555555555555555,
+        "model_prediction": "Enhalus acoroides",
+        "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/121832681_2_inat.jpeg",
+        "plant_fraction": 0.008055555555555555
+      },
+      {
+        "blur_variance": 60.347651792098766,
+        "correct": true,
+        "flags": [
+          "small_foreground",
+          "background_heavy",
+          "low_plant_density"
+        ],
+        "frame_density_score": 0.28056933333333334,
+        "largest_plant_fraction": 0.0005259259259259259,
+        "model_prediction": "Halodule uninervis",
+        "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/121832681_3_inat.jpeg",
+        "plant_fraction": 0.0007907407407407407
+      },
+      {
+        "blur_variance": 422.76909948373117,
+        "correct": true,
+        "flags": [],
+        "frame_density_score": 0.30055733333333334,
+        "largest_plant_fraction": 0.005212962962962963,
+        "model_prediction": "Halodule uninervis",
+        "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/121832681_4_inat.jpeg",
+        "plant_fraction": 0.028551851851851853
+      },
+      {
+        "blur_variance": 405.9271068696297,
+        "correct": true,
+        "flags": [],
+        "frame_density_score": 0.33893333333333336,
+        "largest_plant_fraction": 0.029564814814814815,
+        "model_prediction": "Halodule uninervis",
+        "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/121832681_5_inat.jpeg",
+        "plant_fraction": 0.08185185185185186
+      },
+      {
+        "blur_variance": 650.0920973229596,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.3637866666666667,
+        "largest_plant_fraction": 0.07359074074074073,
+        "model_prediction": "Enhalus acoroides",
+        "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/121832681_6_inat.jpeg",
+        "plant_fraction": 0.11637037037037037
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Halodule uninervis"
+  },
+  {
+    "group": "inaturalist:122274103",
+    "observation_ids": [
+      "122274103"
+    ],
+    "outcome_changed": true,
+    "photos": [
+      {
+        "blur_variance": 261.5589119524879,
+        "correct": true,
+        "flags": [],
+        "frame_density_score": 0.5792855869242199,
+        "largest_plant_fraction": 0.3721396731054978,
+        "model_prediction": "Thalassia hemprichii",
+        "path": "assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/122274103_1_inat.jpeg",
+        "plant_fraction": 0.41567442628363876
+      },
+      {
+        "blur_variance": 257.1815915343666,
+        "correct": true,
+        "flags": [],
+        "frame_density_score": 0.6039263001485884,
+        "largest_plant_fraction": 0.43225028892190853,
+        "model_prediction": "Thalassia hemprichii",
+        "path": "assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/122274103_2_inat.jpeg",
+        "plant_fraction": 0.4498976390952617
+      },
+      {
+        "blur_variance": 2429.0551107239767,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.3418210995542348,
+        "largest_plant_fraction": 0.007866930823840185,
+        "model_prediction": "Halophila ovalis",
+        "path": "assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/122274103_3_inat.jpeg",
+        "plant_fraction": 0.08586263826977052
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Thalassia hemprichii"
+  },
+  {
+    "group": "inaturalist:151109169",
+    "observation_ids": [
+      "151109169"
+    ],
+    "outcome_changed": true,
+    "photos": [
+      {
+        "blur_variance": 514.5632456098494,
+        "correct": true,
+        "flags": [],
+        "frame_density_score": 0.48059022222222225,
+        "largest_plant_fraction": 0.04660576131687243,
+        "model_prediction": "Halophila ovalis",
+        "path": "assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/151109169_1_inat.jpeg",
+        "plant_fraction": 0.27859753086419753
+      },
+      {
+        "blur_variance": 364.2918399054995,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.5273706666666667,
+        "largest_plant_fraction": 0.1459917695473251,
+        "model_prediction": "Thalassia hemprichii",
+        "path": "assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/151109169_2_inat.jpeg",
+        "plant_fraction": 0.34357037037037036
+      },
+      {
+        "blur_variance": 463.6392972249732,
+        "correct": true,
+        "flags": [],
+        "frame_density_score": 0.4387484444444445,
+        "largest_plant_fraction": 0.037392592592592595,
+        "model_prediction": "Halophila ovalis",
+        "path": "assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/151109169_3_inat.jpeg",
+        "plant_fraction": 0.22048395061728396
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Halophila ovalis"
+  },
+  {
+    "group": "inaturalist:151407153",
+    "observation_ids": [
+      "151407153"
+    ],
+    "outcome_changed": true,
+    "photos": [
+      {
+        "blur_variance": 279.4991959703155,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.454924,
+        "largest_plant_fraction": 0.09531481481481481,
+        "model_prediction": "Thalassia hemprichii",
+        "path": "assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/151407153_1_inat.jpeg",
+        "plant_fraction": 0.24295
+      },
+      {
+        "blur_variance": 247.15844259423525,
+        "correct": true,
+        "flags": [],
+        "frame_density_score": 0.463452,
+        "largest_plant_fraction": 0.10039814814814815,
+        "model_prediction": "Halophila ovalis",
+        "path": "assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/151407153_2_inat.jpeg",
+        "plant_fraction": 0.25479444444444443
+      },
+      {
+        "blur_variance": 256.8930572575583,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.49136133333333337,
+        "largest_plant_fraction": 0.1582425925925926,
+        "model_prediction": "Thalassia hemprichii",
+        "path": "assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/151407153_3_inat.jpeg",
+        "plant_fraction": 0.29355740740740743
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Halophila ovalis"
+  },
+  {
+    "group": "inaturalist:161195921",
+    "observation_ids": [
+      "161195921"
+    ],
+    "outcome_changed": true,
+    "photos": [
+      {
+        "blur_variance": 1190.9361151426076,
+        "correct": true,
+        "flags": [],
+        "frame_density_score": 0.9858251851851852,
+        "largest_plant_fraction": 0.9802683127572016,
+        "model_prediction": "Thalassia hemprichii",
+        "path": "assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/161195921_1_inat.jpeg",
+        "plant_fraction": 0.9803127572016461
+      },
+      {
+        "blur_variance": 39.770328982302836,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.7038186666666667,
+        "largest_plant_fraction": 0.5879950617283951,
+        "model_prediction": "Cymodocea rotundata",
+        "path": "assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/161195921_2_inat.jpeg",
+        "plant_fraction": 0.5886370370370371
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Thalassia hemprichii"
+  },
+  {
+    "group": "inaturalist:166528617",
+    "observation_ids": [
+      "166528617"
+    ],
+    "outcome_changed": true,
+    "photos": [
+      {
+        "blur_variance": 290.4773139569969,
+        "correct": true,
+        "flags": [],
+        "frame_density_score": 0.3348181459566075,
+        "largest_plant_fraction": 0.02787420556651326,
+        "model_prediction": "Halophila ovalis",
+        "path": "assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/166528617_1_inat.jpeg",
+        "plant_fraction": 0.07613631382862152
+      },
+      {
+        "blur_variance": 120.83912364320295,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.3009233201581028,
+        "largest_plant_fraction": 0.013662714097496706,
+        "model_prediction": "Thalassia hemprichii",
+        "path": "assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/166528617_2_inat.jpeg",
+        "plant_fraction": 0.029060166886253843
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Halophila ovalis"
+  },
+  {
+    "group": "inaturalist:193558165",
+    "observation_ids": [
+      "193558165"
+    ],
+    "outcome_changed": true,
+    "photos": [
+      {
+        "blur_variance": 87.9288955659226,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.49751912452188696,
+        "largest_plant_fraction": 0.17508898215044624,
+        "model_prediction": "Halophila ovalis",
+        "path": "assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/193558165_1_inat.jpeg",
+        "plant_fraction": 0.30210989516928743
+      },
+      {
+        "blur_variance": 130.15637253118103,
+        "correct": true,
+        "flags": [],
+        "frame_density_score": 0.6371224283305228,
+        "largest_plant_fraction": 0.41131534569983136,
+        "model_prediction": "Thalassia hemprichii",
+        "path": "assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/193558165_2_inat.jpeg",
+        "plant_fraction": 0.49600337268128164
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Thalassia hemprichii"
+  },
+  {
+    "group": "inaturalist:240069999",
+    "observation_ids": [
+      "240069999"
+    ],
+    "outcome_changed": true,
+    "photos": [
+      {
+        "blur_variance": 1945.1760692791845,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.9400521481481482,
+        "largest_plant_fraction": 0.9149925925925926,
+        "model_prediction": "Halodule pinifolia",
+        "path": "assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/240069999_1_inat.jpg",
+        "plant_fraction": 0.9167390946502058
+      },
+      {
+        "blur_variance": 818.5787239721072,
+        "correct": true,
+        "flags": [],
+        "frame_density_score": 0.8801374814814814,
+        "largest_plant_fraction": 0.8178057613168724,
+        "model_prediction": "Thalassia hemprichii",
+        "path": "assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/240069999_2_inat.jpg",
+        "plant_fraction": 0.8335242798353909
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Thalassia hemprichii"
+  },
+  {
+    "group": "inaturalist:249944528",
+    "observation_ids": [
+      "249944528"
+    ],
+    "outcome_changed": true,
+    "photos": [
+      {
+        "blur_variance": 39.3255834626185,
+        "correct": true,
+        "flags": [],
+        "frame_density_score": 1.0,
+        "largest_plant_fraction": 1.0,
+        "model_prediction": "Cymodocea rotundata",
+        "path": "assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/249944528_1_inat.jpeg",
+        "plant_fraction": 1.0
+      },
+      {
+        "blur_variance": 165.6919536988603,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.9994417777777778,
+        "largest_plant_fraction": 0.9992246913580247,
+        "model_prediction": "Enhalus acoroides",
+        "path": "assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/249944528_2_inat.jpeg",
+        "plant_fraction": 0.9992246913580247
+      },
+      {
+        "blur_variance": 59.78997523397585,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.9995140740740741,
+        "largest_plant_fraction": 0.9993251028806585,
+        "model_prediction": "Enhalus acoroides",
+        "path": "assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/249944528_3_inat.jpeg",
+        "plant_fraction": 0.9993251028806585
+      },
+      {
+        "blur_variance": 28.2913988159664,
+        "correct": false,
+        "flags": [
+          "likely_blur"
+        ],
+        "frame_density_score": 0.9961896296296296,
+        "largest_plant_fraction": 0.9947078189300411,
+        "model_prediction": "Enhalus acoroides",
+        "path": "assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/249944528_4_inat.jpeg",
+        "plant_fraction": 0.9947078189300411
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Cymodocea rotundata"
+  },
+  {
+    "group": "inaturalist:297556904",
+    "observation_ids": [
+      "297556904"
+    ],
+    "outcome_changed": true,
+    "photos": [
+      {
+        "blur_variance": 1427.1745381821365,
+        "correct": true,
+        "flags": [],
+        "frame_density_score": 0.3563834808259587,
+        "largest_plant_fraction": 0.024778761061946902,
+        "model_prediction": "Enhalus acoroides",
+        "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/297556904_1_inat.jpg",
+        "plant_fraction": 0.10608816781383153
+      },
+      {
+        "blur_variance": 820.943535957165,
+        "correct": false,
+        "flags": [
+          "small_foreground"
+        ],
+        "frame_density_score": 0.3073557522123894,
+        "largest_plant_fraction": 0.004369059324811537,
+        "model_prediction": "Halophila ovalis",
+        "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/297556904_2_inat.jpg",
+        "plant_fraction": 0.03799410029498525
+      },
+      {
+        "blur_variance": 1086.972499143832,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.32537817109144546,
+        "largest_plant_fraction": 0.006066863323500492,
+        "model_prediction": "Halophila ovalis",
+        "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/297556904_3_inat.jpg",
+        "plant_fraction": 0.06302523762700754
+      },
+      {
+        "blur_variance": 1172.0571393752912,
+        "correct": true,
+        "flags": [],
+        "frame_density_score": 0.3565663716814159,
+        "largest_plant_fraction": 0.01975581776466732,
+        "model_prediction": "Enhalus acoroides",
+        "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/297556904_4_inat.jpg",
+        "plant_fraction": 0.10634218289085545
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Enhalus acoroides"
+  },
+  {
+    "group": "inaturalist:298106134",
+    "observation_ids": [
+      "298106134"
+    ],
+    "outcome_changed": true,
+    "photos": [
+      {
+        "blur_variance": 45.92050030313808,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.31225600000000003,
+        "largest_plant_fraction": 0.031606584362139915,
+        "model_prediction": "Halodule uninervis",
+        "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/298106134_1_inat.jpg",
+        "plant_fraction": 0.0448
+      },
+      {
+        "blur_variance": 21.7247552866941,
+        "correct": true,
+        "flags": [
+          "likely_blur",
+          "small_foreground",
+          "background_heavy",
+          "low_plant_density"
+        ],
+        "frame_density_score": 0.2881232592592593,
+        "largest_plant_fraction": 0.0036213991769547325,
+        "model_prediction": "Enhalus acoroides",
+        "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/298106134_2_inat.jpg",
+        "plant_fraction": 0.01128230452674897
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Enhalus acoroides"
+  },
+  {
+    "group": "inaturalist:321773760",
+    "observation_ids": [
+      "321773760"
+    ],
+    "outcome_changed": true,
+    "photos": [
+      {
+        "blur_variance": 57.555795807630446,
+        "correct": true,
+        "flags": [],
+        "frame_density_score": 0.2954245059288538,
+        "largest_plant_fraction": 0.00541282389108476,
+        "model_prediction": "Cymodocea rotundata",
+        "path": "assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/321773760_1_inat.jpg",
+        "plant_fraction": 0.02142292490118577
+      },
+      {
+        "blur_variance": 1605.491080242362,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.6640600790513834,
+        "largest_plant_fraction": 0.504653052261748,
+        "model_prediction": "Thalassia hemprichii",
+        "path": "assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/321773760_2_inat.jpg",
+        "plant_fraction": 0.5334167764602548
+      },
+      {
+        "blur_variance": 1122.8280853128292,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.3739636363636364,
+        "largest_plant_fraction": 0.06246815985946421,
+        "model_prediction": "Thalassia hemprichii",
+        "path": "assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/321773760_3_inat.jpg",
+        "plant_fraction": 0.1305050505050505
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Cymodocea rotundata"
+  },
+  {
+    "group": "inaturalist:322950827",
+    "observation_ids": [
+      "322950827"
+    ],
+    "outcome_changed": true,
+    "photos": [
+      {
+        "blur_variance": 591.9632681092455,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.7478613333333333,
+        "largest_plant_fraction": 0.6437796296296296,
+        "model_prediction": "Cymodocea serrulata",
+        "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/322950827_1_inat.jpg",
+        "plant_fraction": 0.6498074074074074
+      },
+      {
+        "blur_variance": 445.9646005473122,
+        "correct": true,
+        "flags": [],
+        "frame_density_score": 0.3730085925925926,
+        "largest_plant_fraction": 0.10459423868312757,
+        "model_prediction": "Enhalus acoroides",
+        "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/322950827_2_inat.jpg",
+        "plant_fraction": 0.12917860082304528
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Enhalus acoroides"
+  },
+  {
+    "group": "inaturalist:330854257",
+    "observation_ids": [
+      "330854257"
+    ],
+    "outcome_changed": true,
+    "photos": [
+      {
+        "blur_variance": 643.9523164506766,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.621266962962963,
+        "largest_plant_fraction": 0.16062551440329217,
+        "model_prediction": "Cymodocea serrulata",
+        "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/330854257_1_inat.jpg",
+        "plant_fraction": 0.47398189300411525
+      },
+      {
+        "blur_variance": 332.28087524148145,
+        "correct": true,
+        "flags": [],
+        "frame_density_score": 0.5957997037037037,
+        "largest_plant_fraction": 0.3754189300411523,
+        "model_prediction": "Enhalus acoroides",
+        "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/330854257_2_inat.jpg",
+        "plant_fraction": 0.43861069958847737
+      },
+      {
+        "blur_variance": 418.02955676376166,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.6596693333333333,
+        "largest_plant_fraction": 0.5013876543209876,
+        "model_prediction": "Syringodium isoetifolium",
+        "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/330854257_3_inat.jpg",
+        "plant_fraction": 0.5273185185185185
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Enhalus acoroides"
+  },
+  {
+    "group": "inaturalist:332259986",
+    "observation_ids": [
+      "332259986"
+    ],
+    "outcome_changed": true,
+    "photos": [
+      {
+        "blur_variance": 478.68648383895686,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.30409362962962966,
+        "largest_plant_fraction": 0.010311111111111111,
+        "model_prediction": "Cymodocea rotundata",
+        "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/332259986_1_inat.jpg",
+        "plant_fraction": 0.033463374485596706
+      },
+      {
+        "blur_variance": 25.11085597665717,
+        "correct": true,
+        "flags": [
+          "likely_blur"
+        ],
+        "frame_density_score": 0.29307455621301776,
+        "largest_plant_fraction": 0.010182445759368837,
+        "model_prediction": "Halodule uninervis",
+        "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/332259986_2_inat.jpg",
+        "plant_fraction": 0.018159105851413542
+      },
+      {
+        "blur_variance": 193.41058450362706,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.31486390532544384,
+        "largest_plant_fraction": 0.03798816568047337,
+        "model_prediction": "Enhalus acoroides",
+        "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/332259986_3_inat.jpg",
+        "plant_fraction": 0.04842209072978304
+      },
+      {
+        "blur_variance": 57.016894889926306,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.36387274749721915,
+        "largest_plant_fraction": 0.05869113830181683,
+        "model_prediction": "Thalassia hemprichii",
+        "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/332259986_4_inat.jpg",
+        "plant_fraction": 0.11648992707947102
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Halodule uninervis"
+  },
+  {
+    "group": "inaturalist:33632985",
+    "observation_ids": [
+      "33632985"
+    ],
+    "outcome_changed": true,
+    "photos": [
+      {
+        "blur_variance": 633.4207426360507,
+        "correct": false,
+        "flags": [
+          "small_foreground",
+          "background_heavy",
+          "low_plant_density"
+        ],
+        "frame_density_score": 0.28274133333333334,
+        "largest_plant_fraction": 0.0015983539094650205,
+        "model_prediction": "Enhalus acoroides",
+        "path": "assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/33632985_1_inat.jpg",
+        "plant_fraction": 0.0038074074074074074
+      },
+      {
+        "blur_variance": 1635.3629655981465,
+        "correct": true,
+        "flags": [],
+        "frame_density_score": 0.338208,
+        "largest_plant_fraction": 0.06566913580246914,
+        "model_prediction": "Halodule pinifolia",
+        "path": "assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/33632985_2_inat.jpg",
+        "plant_fraction": 0.08084444444444444
+      },
+      {
+        "blur_variance": 2127.7052661508915,
+        "correct": true,
+        "flags": [],
+        "frame_density_score": 0.39073896296296295,
+        "largest_plant_fraction": 0.1294567901234568,
+        "model_prediction": "Halodule pinifolia",
+        "path": "assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/33632985_3_inat.jpg",
+        "plant_fraction": 0.15380411522633744
+      },
+      {
+        "blur_variance": 2581.756980870453,
+        "correct": true,
+        "flags": [],
+        "frame_density_score": 0.33739259259259263,
+        "largest_plant_fraction": 0.053302057613168724,
+        "model_prediction": "Halodule pinifolia",
+        "path": "assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/33632985_4_inat.jpg",
+        "plant_fraction": 0.0797119341563786
+      },
+      {
+        "blur_variance": 823.1431999569822,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.3042512592592593,
+        "largest_plant_fraction": 0.01459917695473251,
+        "model_prediction": "Enhalus acoroides",
+        "path": "assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/33632985_5_inat.jpg",
+        "plant_fraction": 0.033682304526748974
+      },
+      {
+        "blur_variance": 1950.4700822271375,
+        "correct": true,
+        "flags": [],
+        "frame_density_score": 0.31633777777777783,
+        "largest_plant_fraction": 0.016620576131687242,
+        "model_prediction": "Halodule pinifolia",
+        "path": "assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/33632985_6_inat.jpg",
+        "plant_fraction": 0.05046913580246914
+      },
+      {
+        "blur_variance": 2456.785384065272,
+        "correct": true,
+        "flags": [],
+        "frame_density_score": 0.312914962962963,
+        "largest_plant_fraction": 0.01093991769547325,
+        "model_prediction": "Halodule pinifolia",
+        "path": "assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/33632985_7_inat.jpg",
+        "plant_fraction": 0.04571522633744856
+      },
+      {
+        "blur_variance": 68.61097077617076,
+        "correct": false,
+        "flags": [
+          "background_heavy",
+          "low_plant_density"
+        ],
+        "frame_density_score": 0.28928855869242204,
+        "largest_plant_fraction": 0.009367673765890705,
+        "model_prediction": "Halodule uninervis",
+        "path": "assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/33632985_8_inat.jpg",
+        "plant_fraction": 0.01290077596169721
+      },
+      {
+        "blur_variance": 169.65200893332653,
+        "correct": false,
+        "flags": [
+          "small_foreground",
+          "background_heavy",
+          "low_plant_density"
+        ],
+        "frame_density_score": 0.2808260740740741,
+        "largest_plant_fraction": 0.0004625514403292181,
+        "model_prediction": "Enhalus acoroides",
+        "path": "assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/33632985_9_inat.jpg",
+        "plant_fraction": 0.0011473251028806585
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Halodule pinifolia"
+  },
+  {
+    "group": "inaturalist:36160815",
+    "observation_ids": [
+      "36160815"
+    ],
+    "outcome_changed": true,
+    "photos": [
+      {
+        "blur_variance": 21.518706106984947,
+        "correct": false,
+        "flags": [
+          "likely_blur"
+        ],
+        "frame_density_score": 0.3376120805369128,
+        "largest_plant_fraction": 0.07960663683818046,
+        "model_prediction": "Cymodocea rotundata",
+        "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/36160815_1_inat.jpg",
+        "plant_fraction": 0.08001677852348993
+      },
+      {
+        "blur_variance": 49.13730256695144,
+        "correct": true,
+        "flags": [
+          "background_heavy",
+          "low_plant_density"
+        ],
+        "frame_density_score": 0.2912791946308725,
+        "largest_plant_fraction": 0.009284116331096198,
+        "model_prediction": "Halodule uninervis",
+        "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/36160815_2_inat.jpg",
+        "plant_fraction": 0.015665548098434005
+      },
+      {
+        "blur_variance": 48.49973522712802,
+        "correct": true,
+        "flags": [],
+        "frame_density_score": 0.297648322147651,
+        "largest_plant_fraction": 0.01476882923191648,
+        "model_prediction": "Halodule uninervis",
+        "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/36160815_3_inat.jpg",
+        "plant_fraction": 0.024511558538404175
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Halodule uninervis"
+  },
+  {
+    "group": "inaturalist:37420693",
+    "observation_ids": [
+      "37420693"
+    ],
+    "outcome_changed": true,
+    "photos": [
+      {
+        "blur_variance": 67.53084773229013,
+        "correct": false,
+        "flags": [
+          "small_foreground",
+          "background_heavy",
+          "low_plant_density"
+        ],
+        "frame_density_score": 0.28294281481481487,
+        "largest_plant_fraction": 0.001491358024691358,
+        "model_prediction": "Syringodium isoetifolium",
+        "path": "assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/37420693_1_inat.jpg",
+        "plant_fraction": 0.0040872427983539095
+      },
+      {
+        "blur_variance": 41.84849694452811,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.32098844444444447,
+        "largest_plant_fraction": 0.03644609053497942,
+        "model_prediction": "Enhalus acoroides",
+        "path": "assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/37420693_2_inat.jpg",
+        "plant_fraction": 0.05692839506172839
+      },
+      {
+        "blur_variance": 54.982540460853876,
+        "correct": true,
+        "flags": [],
+        "frame_density_score": 0.29966103703703706,
+        "largest_plant_fraction": 0.015211522633744857,
+        "model_prediction": "Halophila ovalis",
+        "path": "assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/37420693_3_inat.jpg",
+        "plant_fraction": 0.02730699588477366
+      },
+      {
+        "blur_variance": 129.45089323062268,
+        "correct": false,
+        "flags": [
+          "small_foreground",
+          "background_heavy",
+          "low_plant_density"
+        ],
+        "frame_density_score": 0.2845037037037037,
+        "largest_plant_fraction": 0.0018271604938271606,
+        "model_prediction": "Syringodium isoetifolium",
+        "path": "assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/37420693_4_inat.jpg",
+        "plant_fraction": 0.006255144032921811
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Halophila ovalis"
+  },
+  {
+    "group": "inaturalist:381290905",
+    "observation_ids": [
+      "381290905"
+    ],
+    "outcome_changed": true,
+    "photos": [
+      {
+        "blur_variance": 243.80506364146663,
+        "correct": true,
+        "flags": [],
+        "frame_density_score": 0.5420290370370371,
+        "largest_plant_fraction": 0.2876493827160494,
+        "model_prediction": "Thalassia hemprichii",
+        "path": "assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/381290905_1_inat.jpg",
+        "plant_fraction": 0.3639292181069959
+      },
+      {
+        "blur_variance": 689.8217798569614,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.5812156120352842,
+        "largest_plant_fraction": 0.38597293269424415,
+        "model_prediction": "Halodule uninervis",
+        "path": "assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/381290905_2_inat.jpg",
+        "plant_fraction": 0.41835501671567243
+      },
+      {
+        "blur_variance": 172.12693752673204,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.40640474074074073,
+        "largest_plant_fraction": 0.0853283950617284,
+        "model_prediction": "Halophila ovalis",
+        "path": "assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/381290905_3_inat.jpg",
+        "plant_fraction": 0.17556213991769548
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Thalassia hemprichii"
+  },
+  {
+    "group": "inaturalist:390487399",
+    "observation_ids": [
+      "390487399"
+    ],
+    "outcome_changed": true,
+    "photos": [
+      {
+        "blur_variance": 2324.669119598934,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.3060267990074442,
+        "largest_plant_fraction": 0.0068127929418252,
+        "model_prediction": "Halodule uninervis",
+        "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/390487399_1_inat.jpg",
+        "plant_fraction": 0.03614833195478357
+      },
+      {
+        "blur_variance": 1098.6572070219836,
+        "correct": true,
+        "flags": [],
+        "frame_density_score": 0.3053042183622829,
+        "largest_plant_fraction": 0.011571546732837055,
+        "model_prediction": "Enhalus acoroides",
+        "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/390487399_2_inat.jpg",
+        "plant_fraction": 0.03514474772539289
+      },
+      {
+        "blur_variance": 2163.614279341541,
+        "correct": false,
+        "flags": [
+          "small_foreground"
+        ],
+        "frame_density_score": 0.30083176178660054,
+        "largest_plant_fraction": 0.0017397298042459333,
+        "model_prediction": "Halodule uninervis",
+        "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/390487399_3_inat.jpg",
+        "plant_fraction": 0.028933002481389577
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Enhalus acoroides"
+  },
+  {
+    "group": "inaturalist:88216090",
+    "observation_ids": [
+      "88216090"
+    ],
+    "outcome_changed": true,
+    "photos": [
+      {
+        "blur_variance": 60.951348143368385,
+        "correct": true,
+        "flags": [
+          "small_foreground",
+          "background_heavy",
+          "low_plant_density"
+        ],
+        "frame_density_score": 0.28032118518518523,
+        "largest_plant_fraction": 0.00012674897119341563,
+        "model_prediction": "Halophila ovalis",
+        "path": "assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/88216090_1_inat.jpg",
+        "plant_fraction": 0.0004460905349794239
+      },
+      {
+        "blur_variance": 393.303355244332,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.3166980740740741,
+        "largest_plant_fraction": 0.0266320987654321,
+        "model_prediction": "Enhalus acoroides",
+        "path": "assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/88216090_2_inat.jpg",
+        "plant_fraction": 0.05096954732510288
+      },
+      {
+        "blur_variance": 154.4255986722891,
+        "correct": false,
+        "flags": [
+          "background_heavy",
+          "low_plant_density"
+        ],
+        "frame_density_score": 0.29075674074074076,
+        "largest_plant_fraction": 0.008681481481481481,
+        "model_prediction": "Halodule uninervis",
+        "path": "assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/88216090_3_inat.jpg",
+        "plant_fraction": 0.01493991769547325
+      },
+      {
+        "blur_variance": 167.32269259458144,
+        "correct": false,
+        "flags": [
+          "small_foreground",
+          "background_heavy",
+          "low_plant_density"
+        ],
+        "frame_density_score": 0.2818998518518519,
+        "largest_plant_fraction": 0.0003292181069958848,
+        "model_prediction": "Halodule uninervis",
+        "path": "assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/88216090_4_inat.jpg",
+        "plant_fraction": 0.0026386831275720165
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Halophila ovalis"
+  },
+  {
+    "group": "inaturalist:91183240",
+    "observation_ids": [
+      "91183240"
+    ],
+    "outcome_changed": true,
+    "photos": [
+      {
+        "blur_variance": 176.45858746752302,
+        "correct": true,
+        "flags": [],
+        "frame_density_score": 0.904175,
+        "largest_plant_fraction": 0.8606678921568628,
+        "model_prediction": "Enhalus acoroides",
+        "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/91183240_1_inat.jpeg",
+        "plant_fraction": 0.8669097222222222
+      },
+      {
+        "blur_variance": 680.0352321023894,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.8795000000000001,
+        "largest_plant_fraction": 0.8287313034188034,
+        "model_prediction": "Halodule uninervis",
+        "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/91183240_2_inat.jpeg",
+        "plant_fraction": 0.8326388888888889
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Enhalus acoroides"
+  },
+  {
+    "group": "inaturalist:10980672",
+    "observation_ids": [
+      "10980672"
+    ],
+    "outcome_changed": false,
+    "photos": [
+      {
+        "blur_variance": 1771.4784020372476,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.3259223703703704,
+        "largest_plant_fraction": 0.024396707818930042,
+        "model_prediction": "Thalassia hemprichii",
+        "path": "assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/10980672_1_inat.jpg",
+        "plant_fraction": 0.06378106995884773
+      },
+      {
+        "blur_variance": 592.9523484655144,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.39736651851851856,
+        "largest_plant_fraction": 0.12350288065843622,
+        "model_prediction": "Syringodium isoetifolium",
+        "path": "assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/10980672_2_inat.jpg",
+        "plant_fraction": 0.1630090534979424
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Halophila ovalis"
+  },
+  {
+    "group": "inaturalist:121834626",
+    "observation_ids": [
+      "121834626"
+    ],
+    "outcome_changed": false,
+    "photos": [
+      {
+        "blur_variance": 340.8838099298169,
+        "correct": false,
+        "flags": [
+          "small_foreground",
+          "background_heavy",
+          "low_plant_density"
+        ],
+        "frame_density_score": 0.2859117037037037,
+        "largest_plant_fraction": 0.0030008230452674895,
+        "model_prediction": "Cymodocea rotundata",
+        "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/121834626_1_inat.jpeg",
+        "plant_fraction": 0.008210699588477366
+      },
+      {
+        "blur_variance": 162.34582149797222,
+        "correct": false,
+        "flags": [
+          "small_foreground",
+          "background_heavy",
+          "low_plant_density"
+        ],
+        "frame_density_score": 0.28677570370370375,
+        "largest_plant_fraction": 0.0017053497942386832,
+        "model_prediction": "Cymodocea rotundata",
+        "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/121834626_2_inat.jpeg",
+        "plant_fraction": 0.009410699588477366
+      },
+      {
+        "blur_variance": 247.3429729492211,
+        "correct": false,
+        "flags": [
+          "small_foreground",
+          "background_heavy",
+          "low_plant_density"
+        ],
+        "frame_density_score": 0.2878660740740741,
+        "largest_plant_fraction": 0.0019917695473251028,
+        "model_prediction": "Cymodocea rotundata",
+        "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/121834626_3_inat.jpeg",
+        "plant_fraction": 0.010925102880658436
+      },
+      {
+        "blur_variance": 107.06859273044203,
+        "correct": false,
+        "flags": [
+          "small_foreground",
+          "background_heavy",
+          "low_plant_density"
+        ],
+        "frame_density_score": 0.289940765391015,
+        "largest_plant_fraction": 0.003017193566278425,
+        "model_prediction": "Syringodium isoetifolium",
+        "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/121834626_4_inat.jpeg",
+        "plant_fraction": 0.01380661859863191
+      },
+      {
+        "blur_variance": 94.52644836386538,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.293603993344426,
+        "largest_plant_fraction": 0.00589757811055648,
+        "model_prediction": "Syringodium isoetifolium",
+        "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/121834626_5_inat.jpeg",
+        "plant_fraction": 0.018894435200591607
+      },
+      {
+        "blur_variance": 90.01261560116949,
+        "correct": false,
+        "flags": [
+          "small_foreground",
+          "background_heavy",
+          "low_plant_density"
+        ],
+        "frame_density_score": 0.2903480865224626,
+        "largest_plant_fraction": 0.003529303013496025,
+        "model_prediction": "Cymodocea rotundata",
+        "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/121834626_6_inat.jpeg",
+        "plant_fraction": 0.014372342392309114
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Halodule uninervis"
+  },
+  {
+    "group": "inaturalist:126404914",
+    "observation_ids": [
+      "126404914"
+    ],
+    "outcome_changed": false,
+    "photos": [
+      {
+        "blur_variance": 3282.3881744741598,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.37215170370370376,
+        "largest_plant_fraction": 0.060386831275720164,
+        "model_prediction": "Syringodium isoetifolium",
+        "path": "assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/126404914_1_inat.jpg",
+        "plant_fraction": 0.12798847736625515
+      },
+      {
+        "blur_variance": 4677.933756297505,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.3343454814814815,
+        "largest_plant_fraction": 0.015726748971193416,
+        "model_prediction": "Syringodium isoetifolium",
+        "path": "assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/126404914_2_inat.jpg",
+        "plant_fraction": 0.0754798353909465
+      },
+      {
+        "blur_variance": 2516.9517975243584,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.2987614814814815,
+        "largest_plant_fraction": 0.0047078189300411525,
+        "model_prediction": "Halodule uninervis",
+        "path": "assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/126404914_3_inat.jpg",
+        "plant_fraction": 0.02605761316872428
+      },
+      {
+        "blur_variance": 4579.908970599945,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.33194903703703704,
+        "largest_plant_fraction": 0.013853497942386831,
+        "model_prediction": "Syringodium isoetifolium",
+        "path": "assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/126404914_4_inat.jpg",
+        "plant_fraction": 0.07215144032921811
+      },
+      {
+        "blur_variance": 73.73654628351098,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.302194962962963,
+        "largest_plant_fraction": 0.012098765432098766,
+        "model_prediction": "Cymodocea rotundata",
+        "path": "assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/126404914_5_inat.jpg",
+        "plant_fraction": 0.03082633744855967
+      },
+      {
+        "blur_variance": 178.81259105213366,
+        "correct": false,
+        "flags": [
+          "background_heavy",
+          "low_plant_density"
+        ],
+        "frame_density_score": 0.29117511111111116,
+        "largest_plant_fraction": 0.008130041152263375,
+        "model_prediction": "Enhalus acoroides",
+        "path": "assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/126404914_6_inat.jpg",
+        "plant_fraction": 0.015520987654320988
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Halodule pinifolia"
+  },
+  {
+    "group": "inaturalist:143249214",
+    "observation_ids": [
+      "143249214"
+    ],
+    "outcome_changed": false,
+    "photos": [
+      {
+        "blur_variance": 585.5826537665491,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.5833007407407408,
+        "largest_plant_fraction": 0.3431818930041152,
+        "model_prediction": "Halophila ovalis",
+        "path": "assets/species/Seagrass/Cymodocea serrulata dataset (all)/inaturalist/143249214_1_inat.jpg",
+        "plant_fraction": 0.4212510288065844
+      },
+      {
+        "blur_variance": 324.7130505133459,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.5809102222222222,
+        "largest_plant_fraction": 0.3604181069958848,
+        "model_prediction": "Halophila ovalis",
+        "path": "assets/species/Seagrass/Cymodocea serrulata dataset (all)/inaturalist/143249214_2_inat.jpg",
+        "plant_fraction": 0.41793086419753084
+      },
+      {
+        "blur_variance": 425.557508514042,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.8646303759398496,
+        "largest_plant_fraction": 0.806843776106934,
+        "model_prediction": "Thalassia hemprichii",
+        "path": "assets/species/Seagrass/Cymodocea serrulata dataset (all)/inaturalist/143249214_3_inat.jpg",
+        "plant_fraction": 0.8119866332497911
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Cymodocea serrulata"
+  },
+  {
+    "group": "inaturalist:152599382",
+    "observation_ids": [
+      "152599382"
+    ],
+    "outcome_changed": false,
+    "photos": [
+      {
+        "blur_variance": 179.3880523836136,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.44346548148148146,
+        "largest_plant_fraction": 0.18799506172839506,
+        "model_prediction": "Cymodocea rotundata",
+        "path": "assets/species/Seagrass/Halophila minor dataset (all)/inaturalist/152599382_1_inat.jpg",
+        "plant_fraction": 0.22703539094650205
+      },
+      {
+        "blur_variance": 181.29878350807226,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.6221108148148149,
+        "largest_plant_fraction": 0.4360246913580247,
+        "model_prediction": "Halodule uninervis",
+        "path": "assets/species/Seagrass/Halophila minor dataset (all)/inaturalist/152599382_2_inat.jpg",
+        "plant_fraction": 0.47515390946502056
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Halophila minor"
+  },
+  {
+    "group": "inaturalist:157009285",
+    "observation_ids": [
+      "157009285"
+    ],
+    "outcome_changed": false,
+    "photos": [
+      {
+        "blur_variance": 912.1422952502742,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.5329576296296297,
+        "largest_plant_fraction": 0.33859423868312755,
+        "model_prediction": "Enhalus acoroides",
+        "path": "assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/157009285_1_inat.jpeg",
+        "plant_fraction": 0.35133004115226335
+      },
+      {
+        "blur_variance": 1365.6345790565963,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.7291650370370371,
+        "largest_plant_fraction": 0.6190880658436214,
+        "model_prediction": "Halophila ovalis",
+        "path": "assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/157009285_2_inat.jpeg",
+        "plant_fraction": 0.623840329218107
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Thalassia hemprichii"
+  },
+  {
+    "group": "inaturalist:171275033",
+    "observation_ids": [
+      "171275033"
+    ],
+    "outcome_changed": false,
+    "photos": [
+      {
+        "blur_variance": 672.2486168697021,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.9989511111111111,
+        "largest_plant_fraction": 0.9985432098765432,
+        "model_prediction": "Enhalus acoroides",
+        "path": "assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/171275033_1_inat.jpg",
+        "plant_fraction": 0.9985432098765432
+      },
+      {
+        "blur_variance": 294.0655802739311,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.986994962962963,
+        "largest_plant_fraction": 0.9818370370370371,
+        "model_prediction": "Syringodium isoetifolium",
+        "path": "assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/171275033_2_inat.jpg",
+        "plant_fraction": 0.9819374485596708
+      },
+      {
+        "blur_variance": 246.45647404246915,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.9867531851851852,
+        "largest_plant_fraction": 0.9815160493827161,
+        "model_prediction": "Syringodium isoetifolium",
+        "path": "assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/171275033_3_inat.jpg",
+        "plant_fraction": 0.981601646090535
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Cymodocea rotundata"
+  },
+  {
+    "group": "inaturalist:204863777",
+    "observation_ids": [
+      "204863777"
+    ],
+    "outcome_changed": false,
+    "photos": [
+      {
+        "blur_variance": 757.4790272986409,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.3321718518518519,
+        "largest_plant_fraction": 0.022546502057613167,
+        "model_prediction": "Thalassia hemprichii",
+        "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/204863777_1_inat.jpg",
+        "plant_fraction": 0.07246090534979424
+      },
+      {
+        "blur_variance": 1327.6950403163175,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.33564444444444447,
+        "largest_plant_fraction": 0.017567078189300412,
+        "model_prediction": "Halophila ovalis",
+        "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/204863777_2_inat.jpg",
+        "plant_fraction": 0.07728395061728395
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Enhalus acoroides"
+  },
+  {
+    "group": "inaturalist:259416249",
+    "observation_ids": [
+      "259416249"
+    ],
+    "outcome_changed": false,
+    "photos": [
+      {
+        "blur_variance": 2608.047662766335,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.3255351032448378,
+        "largest_plant_fraction": 0.007692559816453622,
+        "model_prediction": "Halodule uninervis",
+        "path": "assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/259416249_1_inat.jpeg",
+        "plant_fraction": 0.06324319895116355
+      },
+      {
+        "blur_variance": 1954.9711876813683,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.3371964601769912,
+        "largest_plant_fraction": 0.0182726974762373,
+        "model_prediction": "Halodule uninervis",
+        "path": "assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/259416249_2_inat.jpeg",
+        "plant_fraction": 0.07943952802359883
+      },
+      {
+        "blur_variance": 622.263328373595,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.3028755162241888,
+        "largest_plant_fraction": 0.0064634546050475255,
+        "model_prediction": "Cymodocea serrulata",
+        "path": "assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/259416249_3_inat.jpeg",
+        "plant_fraction": 0.03177155031137332
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Thalassia hemprichii"
+  },
+  {
+    "group": "inaturalist:263480194",
+    "observation_ids": [
+      "263480194"
+    ],
+    "outcome_changed": false,
+    "photos": [
+      {
+        "blur_variance": 256.04554223745293,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.6937552592592593,
+        "largest_plant_fraction": 0.4841283950617284,
+        "model_prediction": "Halodule uninervis",
+        "path": "assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/263480194_1_inat.jpeg",
+        "plant_fraction": 0.5746600823045267
+      },
+      {
+        "blur_variance": 415.5396392234815,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.5119822222222222,
+        "largest_plant_fraction": 0.2509053497942387,
+        "model_prediction": "Enhalus acoroides",
+        "path": "assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/263480194_2_inat.jpeg",
+        "plant_fraction": 0.32219753086419756
+      },
+      {
+        "blur_variance": 496.8148711994446,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.44650903703703704,
+        "largest_plant_fraction": 0.08451851851851852,
+        "model_prediction": "Enhalus acoroides",
+        "path": "assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/263480194_3_inat.jpeg",
+        "plant_fraction": 0.23126255144032923
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Thalassia hemprichii"
+  },
+  {
+    "group": "inaturalist:268714129",
+    "observation_ids": [
+      "268714129"
+    ],
+    "outcome_changed": false,
+    "photos": [
+      {
+        "blur_variance": 162.99395719089162,
+        "correct": false,
+        "flags": [
+          "small_foreground",
+          "background_heavy",
+          "low_plant_density"
+        ],
+        "frame_density_score": 0.282816,
+        "largest_plant_fraction": 0.002134979423868313,
+        "model_prediction": "Halodule uninervis",
+        "path": "assets/species/Seagrass/Syringodium isoetifolium dataset (all)/inaturalist/268714129_1_inat.jpg",
+        "plant_fraction": 0.003911111111111111
+      },
+      {
+        "blur_variance": 310.65295548571794,
+        "correct": false,
+        "flags": [
+          "small_foreground",
+          "background_heavy",
+          "low_plant_density"
+        ],
+        "frame_density_score": 0.2825611851851852,
+        "largest_plant_fraction": 0.001879835390946502,
+        "model_prediction": "Halodule pinifolia",
+        "path": "assets/species/Seagrass/Syringodium isoetifolium dataset (all)/inaturalist/268714129_2_inat.jpg",
+        "plant_fraction": 0.003557201646090535
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Syringodium isoetifolium"
+  },
+  {
+    "group": "inaturalist:285933450",
+    "observation_ids": [
+      "285933450"
+    ],
+    "outcome_changed": false,
+    "photos": [
+      {
+        "blur_variance": 45.93319997012651,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.3220906666666667,
+        "largest_plant_fraction": 0.008520164609053497,
+        "model_prediction": "Halophila ovalis",
+        "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/285933450_1_inat.jpg",
+        "plant_fraction": 0.05845925925925926
+      },
+      {
+        "blur_variance": 22.811388749273316,
+        "correct": false,
+        "flags": [
+          "likely_blur"
+        ],
+        "frame_density_score": 0.3002856296296297,
+        "largest_plant_fraction": 0.004986008230452675,
+        "model_prediction": "Halophila ovalis",
+        "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/285933450_2_inat.jpg",
+        "plant_fraction": 0.028174485596707818
+      },
+      {
+        "blur_variance": 35.03905453147318,
+        "correct": false,
+        "flags": [
+          "likely_blur",
+          "background_heavy"
+        ],
+        "frame_density_score": 0.2923496296296297,
+        "largest_plant_fraction": 0.008816460905349795,
+        "model_prediction": "Cymodocea rotundata",
+        "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/285933450_3_inat.jpg",
+        "plant_fraction": 0.017152263374485596
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Enhalus acoroides"
+  },
+  {
+    "group": "inaturalist:289832358",
+    "observation_ids": [
+      "289832358"
+    ],
+    "outcome_changed": false,
+    "photos": [
+      {
+        "blur_variance": 248.63753599530526,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.44376133333333334,
+        "largest_plant_fraction": 0.06719444444444445,
+        "model_prediction": "Enhalus acoroides",
+        "path": "assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/289832358_1_inat.jpg",
+        "plant_fraction": 0.22744629629629629
+      },
+      {
+        "blur_variance": 1201.221902777692,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.39164933333333335,
+        "largest_plant_fraction": 0.02188888888888889,
+        "model_prediction": "Syringodium isoetifolium",
+        "path": "assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/289832358_2_inat.jpg",
+        "plant_fraction": 0.15506851851851852
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Cymodocea rotundata"
+  },
+  {
+    "group": "inaturalist:305211954",
+    "observation_ids": [
+      "305211954"
+    ],
+    "outcome_changed": false,
+    "photos": [
+      {
+        "blur_variance": 38.86515218133821,
+        "correct": false,
+        "flags": [
+          "likely_blur"
+        ],
+        "frame_density_score": 0.7173262222222223,
+        "largest_plant_fraction": 0.6046765432098765,
+        "model_prediction": "Enhalus acoroides",
+        "path": "assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/305211954_1_inat.jpg",
+        "plant_fraction": 0.6073975308641976
+      },
+      {
+        "blur_variance": 35.767205991550064,
+        "correct": false,
+        "flags": [
+          "likely_blur"
+        ],
+        "frame_density_score": 0.4294660740740741,
+        "largest_plant_fraction": 0.1286008230452675,
+        "model_prediction": "Syringodium isoetifolium",
+        "path": "assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/305211954_2_inat.jpg",
+        "plant_fraction": 0.2075917695473251
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Cymodocea rotundata"
+  },
+  {
+    "group": "inaturalist:3333842",
+    "observation_ids": [
+      "3333842"
+    ],
+    "outcome_changed": false,
+    "photos": [
+      {
+        "blur_variance": 5.097369293477055,
+        "correct": false,
+        "flags": [
+          "likely_blur",
+          "low_plant_density"
+        ],
+        "frame_density_score": 0.18664005270092227,
+        "largest_plant_fraction": 0.10052261747913922,
+        "model_prediction": "Halophila ovalis",
+        "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/3333842_1_inat.jpg",
+        "plant_fraction": 0.18627360562143172
+      },
+      {
+        "blur_variance": 5.166712702201987,
+        "correct": false,
+        "flags": [
+          "likely_blur",
+          "low_plant_density"
+        ],
+        "frame_density_score": 0.2337741765480896,
+        "largest_plant_fraction": 0.09298638559508125,
+        "model_prediction": "Halophila ovalis",
+        "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/3333842_2_inat.jpg",
+        "plant_fraction": 0.168989898989899
+      },
+      {
+        "blur_variance": 3.5971316599961156,
+        "correct": false,
+        "flags": [
+          "likely_blur",
+          "low_plant_density"
+        ],
+        "frame_density_score": 0.04275256916996047,
+        "largest_plant_fraction": 0.03946640316205534,
+        "model_prediction": "Enhalus acoroides",
+        "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/3333842_3_inat.jpg",
+        "plant_fraction": 0.05937856829161177
+      },
+      {
+        "blur_variance": 3.644970735230327,
+        "correct": false,
+        "flags": [
+          "likely_blur",
+          "low_plant_density"
+        ],
+        "frame_density_score": 0.03909881422924901,
+        "largest_plant_fraction": 0.03681598594642073,
+        "model_prediction": "Enhalus acoroides",
+        "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/3333842_4_inat.jpg",
+        "plant_fraction": 0.05430390865173474
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Halodule uninervis"
+  },
+  {
+    "group": "inaturalist:336835078",
+    "observation_ids": [
+      "336835078"
+    ],
+    "outcome_changed": false,
+    "photos": [
+      {
+        "blur_variance": 103.48131851754034,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.9998151111111111,
+        "largest_plant_fraction": 0.9997432098765432,
+        "model_prediction": "Cymodocea rotundata",
+        "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/336835078_1_inat.jpg",
+        "plant_fraction": 0.9997432098765432
+      },
+      {
+        "blur_variance": 90.94643885559452,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 1.0,
+        "largest_plant_fraction": 1.0,
+        "model_prediction": "Halophila ovalis",
+        "path": "assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/336835078_2_inat.jpg",
+        "plant_fraction": 1.0
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Halodule uninervis"
+  },
+  {
+    "group": "inaturalist:343807188",
+    "observation_ids": [
+      "343807188"
+    ],
+    "outcome_changed": false,
+    "photos": [
+      {
+        "blur_variance": 66.98422208747583,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.2986405925925926,
+        "largest_plant_fraction": 0.009130864197530864,
+        "model_prediction": "Cymodocea rotundata",
+        "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/343807188_1_inat.jpg",
+        "plant_fraction": 0.02588971193415638
+      },
+      {
+        "blur_variance": 14.871833738350185,
+        "correct": false,
+        "flags": [
+          "likely_blur"
+        ],
+        "frame_density_score": 0.3883306666666667,
+        "largest_plant_fraction": 0.1351028806584362,
+        "model_prediction": "Halodule uninervis",
+        "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/343807188_2_inat.jpg",
+        "plant_fraction": 0.15045925925925926
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Enhalus acoroides"
+  },
+  {
+    "group": "inaturalist:35637390",
+    "observation_ids": [
+      "35637390"
+    ],
+    "outcome_changed": false,
+    "photos": [
+      {
+        "blur_variance": 600.9450498072838,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.35519911111111113,
+        "largest_plant_fraction": 0.019503703703703704,
+        "model_prediction": "Halophila ovalis",
+        "path": "assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/35637390_1_inat.jpg",
+        "plant_fraction": 0.10444320987654321
+      },
+      {
+        "blur_variance": 963.3109332806035,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.48615288888888886,
+        "largest_plant_fraction": 0.17730123456790123,
+        "model_prediction": "Halophila ovalis",
+        "path": "assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/35637390_2_inat.jpg",
+        "plant_fraction": 0.28632345679012344
+      },
+      {
+        "blur_variance": 390.3659283013199,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.3303075555555556,
+        "largest_plant_fraction": 0.013185185185185185,
+        "model_prediction": "Thalassia hemprichii",
+        "path": "assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/35637390_3_inat.jpg",
+        "plant_fraction": 0.0698716049382716
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Halodule pinifolia"
+  },
+  {
+    "group": "inaturalist:361964701",
+    "observation_ids": [
+      "361964701"
+    ],
+    "outcome_changed": false,
+    "photos": [
+      {
+        "blur_variance": 1102.1598309097687,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.49404743083003955,
+        "largest_plant_fraction": 0.27539964866051825,
+        "model_prediction": "Syringodium isoetifolium",
+        "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/361964701_1_inat.jpg",
+        "plant_fraction": 0.2972880983750549
+      },
+      {
+        "blur_variance": 1380.2427391354063,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.3516126482213439,
+        "largest_plant_fraction": 0.08331576635924462,
+        "model_prediction": "Cymodocea rotundata",
+        "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/361964701_2_inat.jpg",
+        "plant_fraction": 0.09946201141853316
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Enhalus acoroides"
+  },
+  {
+    "group": "inaturalist:39695622",
+    "observation_ids": [
+      "39695622"
+    ],
+    "outcome_changed": false,
+    "photos": [
+      {
+        "blur_variance": 2477.5182395978604,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.992301976284585,
+        "largest_plant_fraction": 0.989308300395257,
+        "model_prediction": "Halodule uninervis",
+        "path": "assets/species/Seagrass/Syringodium isoetifolium dataset (all)/inaturalist/39695622_1_inat.jpeg",
+        "plant_fraction": 0.989308300395257
+      },
+      {
+        "blur_variance": 3558.7012416488838,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.8080411067193676,
+        "largest_plant_fraction": 0.7209442248572684,
+        "model_prediction": "Halodule pinifolia",
+        "path": "assets/species/Seagrass/Syringodium isoetifolium dataset (all)/inaturalist/39695622_2_inat.jpeg",
+        "plant_fraction": 0.7333904259991216
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Syringodium isoetifolium"
+  },
+  {
+    "group": "inaturalist:4776353",
+    "observation_ids": [
+      "4776353"
+    ],
+    "outcome_changed": false,
+    "photos": [
+      {
+        "blur_variance": 2713.4940288565713,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.7382010016694491,
+        "largest_plant_fraction": 0.6274030792060842,
+        "model_prediction": "Halophila ovalis",
+        "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/4776353_1_inat.jpg",
+        "plant_fraction": 0.636390280096457
+      },
+      {
+        "blur_variance": 456.1267974874032,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.5558757929883138,
+        "largest_plant_fraction": 0.12214431459840475,
+        "model_prediction": "Cymodocea serrulata",
+        "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/4776353_2_inat.jpg",
+        "plant_fraction": 0.38316082359488035
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Enhalus acoroides"
+  },
+  {
+    "group": "inaturalist:60562225",
+    "observation_ids": [
+      "60562225"
+    ],
+    "outcome_changed": false,
+    "photos": [
+      {
+        "blur_variance": 1238.5694523525317,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.5768924444444445,
+        "largest_plant_fraction": 0.37893168724279835,
+        "model_prediction": "Halodule pinifolia",
+        "path": "assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/60562225_1_inat.jpg",
+        "plant_fraction": 0.4123506172839506
+      },
+      {
+        "blur_variance": 1923.977118710904,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.40963674074074075,
+        "largest_plant_fraction": 0.14522962962962963,
+        "model_prediction": "Syringodium isoetifolium",
+        "path": "assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/60562225_2_inat.jpg",
+        "plant_fraction": 0.18005102880658436
+      },
+      {
+        "blur_variance": 1208.4525747185585,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.4120047407407408,
+        "largest_plant_fraction": 0.11158683127572017,
+        "model_prediction": "Halophila ovalis",
+        "path": "assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/60562225_3_inat.jpg",
+        "plant_fraction": 0.18333991769547325
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Cymodocea rotundata"
+  },
+  {
+    "group": "inaturalist:65742416",
+    "observation_ids": [
+      "65742416"
+    ],
+    "outcome_changed": false,
+    "photos": [
+      {
+        "blur_variance": 58.08066248830903,
+        "correct": false,
+        "flags": [],
+        "frame_density_score": 0.5248734814814815,
+        "largest_plant_fraction": 0.14445761316872427,
+        "model_prediction": "Halophila ovalis",
+        "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/65742416_1_inat.jpg",
+        "plant_fraction": 0.34010205761316875
+      },
+      {
+        "blur_variance": 317.91640318673376,
+        "correct": false,
+        "flags": [
+          "small_foreground",
+          "background_heavy",
+          "low_plant_density"
+        ],
+        "frame_density_score": 0.28011614814814817,
+        "largest_plant_fraction": 3.950617283950617e-05,
+        "model_prediction": "Halodule uninervis",
+        "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/65742416_2_inat.jpg",
+        "plant_fraction": 0.00016131687242798353
+      },
+      {
+        "blur_variance": 146.28630937695812,
+        "correct": false,
+        "flags": [
+          "small_foreground",
+          "background_heavy",
+          "low_plant_density"
+        ],
+        "frame_density_score": 0.2853878518518519,
+        "largest_plant_fraction": 0.0015950617283950618,
+        "model_prediction": "Halophila ovalis",
+        "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/65742416_3_inat.jpg",
+        "plant_fraction": 0.007483127572016461
+      }
+    ],
+    "prediction_changed": true,
+    "species": "Enhalus acoroides"
+  }
+]

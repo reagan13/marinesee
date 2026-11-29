@@ -1,0 +1,194 @@
+﻿[
+    {
+        "preview_id":  1,
+        "path":  "assets/species/Seagrass/Halophila minor dataset (all)/inaturalist/115358420_1_inat.jpeg",
+        "observation_id":  "115358420",
+        "visual_triage":  "needs_closer_review",
+        "notes":  "Target is small and mostly pale against sediment.",
+        "verified_species":  null
+    },
+    {
+        "preview_id":  2,
+        "path":  "assets/species/Seagrass/Halophila minor dataset (all)/inaturalist/125132942_1_inat.jpeg",
+        "observation_id":  "125132942",
+        "visual_triage":  "needs_closer_review",
+        "notes":  "Target is difficult to distinguish from dark fragments and glare.",
+        "verified_species":  null
+    },
+    {
+        "preview_id":  3,
+        "path":  "assets/species/Seagrass/Halophila minor dataset (all)/inaturalist/138296021_1_inat.jpg",
+        "observation_id":  "138296021",
+        "visual_triage":  "plant_visible",
+        "notes":  null,
+        "verified_species":  null
+    },
+    {
+        "preview_id":  4,
+        "path":  "assets/species/Seagrass/Halophila minor dataset (all)/inaturalist/152599382_1_inat.jpg",
+        "observation_id":  "152599382",
+        "visual_triage":  "plant_visible",
+        "notes":  null,
+        "verified_species":  null
+    },
+    {
+        "preview_id":  5,
+        "path":  "assets/species/Seagrass/Halophila minor dataset (all)/inaturalist/152599382_2_inat.jpg",
+        "observation_id":  "152599382",
+        "visual_triage":  "plant_visible",
+        "notes":  null,
+        "verified_species":  null
+    },
+    {
+        "preview_id":  6,
+        "path":  "assets/species/Seagrass/Halophila minor dataset (all)/inaturalist/205270628_1_inat.jpeg",
+        "observation_id":  "205270628",
+        "visual_triage":  "plant_visible",
+        "notes":  null,
+        "verified_species":  null
+    },
+    {
+        "preview_id":  7,
+        "path":  "assets/species/Seagrass/Halophila minor dataset (all)/inaturalist/205270628_2_inat.jpeg",
+        "observation_id":  "205270628",
+        "visual_triage":  "plant_visible",
+        "notes":  null,
+        "verified_species":  null
+    },
+    {
+        "preview_id":  8,
+        "path":  "assets/species/Seagrass/Halophila minor dataset (all)/inaturalist/211512430_1_inat.jpeg",
+        "observation_id":  "211512430",
+        "visual_triage":  "needs_closer_review",
+        "notes":  "Distant leaves and strong illumination limit visible detail.",
+        "verified_species":  null
+    },
+    {
+        "preview_id":  9,
+        "path":  "assets/species/Seagrass/Halophila minor dataset (all)/inaturalist/218805683_1_inat.jpeg",
+        "observation_id":  "218805683",
+        "visual_triage":  "plant_visible",
+        "notes":  null,
+        "verified_species":  null
+    },
+    {
+        "preview_id":  10,
+        "path":  "assets/species/Seagrass/Halophila minor dataset (all)/inaturalist/218805683_2_inat.jpeg",
+        "observation_id":  "218805683",
+        "visual_triage":  "plant_visible",
+        "notes":  null,
+        "verified_species":  null
+    },
+    {
+        "preview_id":  11,
+        "path":  "assets/species/Seagrass/Halophila minor dataset (all)/inaturalist/218805683_3_inat.jpeg",
+        "observation_id":  "218805683",
+        "visual_triage":  "plant_visible",
+        "notes":  null,
+        "verified_species":  null
+    },
+    {
+        "preview_id":  12,
+        "path":  "assets/species/Seagrass/Halophila minor dataset (all)/inaturalist/252799654_1_inat.jpeg",
+        "observation_id":  "252799654",
+        "visual_triage":  "needs_closer_review",
+        "notes":  "Wide view with small, low-contrast blades.",
+        "verified_species":  null
+    },
+    {
+        "preview_id":  13,
+        "path":  "assets/species/Seagrass/Halophila minor dataset (all)/inaturalist/252799654_2_inat.jpeg",
+        "observation_id":  "252799654",
+        "visual_triage":  "needs_closer_review",
+        "notes":  "Wide view; pointing finger draws attention away from small blades.",
+        "verified_species":  null
+    },
+    {
+        "preview_id":  14,
+        "path":  "assets/species/Seagrass/Halophila minor dataset (all)/inaturalist/258933002_1_inat.jpeg",
+        "observation_id":  "258933002",
+        "visual_triage":  "plant_visible",
+        "notes":  null,
+        "verified_species":  null
+    },
+    {
+        "preview_id":  15,
+        "path":  "assets/species/Seagrass/Halophila minor dataset (all)/inaturalist/347446088_1_inat.jpg",
+        "observation_id":  "347446088",
+        "visual_triage":  "plant_visible",
+        "notes":  null,
+        "verified_species":  null
+    },
+    {
+        "preview_id":  16,
+        "path":  "assets/species/Seagrass/Halophila minor dataset (all)/inaturalist/347446088_2_inat.jpg",
+        "observation_id":  "347446088",
+        "visual_triage":  "plant_visible",
+        "notes":  null,
+        "verified_species":  null
+    },
+    {
+        "preview_id":  17,
+        "path":  "assets/species/Seagrass/Halophila minor dataset (all)/inaturalist/363865368_1_inat.jpg",
+        "observation_id":  "363865368",
+        "visual_triage":  "needs_closer_review",
+        "notes":  "Distant bed with little visible detail at the level of a single leaf.",
+        "verified_species":  null
+    },
+    {
+        "preview_id":  18,
+        "path":  "assets/species/Seagrass/Halophila minor dataset (all)/inaturalist/363865370_1_inat.jpg",
+        "observation_id":  "363865370",
+        "visual_triage":  "needs_closer_review",
+        "notes":  "Small dark fragments near a ruler need source or specimen review.",
+        "verified_species":  null
+    },
+    {
+        "preview_id":  19,
+        "path":  "assets/species/Seagrass/Halophila minor dataset (all)/inaturalist/390248441_1_inat.jpg",
+        "observation_id":  "390248441",
+        "visual_triage":  "plant_visible",
+        "notes":  null,
+        "verified_species":  null
+    },
+    {
+        "preview_id":  20,
+        "path":  "assets/species/Seagrass/Halophila minor dataset (all)/inaturalist/390248441_2_inat.jpg",
+        "observation_id":  "390248441",
+        "visual_triage":  "plant_visible",
+        "notes":  null,
+        "verified_species":  null
+    },
+    {
+        "preview_id":  21,
+        "path":  "assets/species/Seagrass/Halophila minor dataset (all)/inaturalist/39695617_1_inat.jpeg",
+        "observation_id":  "39695617",
+        "visual_triage":  "plant_visible",
+        "notes":  null,
+        "verified_species":  null
+    },
+    {
+        "preview_id":  22,
+        "path":  "assets/species/Seagrass/Halophila minor dataset (all)/inaturalist/39695617_2_inat.jpeg",
+        "observation_id":  "39695617",
+        "visual_triage":  "plant_visible",
+        "notes":  null,
+        "verified_species":  null
+    },
+    {
+        "preview_id":  23,
+        "path":  "assets/species/Seagrass/Halophila minor dataset (all)/inaturalist/80321540_1_inat.jpeg",
+        "observation_id":  "80321540",
+        "visual_triage":  "needs_closer_review",
+        "notes":  "Annotated specimen plate needs separate review for its suitability as an app input.",
+        "verified_species":  null
+    },
+    {
+        "preview_id":  24,
+        "path":  "assets/species/Seagrass/Halophila minor dataset (all)/inaturalist/98965319_1_inat.jpeg",
+        "observation_id":  "98965319",
+        "visual_triage":  "plant_visible",
+        "notes":  null,
+        "verified_species":  null
+    }
+]

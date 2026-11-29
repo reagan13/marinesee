@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Phase 1 Metrics",
+  "type": "object",
+  "required": [
+    "kind", "data_root", "split_seed", "feature_version", "classes", "held_out",
+    "listed", "kept", "skipped", "n_train", "n_val", "n_test",
+    "recorded_at", "started_at", "finished_at",
+    "train_accuracy", "val_accuracy", "test_accuracy",
+    "train_report", "val_report", "test_report",
+    "confusion_matrix_test", "train_real_counts", "train_class_counts",
+    "best_params", "retake_threshold"
+  ],
+  "properties": {
+    "kind": {"type": "string"},
+    "runtime": {"type": "string"},
+    "data_root": {"type": "string"},
+    "split_seed": {"type": "integer"},
+    "feature_version": {"type": "string"},
+    "recorded_at": {"type": "string"},
+    "started_at": {"type": "string"},
+    "finished_at": {"type": "string"},
+    "feature_spec": {
+      "type": "object",
+      "required": ["version", "length"],
+      "properties": {
+        "version": {"type": "string"},
+        "length": {"type": "integer"},
+        "input": {"type": "string"},
+        "color": {"type": "string"},
+        "texture": {"type": "string"},
+        "shape": {"type": "string"},
+        "glcm_size": {"type": "integer"}
+      }
+    },
+    "augment": {"type": "object"},
+    "selection": {"type": "object"},
+    "classes": {"type": "array", "items": {"type": "string"}},
+    "held_out": {"type": "array", "items": {"type": "string"}},
+    "listed": {"type": "integer"},
+    "kept": {"type": "integer"},
+    "skipped": {"type": "integer"},
+    "duplicates_dropped": {"type": "integer"},
+    "images_this_run": {"type": "integer"},
+    "n_train": {"type": "integer"},
+    "n_val": {"type": "integer"},
+    "n_test": {"type": "integer"},
+    "train_real_counts": {"type": "object", "additionalProperties": {"type": "integer"}},
+    "train_class_counts": {"type": "object", "additionalProperties": {"type": "integer"}},
+    "v2_val_macro_f1": {"type": "number"},
+    "v3_val_macro_f1": {"type": ["number", "null"]},
+    "best_val_macro_f1": {"type": "number"},
+    "v1_val_macro_f1": {"type": "number"},
+    "shape_gate": {"type": "number"},
+    "best_params": {
+      "type": "object",
+      "required": ["kernel", "C", "gamma"],
+      "properties": {
+        "kernel": {"type": "string"},
+        "C": {"type": "number"},
+        "gamma": {"type": ["number", "string", "null"]}
+      }
+    },
+    "tuning_rows": {"type": "array"},
+    "fit_seconds": {"type": "number"},
+    "train_accuracy": {"type": "number"},
+    "val_accuracy": {"type": "number"},
+    "test_accuracy": {"type": "number"},
+    "train_report": {"type": "object"},
+    "val_report": {"type": "object"},
+    "test_report": {"type": "object"},
+    "confusion_matrix_test": {"type": "array"},
+    "retake_threshold": {"type": "number"},
+    "retake_rule": {"type": "string"},
+    "val_accepted_accuracy": {"type": ["number", "null"]},
+    "val_accepted_coverage": {"type": "number"},
+    "test_accepted_accuracy": {"type": ["number", "null"]},
+    "test_accepted_coverage": {"type": "number"},
+    "study_target_accuracy": {"type": "number"},
+    "study_line_met": {"type": "boolean"},
+    "loss_note": {"type": "string"}
+  }
+}

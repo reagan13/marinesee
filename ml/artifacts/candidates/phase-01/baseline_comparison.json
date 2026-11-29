@@ -1,0 +1,147 @@
+{
+  "kind": "baseline_comparison",
+  "created_at": "2026-11-18T15:52:42Z",
+  "control_id": "BASE-20261106",
+  "reference": {
+    "metrics": "ml/artifacts/v2/metrics.json",
+    "run_record": "ml/artifacts/runs/20261106T172238348Z-svm/record.md",
+    "record_started_at": "2026-11-06T17:03:00Z",
+    "record_recorded_at": "2026-11-06T17:22:38Z"
+  },
+  "reproduced": {
+    "summary": "ml/artifacts/candidates/phase-01/reproduction_summary.json",
+    "metrics": "ml/artifacts/candidates/phase-01/metrics.json",
+    "run_record": "ml/artifacts/candidates/phase-01/run_record.json"
+  },
+  "test_access": {
+    "decision": "D-010",
+    "label": "authorized baseline reproduction",
+    "note": "Evidence only; test locked for Phases 2-5."
+  },
+  "fields": {
+    "listed": {
+      "reference": 2175,
+      "reproduced": 2175,
+      "abs_delta": 0.0,
+      "pass": true
+    },
+    "kept": {
+      "reference": 2058,
+      "reproduced": 2058,
+      "abs_delta": 0.0,
+      "pass": true
+    },
+    "skipped": {
+      "reference": 117,
+      "reproduced": 117,
+      "abs_delta": 0.0,
+      "pass": true
+    },
+    "after_cap": {
+      "reference": 1632,
+      "reproduced": 1632,
+      "abs_delta": 0.0,
+      "pass": true
+    },
+    "train_real": {
+      "reference": 1142,
+      "reproduced": 1142,
+      "abs_delta": 0.0,
+      "pass": true
+    },
+    "train_augmented": {
+      "reference": 1667,
+      "reproduced": 1667,
+      "abs_delta": 0.0,
+      "pass": true
+    },
+    "val": {
+      "reference": 245,
+      "reproduced": 245,
+      "abs_delta": 0.0,
+      "pass": true
+    },
+    "test": {
+      "reference": 245,
+      "reproduced": 245,
+      "abs_delta": 0.0,
+      "pass": true
+    },
+    "val_accuracy": {
+      "reference": 0.5387755102040817,
+      "reproduced": 0.5387755102040817,
+      "abs_delta": 0.0,
+      "pass": true
+    },
+    "val_macro_f1": {
+      "reference": 0.47443749645258915,
+      "reproduced": 0.47443749645258915,
+      "abs_delta": 0.0,
+      "pass": true
+    },
+    "test_accuracy": {
+      "reference": 0.49387755102040815,
+      "reproduced": 0.49387755102040815,
+      "abs_delta": 0.0,
+      "pass": true
+    },
+    "test_macro_f1": {
+      "reference": 0.40568956658440986,
+      "reproduced": 0.40568956658440986,
+      "abs_delta": 0.0,
+      "pass": true
+    },
+    "threshold": {
+      "reference": 0.44,
+      "reproduced": 0.44,
+      "abs_delta": 0.0,
+      "pass": true
+    },
+    "val_accepted_accuracy": {
+      "reference": 0.6549295774647887,
+      "reproduced": 0.6549295774647887,
+      "abs_delta": 0.0,
+      "pass": true
+    },
+    "val_accepted_coverage": {
+      "reference": 0.5795918367346938,
+      "reproduced": 0.5795918367346938,
+      "abs_delta": 0.0,
+      "pass": true
+    },
+    "test_accepted_accuracy": {
+      "reference": 0.6,
+      "reproduced": 0.6,
+      "abs_delta": 0.0,
+      "pass": true
+    },
+    "test_accepted_coverage": {
+      "reference": 0.5918367346938775,
+      "reproduced": 0.5918367346938775,
+      "abs_delta": 0.0,
+      "pass": true
+    },
+    "best_params": {
+      "reference": {
+        "kernel": "rbf",
+        "C": 100.0,
+        "gamma": 0.01
+      },
+      "reproduced": {
+        "kernel": "rbf",
+        "C": 100.0,
+        "gamma": 0.01
+      },
+      "abs_delta": null,
+      "pass": true
+    },
+    "feature_version": {
+      "reference": "v3",
+      "reproduced": "v3",
+      "abs_delta": null,
+      "pass": true
+    }
+  },
+  "all_pass": true,
+  "reference_record_checked": true
+}

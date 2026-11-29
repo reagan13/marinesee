@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0",
+  "commit": "4189a49a41b99ce345230cfa720020f7aa4654d8",
+  "branch": "main",
+  "phase": "phase-01-baseline",
+  "data_root": "D:\\pepot\\marinesee\\assets\\species\\Seagrass",
+  "manifest_sha256": "6c073420a9f086e56c3df2e31a9cf8262129ef821135a240f474e32360a3eba8",
+  "split_fingerprint": "54502bc7fa7bac17ad75086fa685477cab1cd1489d36946451ea473f741127cf",
+  "seed": 42,
+  "feature_version": "v3",
+  "test_access_decision": "D-010",
+  "started_at": "2026-11-18T14:42:04Z",
+  "finished_at": "2026-11-18T14:57:42Z",
+  "recorded_at": "2026-11-18T14:57:42Z",
+  "run_id": "20261118T143742219Z",
+  "config": {
+    "max_per_class": 400,
+    "variant": "all",
+    "image_size": 256,
+    "augment": {
+      "splits": "train only",
+      "copies_per_photo": 3,
+      "max_per_class": 200,
+      "kinds": [
+        "hflip",
+        "rot15",
+        "rot-15",
+        "rot25",
+        "rot-25",
+        "scale85",
+        "scale115",
+        "bright-12",
+        "bright+12"
+      ],
+      "rotation_deg": [
+        15,
+        25
+      ],
+      "scale": [
+        0.85,
+        1.15
+      ],
+      "brightness": 0.12,
+      "hue": "unchanged",
+      "stop": "median real-train count of classes above the overall median, capped at 200"
+    },
+    "selection": {
+      "habitat_sky_fraction": 0.5,
+      "habitat_max_plant_fraction": 0.02,
+      "min_kept_per_class": 15,
+      "classes_below_minimum": [],
+      "habitat_frames_kept_by_waiver": 0,
+      "skip_reasons": {
+        "habitat": 106,
+        "duplicate": 11
+      },
+      "by_slug_listed": {
+        "cymodocea_rotundata": 158,
+        "cymodocea_serrulata": 87,
+        "enhalus_acoroides": 666,
+        "halodule_pinifolia": 85,
+        "halodule_uninervis": 375,
+        "halophila_minor": 24,
+        "halophila_ovalis": 619,
+        "syringodium_isoetifolium": 161
+      }
+    }
+  },
+  "counts": {
+    "listed": 2175,
+    "kept": 2058,
+    "skipped": 117,
+    "duplicates_dropped": 11,
+    "after_cap": 1632,
+    "n_train_real": 1142,
+    "n_train_augmented": 1667,
+    "n_val": 245,
+    "n_test": 245,
+    "train_real_counts": {
+      "cymodocea_rotundata": 104,
+      "cymodocea_serrulata": 58,
+      "enhalus_acoroides": 280,
+      "halodule_pinifolia": 53,
+      "halodule_uninervis": 243,
+      "halophila_minor": 16,
+      "halophila_ovalis": 280,
+      "syringodium_isoetifolium": 108
+    },
+    "train_class_counts": {
+      "cymodocea_rotundata": 200,
+      "cymodocea_serrulata": 200,
+      "enhalus_acoroides": 280,
+      "halodule_pinifolia": 200,
+      "halodule_uninervis": 243,
+      "halophila_minor": 64,
+      "halophila_ovalis": 280,
+      "syringodium_isoetifolium": 200
+    }
+  },
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.5.4",
+    "sklearn": "1.9.1",
+    "skimage": "0.26.0",
+    "scipy": "1.18.1",
+    "PIL": "12.3.0",
+    "joblib": "1.6.0",
+    "tqdm": "4.70.1"
+  },
+  "shared_files_unchanged": true,
+  "artifact_paths": {
+    "model": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-01\\svm_seagrass_phase01.joblib",
+    "label_map": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-01\\label_map.json",
+    "feature_spec": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-01\\feature_spec.json",
+    "metrics": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-01\\metrics.json",
+    "manifest": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-01\\split_manifest.json"
+  },
+  "notes": [
+    "Candidate artifact written to phase-01 directory only; baseline artifacts untouched.",
+    "No global append to ml/artifacts/run_log.* performed by this runner.",
+    "Test metrics are authorized baseline reproduction evidence only (D-010)."
+  ]
+}

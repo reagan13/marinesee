@@ -1,0 +1,188 @@
+{
+  "checked_at": "2026-11-18T15:37:09Z",
+  "schema_validation_sample": {
+    "pass": true,
+    "results": {
+      "run_record": {
+        "pass": true,
+        "valid": true,
+        "errors": []
+      },
+      "metrics": {
+        "pass": true,
+        "valid": true,
+        "errors": []
+      },
+      "provenance": {
+        "pass": true,
+        "valid": true,
+        "errors": []
+      }
+    }
+  },
+  "manifest_determinism": {
+    "pass": true,
+    "hash1": "6c073420a9f086e56c3df2e31a9cf8262129ef821135a240f474e32360a3eba8",
+    "hash2": "6c073420a9f086e56c3df2e31a9cf8262129ef821135a240f474e32360a3eba8",
+    "files_same": true,
+    "counts_same": true,
+    "split_fingerprints_same": true,
+    "matches_saved_manifest": true,
+    "matches_saved_split_fingerprint": true,
+    "skip_determinism_used": false
+  },
+  "schema_validation_artifacts": {
+    "pass": true,
+    "results": {
+      "run_record": {
+        "pass": true,
+        "valid": true,
+        "errors": []
+      },
+      "metrics": {
+        "pass": true,
+        "valid": true,
+        "errors": []
+      },
+      "provenance": {
+        "pass": true,
+        "valid": true,
+        "errors": []
+      }
+    }
+  },
+  "counts_consistency": {
+    "pass": true,
+    "checks": {
+      "train_real_counts_sum_equals_n_train_real": true,
+      "n_train_augmented_equals_train_class_counts_sum": true,
+      "after_cap_equals_train_val_test": true,
+      "by_slug_selected_sum_equals_after_cap": true,
+      "by_slug_kept_sum_equals_kept_after_dedup": true,
+      "listed_equals_kept_plus_skipped": true
+    },
+    "observed": {
+      "train_real_counts_sum": 1142,
+      "n_train_real": 1142,
+      "n_train_augmented": 1667,
+      "train_class_counts_sum": 1667,
+      "after_cap": 1632,
+      "manifest_kept_after_dedup": 2058,
+      "manifest_listed": 2175,
+      "metadata_kept": 2058,
+      "metadata_skipped": 117
+    }
+  },
+  "test_access": {
+    "pass": true,
+    "decision": "D-010",
+    "authorization": "D-010",
+    "note": "authorized baseline reproduction (D-010); not used for tuning"
+  },
+  "split_integrity": {
+    "pass": true,
+    "selected": 1632,
+    "train": 1142,
+    "val": 245,
+    "test": 245,
+    "no_file_in_two_splits": true
+  },
+  "exact_duplicates_across_splits": {
+    "pass": true,
+    "cross_split_exact_duplicates": [],
+    "count": 0
+  },
+  "manifest_hash": "6c073420a9f086e56c3df2e31a9cf8262129ef821135a240f474e32360a3eba8",
+  "split_fingerprint": "54502bc7fa7bac17ad75086fa685477cab1cd1489d36946451ea473f741127cf",
+  "counts": {
+    "listed": 2175,
+    "kept_after_dedup": 2058,
+    "duplicates_dropped": 11,
+    "after_cap": 1632,
+    "train": 1142,
+    "val": 245,
+    "test": 245,
+    "by_slug_listed": {
+      "cymodocea_rotundata": 158,
+      "cymodocea_serrulata": 87,
+      "enhalus_acoroides": 666,
+      "halodule_pinifolia": 85,
+      "halodule_uninervis": 375,
+      "halophila_minor": 24,
+      "halophila_ovalis": 619,
+      "syringodium_isoetifolium": 161
+    },
+    "by_slug_kept_after_dedup": {
+      "cymodocea_rotundata": 149,
+      "cymodocea_serrulata": 84,
+      "enhalus_acoroides": 634,
+      "halodule_pinifolia": 75,
+      "halodule_uninervis": 347,
+      "halophila_minor": 23,
+      "halophila_ovalis": 592,
+      "syringodium_isoetifolium": 154
+    },
+    "by_slug_selected_after_cap_split": {
+      "cymodocea_rotundata": 149,
+      "cymodocea_serrulata": 84,
+      "enhalus_acoroides": 400,
+      "halodule_pinifolia": 75,
+      "halodule_uninervis": 347,
+      "halophila_minor": 23,
+      "halophila_ovalis": 400,
+      "syringodium_isoetifolium": 154
+    },
+    "habitat_waived_slugs": []
+  },
+  "manifest_vs_shared_selection": {
+    "pass": true,
+    "by_slug_kept": {
+      "cymodocea_rotundata": {
+        "manifest": 149,
+        "shared": 149,
+        "match": true
+      },
+      "cymodocea_serrulata": {
+        "manifest": 84,
+        "shared": 84,
+        "match": true
+      },
+      "enhalus_acoroides": {
+        "manifest": 634,
+        "shared": 634,
+        "match": true
+      },
+      "halodule_pinifolia": {
+        "manifest": 75,
+        "shared": 75,
+        "match": true
+      },
+      "halodule_uninervis": {
+        "manifest": 347,
+        "shared": 347,
+        "match": true
+      },
+      "halophila_minor": {
+        "manifest": 23,
+        "shared": 23,
+        "match": true
+      },
+      "halophila_ovalis": {
+        "manifest": 592,
+        "shared": 592,
+        "match": true
+      },
+      "syringodium_isoetifolium": {
+        "manifest": 154,
+        "shared": 154,
+        "match": true
+      }
+    },
+    "listed_match": true,
+    "kept_after_dedup_match": true,
+    "manifest_kept_total": 2058,
+    "shared_kept_total": 2058,
+    "note": "select_leaf_frames called on the same data root; no split changed."
+  },
+  "all_pass": true
+}

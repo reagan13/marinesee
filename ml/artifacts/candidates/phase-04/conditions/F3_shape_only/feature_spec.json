@@ -1,0 +1,76 @@
+{
+  "version": "F3_shape_only",
+  "source_version": "v3",
+  "base_version": "v3",
+  "length": 18,
+  "indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "groups": {
+    "color": [
+      0,
+      102
+    ],
+    "texture": [
+      102,
+      138
+    ],
+    "shape_v2": [
+      138,
+      148
+    ],
+    "blade_tip": [
+      148,
+      156
+    ],
+    "shape_combined": [
+      138,
+      156
+    ]
+  },
+  "input": "prepared plant crop, 256x256 RGB",
+  "transform": "slice",
+  "condition_id": "F3_shape_only",
+  "family": "ablation",
+  "source_indices": [
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155
+  ],
+  "model_input_length": 18,
+  "no_learned_representation": true,
+  "units": 156,
+  "scaler": "StandardScaler fit on train only"
+}

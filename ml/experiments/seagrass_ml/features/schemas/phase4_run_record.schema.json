@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "phase4_run_record.schema.json",
+  "title": "Phase 4 run record",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "experiment_id",
+    "condition_id",
+    "phase",
+    "owner",
+    "date",
+    "recorded_at",
+    "started_at",
+    "finished_at",
+    "run_id",
+    "commit",
+    "data_root",
+    "manifest_sha256",
+    "split_fingerprint",
+    "seed",
+    "feature_version",
+    "feature_length",
+    "test_access_decision",
+    "config",
+    "changed_factor",
+    "control_id",
+    "command",
+    "environment",
+    "counts",
+    "copy_plan_summary",
+    "validation_metrics",
+    "train_metrics",
+    "confusion_matrix_val",
+    "train_val_gap_macro_f1",
+    "feature_spec",
+    "feature_spec_path",
+    "source_val_features_digest",
+    "transformed_val_features_digest",
+    "checks",
+    "test_access",
+    "model_path",
+    "runtime",
+    "artifacts",
+    "known_limitations",
+    "status",
+    "recommended_next_action"
+  ],
+  "properties": {
+    "schema_version": {"const": "phase4-1.0"},
+    "phase": {"const": "phase-04-feature-engineering"},
+    "seed": {"const": 42},
+    "feature_length": {"type": "integer", "minimum": 1},
+    "test_access_decision": {"type": "string"},
+    "test_access": {
+      "type": "object",
+      "required": ["accessed", "decision"],
+      "properties": {
+        "accessed": {"const": false},
+        "decision": {"type": "string"}
+      }
+    },
+    "status": {"const": "COMPLETE (pending review)"},
+    "known_limitations": {"type": "array", "items": {"type": "string"}},
+    "validation_metrics": {
+      "type": "object",
+      "required": ["accuracy", "macro_f1", "per_class"]
+    },
+    "train_metrics": {
+      "type": "object",
+      "required": ["accuracy", "macro_f1", "per_class"]
+    },
+    "feature_spec": {
+      "type": "object",
+      "required": ["version", "source_version", "length", "indices", "transform", "model_input_length", "no_learned_representation"],
+      "properties": {
+        "length": {"type": "integer", "minimum": 1},
+        "model_input_length": {"type": "integer", "minimum": 1},
+        "no_learned_representation": {"const": true}
+      }
+    }
+  },
+  "not": {
+    "anyOf": [
+      {"required": ["test_metrics"]},
+      {"required": ["test_accuracy"]},
+      {"required": ["test_report"]},
+      {"required": ["confusion_matrix_test"]},
+      {"required": ["test_predictions"]}
+    ]
+  }
+}

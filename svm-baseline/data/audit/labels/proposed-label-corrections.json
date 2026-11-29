@@ -1,0 +1,15 @@
+[
+  {
+    "evidence": "observation=https://www.inaturalist.org/observations/362276411; photo_id=661213811; fetched_at=2026-11-22T07:47:19+00:00",
+    "normalized_source_taxon_name": "Thalassia hemprichii",
+    "observation_id": "362276411",
+    "path": "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/362276411_1_inat.jpg",
+    "photo_id": "661213811",
+    "proposed_label": "Thalassia hemprichii",
+    "source_identification": "Thalassia hemprichii (species)",
+    "source_taxon_name": "Thalassia hemprichii",
+    "split": "train",
+    "status": "staged_not_applied",
+    "working_label": "Enhalus acoroides"
+  }
+]

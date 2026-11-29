@@ -1,0 +1,68 @@
+{
+  "augmentation": false,
+  "feature_source_sha256": "10e26e593a61a6c1a3e69a0d32c67824ca8eeb4bb0b2f3604466b58deb694bdb",
+  "feature_spec": {
+    "color": {
+      "bins": [
+        12,
+        8,
+        8
+      ],
+      "space": "Pillow HSV"
+    },
+    "dtype": "float64",
+    "edges": {
+      "grid": [
+        2,
+        2
+      ],
+      "orientation_bins": 9,
+      "weighted_by": "magnitude"
+    },
+    "length": 94,
+    "max_side": 192,
+    "preprocessing": "EXIF transpose, RGB, aspect-preserving Lanczos thumbnail",
+    "texture": {
+      "method": "uniform LBP",
+      "points": 8,
+      "radii": [
+        1,
+        2,
+        4
+      ]
+    },
+    "version": "nine-species-v1"
+  },
+  "fitted_class_weight": null,
+  "format": "marinesee-nine-species-prototype-v1",
+  "labels": [
+    "cymodocea_rotundata",
+    "cymodocea_serrulata",
+    "enhalus_acoroides",
+    "halodule_pinifolia",
+    "halodule_uninervis",
+    "halophila_minor",
+    "halophila_ovalis",
+    "syringodium_isoetifolium",
+    "thalassia_hemprichii"
+  ],
+  "model_sha256": "511e379f914bed6f6348e3a58f160cc312356da897c8637316a450c00c5c5740",
+  "probability": false,
+  "split_sha256": "0204819fcba7bc9397541e4b41013fed4f3f11ac0bbf1c18373de66c1db36670",
+  "status": "exploratory",
+  "svm": {
+    "C": 1.0,
+    "class_weight": null,
+    "gamma": "scale",
+    "kernel": "rbf"
+  },
+  "trials_sha256": "dded563b8200bd628ece10ebffff58afd3988dc8ca3b431cdc0e8e65e35ddd64",
+  "versions": {
+    "joblib": "1.6.0",
+    "numpy": "2.4.4",
+    "pillow": "12.2.0",
+    "scikit-image": "0.26.0",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.17.1"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "method": "dHash (PIL 9x8 grayscale difference, on load_prepared output)",
+  "threshold_hamming": 0,
+  "selected_images_audited": 1632,
+  "groups_found": 0,
+  "cross_split_groups": 0,
+  "items_in_cross_split_groups": 0,
+  "same_label_groups": 0,
+  "cross_label_groups": 0,
+  "groups": [],
+  "groups_truncated": 0,
+  "manifest_sha256": "6c073420a9f086e56c3df2e31a9cf8262129ef821135a240f474e32360a3eba8",
+  "split_fingerprint": "54502bc7fa7bac17ad75086fa685477cab1cd1489d36946451ea473f741127cf",
+  "audited_at": "2026-11-18T15:25:50Z",
+  "source_manifest": "ml\\artifacts\\candidates\\phase-01\\split_manifest.json",
+  "decision_reference": "D-003",
+  "note": "Report only. No split changed. Cross-split groups are leakage candidates; D-003 remains open until a group-aware split is approved."
+}

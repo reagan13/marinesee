@@ -1,0 +1,126 @@
+{
+  "deltas": {
+    "control": "P5-S0_control_rbf_C100_g0.01_none",
+    "rows": [
+      {
+        "delta_accuracy": 0.0,
+        "delta_macro_f1": 0.0,
+        "id": "P2-C1_control_none",
+        "material": false
+      },
+      {
+        "delta_accuracy": 0.0,
+        "delta_macro_f1": 0.0,
+        "id": "P3-A2_current",
+        "material": false
+      },
+      {
+        "delta_accuracy": 0.0,
+        "delta_macro_f1": 0.0,
+        "id": "P4-F0_v3_control",
+        "material": false
+      },
+      {
+        "delta_accuracy": 0.0,
+        "delta_macro_f1": 0.0,
+        "id": "P5-S0_control_rbf_C100_g0.01_none",
+        "material": false
+      }
+    ],
+    "threshold": 0.005
+  },
+  "justification": "All four approved winners are validation-equivalent controls. The documented tie-break prefers the configuration with no changed factors, a probability-enabled artifact for the validation-frozen threshold, and the later approved phase order.",
+  "phase": "phase-06-evaluation",
+  "ranking": [
+    "P5-S0_control_rbf_C100_g0.01_none",
+    "P4-F0_v3_control",
+    "P3-A2_current",
+    "P2-C1_control_none"
+  ],
+  "rejected": [
+    "P4-F0_v3_control",
+    "P3-A2_current",
+    "P2-C1_control_none"
+  ],
+  "schema_version": "phase6-1.0",
+  "selected": "P5-S0_control_rbf_C100_g0.01_none",
+  "selection_metric": "validation_macro_f1",
+  "test_access": {
+    "accessed": false,
+    "decision": "locked (D-012/D-016)",
+    "note": "Test rows counted from the manifest only; no test image opened, loaded, featurized, or scored."
+  },
+  "threshold": {
+    "fit_scope": "validation only",
+    "retake_rule": "best accepted accuracy with coverage >= 0.50",
+    "retake_threshold": 0.44,
+    "study_line_met": false,
+    "val_accepted": 142,
+    "val_accepted_accuracy": 0.6549295774647887,
+    "val_accepted_coverage": 0.5795918367346938
+  },
+  "validation": {
+    "accuracy": 0.5387755102040817,
+    "labels": [
+      "cymodocea_rotundata",
+      "cymodocea_serrulata",
+      "enhalus_acoroides",
+      "halodule_pinifolia",
+      "halodule_uninervis",
+      "halophila_minor",
+      "halophila_ovalis",
+      "syringodium_isoetifolium"
+    ],
+    "macro_f1": 0.47443749645258915,
+    "per_class": {
+      "cymodocea_rotundata": {
+        "f1": 0.2857142857142857,
+        "precision": 0.4166666666666667,
+        "recall": 0.21739130434782608,
+        "support": 23
+      },
+      "cymodocea_serrulata": {
+        "f1": 0.46153846153846156,
+        "precision": 0.46153846153846156,
+        "recall": 0.46153846153846156,
+        "support": 13
+      },
+      "enhalus_acoroides": {
+        "f1": 0.7086614173228346,
+        "precision": 0.6716417910447762,
+        "recall": 0.75,
+        "support": 60
+      },
+      "halodule_pinifolia": {
+        "f1": 0.23529411764705882,
+        "precision": 0.3333333333333333,
+        "recall": 0.18181818181818182,
+        "support": 11
+      },
+      "halodule_uninervis": {
+        "f1": 0.4444444444444444,
+        "precision": 0.4,
+        "recall": 0.5,
+        "support": 52
+      },
+      "halophila_minor": {
+        "f1": 0.5,
+        "precision": 1.0,
+        "recall": 0.3333333333333333,
+        "support": 3
+      },
+      "halophila_ovalis": {
+        "f1": 0.5641025641025641,
+        "precision": 0.5789473684210527,
+        "recall": 0.55,
+        "support": 60
+      },
+      "syringodium_isoetifolium": {
+        "f1": 0.5957446808510638,
+        "precision": 0.5833333333333334,
+        "recall": 0.6086956521739131,
+        "support": 23
+      }
+    }
+  }
+}

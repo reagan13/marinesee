@@ -1,0 +1,234 @@
+{
+  "accepted": {
+    "accepted": 145,
+    "accuracy": 0.6,
+    "coverage": 0.5918367346938775,
+    "errors": 58,
+    "threshold": 0.44
+  },
+  "confusion": {
+    "labels": [
+      "cymodocea_rotundata",
+      "cymodocea_serrulata",
+      "enhalus_acoroides",
+      "halodule_pinifolia",
+      "halodule_uninervis",
+      "halophila_minor",
+      "halophila_ovalis",
+      "syringodium_isoetifolium"
+    ],
+    "matrix": [
+      [
+        8,
+        0,
+        0,
+        0,
+        6,
+        0,
+        5,
+        3
+      ],
+      [
+        2,
+        6,
+        1,
+        0,
+        0,
+        0,
+        3,
+        1
+      ],
+      [
+        3,
+        0,
+        35,
+        1,
+        9,
+        0,
+        10,
+        2
+      ],
+      [
+        0,
+        0,
+        2,
+        5,
+        3,
+        0,
+        1,
+        0
+      ],
+      [
+        3,
+        1,
+        5,
+        2,
+        30,
+        0,
+        6,
+        5
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        2,
+        1,
+        8,
+        3,
+        14,
+        0,
+        30,
+        2
+      ],
+      [
+        3,
+        3,
+        3,
+        1,
+        5,
+        0,
+        1,
+        7
+      ]
+    ]
+  },
+  "counts": {
+    "loaded": 245,
+    "scored": 245,
+    "test": 245
+  },
+  "feature_parity": {
+    "checked": 245,
+    "labels_checked": 8,
+    "max_abs_diff": 0.0,
+    "mismatches": [],
+    "pass": true,
+    "scope": "validation rows only; test rows not opened",
+    "seconds": 48.49043020000681
+  },
+  "freeze_sha256": "461187652363f354e85762684775ccc15b470d6f7376287473cd179abe3770f4",
+  "model_sha256": "a38aa57811f16484aa0dafb7bb7dae75e83a4236196b7a13e1c033d58ab58f7c",
+  "phase": "phase-06-evaluation",
+  "raw": {
+    "accuracy": 0.49387755102040815,
+    "labels": [
+      "cymodocea_rotundata",
+      "cymodocea_serrulata",
+      "enhalus_acoroides",
+      "halodule_pinifolia",
+      "halodule_uninervis",
+      "halophila_minor",
+      "halophila_ovalis",
+      "syringodium_isoetifolium"
+    ],
+    "macro_f1": 0.40568956658440986,
+    "per_class": {
+      "cymodocea_rotundata": {
+        "f1": 0.36363636363636365,
+        "precision": 0.36363636363636365,
+        "recall": 0.36363636363636365,
+        "support": 22
+      },
+      "cymodocea_serrulata": {
+        "f1": 0.5,
+        "precision": 0.5454545454545454,
+        "recall": 0.46153846153846156,
+        "support": 13
+      },
+      "enhalus_acoroides": {
+        "f1": 0.6086956521739131,
+        "precision": 0.6363636363636364,
+        "recall": 0.5833333333333334,
+        "support": 60
+      },
+      "halodule_pinifolia": {
+        "f1": 0.43478260869565216,
+        "precision": 0.4166666666666667,
+        "recall": 0.45454545454545453,
+        "support": 11
+      },
+      "halodule_uninervis": {
+        "f1": 0.5,
+        "precision": 0.4411764705882353,
+        "recall": 0.5769230769230769,
+        "support": 52
+      },
+      "halophila_minor": {
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "support": 4
+      },
+      "halophila_ovalis": {
+        "f1": 0.5128205128205128,
+        "precision": 0.5263157894736842,
+        "recall": 0.5,
+        "support": 60
+      },
+      "syringodium_isoetifolium": {
+        "f1": 0.32558139534883723,
+        "precision": 0.35,
+        "recall": 0.30434782608695654,
+        "support": 23
+      }
+    }
+  },
+  "runtime": {
+    "feature_seconds": 47.87933680001879,
+    "inference_seconds": 0.059222200012300164,
+    "rows": 245
+  },
+  "schema_version": "phase6-1.0",
+  "status": "COMPLETE (official test scored once; pending orchestrator review)",
+  "study_line": {
+    "accepted_accuracy_met": false,
+    "accepted_coverage_met": true,
+    "accepted_study_line_met": false,
+    "raw_accuracy_met": false,
+    "target": 0.85
+  },
+  "test_access": {
+    "accessed": true,
+    "accessed_at": "2026-11-18T21:37:16Z",
+    "commit": "4189a49a41b99ce345230cfa720020f7aa4654d8",
+    "decision": "D-018 (official test access)",
+    "feature_parity": {
+      "checked": 245,
+      "labels_checked": 8,
+      "max_abs_diff": 0.0,
+      "mismatches": [],
+      "pass": true,
+      "scope": "validation rows only; test rows not opened",
+      "seconds": 48.49043020000681
+    },
+    "feature_pipeline": "ml.src.preprocess.load_prepared -> ml.src.features.extract_vector(v3)",
+    "freeze_sha256": "461187652363f354e85762684775ccc15b470d6f7376287473cd179abe3770f4",
+    "model_sha256": "a38aa57811f16484aa0dafb7bb7dae75e83a4236196b7a13e1c033d58ab58f7c",
+    "operator": "Agent 6 (authorized by human project owner via D-018)",
+    "phase": "phase-06-evaluation",
+    "prohibited_after_access": [
+      "model change",
+      "feature change",
+      "threshold change",
+      "split or label change",
+      "second test run",
+      "post-test tuning"
+    ],
+    "runs_completed": 1,
+    "schema_version": "phase6-1.0",
+    "test_images_opened": 245,
+    "test_rows_in_manifest": 245,
+    "test_rows_loaded": 245,
+    "test_scored": true,
+    "x_test_sha256": "653a7a5fe78df7cfaebc8a469625a68311006b8e4ac672b278383b5922f83e74"
+  },
+  "threshold": 0.44
+}

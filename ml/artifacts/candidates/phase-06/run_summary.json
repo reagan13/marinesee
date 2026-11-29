@@ -1,0 +1,22 @@
+{
+  "accepted_accuracy": 0.6,
+  "accepted_coverage": 0.5918367346938775,
+  "freeze_sha256": "461187652363f354e85762684775ccc15b470d6f7376287473cd179abe3770f4",
+  "phase": "phase-06-evaluation",
+  "raw_accuracy": 0.49387755102040815,
+  "raw_macro_f1": 0.40568956658440986,
+  "report": "D:\\pepot\\marinesee\\reports\\PHASE_6_SELECTION.md",
+  "report_sha256": "c2059d978879fb7c298f1fd84abbb62eee0175a558b551b1e96e979c23547256",
+  "runs_completed": 1,
+  "schema_version": "phase6-1.0",
+  "selected": "P5-S0_control_rbf_C100_g0.01_none",
+  "status": "COMPLETE (official test scored once; pending orchestrator review)",
+  "study_line": {
+    "accepted_accuracy_met": false,
+    "accepted_coverage_met": true,
+    "accepted_study_line_met": false,
+    "raw_accuracy_met": false,
+    "target": 0.85
+  },
+  "test_rows_loaded": 245
+}

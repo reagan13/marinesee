@@ -1,0 +1,101 @@
+path,group,working_label,oof_prediction,oof_confidence,oof_margin,flag_method
+assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/28784598_4_inat.jpg,inaturalist:28784598,Halodule pinifolia,Thalassia hemprichii,0.000426,-0.778395,cleanlab
+assets/species/Seagrass/Syringodium isoetifolium dataset (all)/inaturalist/340711278_2_inat.jpg,inaturalist:340711278,Syringodium isoetifolium,Thalassia hemprichii,0.012074,-0.755041,cleanlab
+assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/133704230_1_inat.jpg,inaturalist:133704230,Halophila ovalis,Halodule pinifolia,0.036709,-0.738281,cleanlab
+assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/27458160_8_inat.jpg,inaturalist:27458160,Halodule uninervis,Enhalus acoroides,0.001174,-0.735255,cleanlab
+assets/species/Seagrass/Syringodium isoetifolium dataset (all)/inaturalist/330855663_1_inat.jpg,inaturalist:330855663,Syringodium isoetifolium,Thalassia hemprichii,0.001172,-0.732967,cleanlab
+assets/species/Seagrass/Syringodium isoetifolium dataset (all)/inaturalist/110679443_9_inat.jpeg,inaturalist:110679443,Syringodium isoetifolium,Cymodocea rotundata,0.000421,-0.730581,cleanlab
+assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/169147806_1_inat.jpeg,inaturalist:169147806,Enhalus acoroides,Cymodocea rotundata,0.038068,-0.728224,cleanlab
+assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/33633071_5_inat.jpg,inaturalist:33633071,Halophila ovalis,Halodule uninervis,0.01281,-0.728197,cleanlab
+assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/214300933_1_inat.jpeg,inaturalist:214300933,Halodule uninervis,Thalassia hemprichii,0.012961,-0.727698,cleanlab
+assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/324321796_2_inat.jpg,inaturalist:324321796,Thalassia hemprichii,Enhalus acoroides,0.003765,-0.726282,cleanlab
+assets/species/Seagrass/Cymodocea serrulata dataset (all)/inaturalist/190104357_3_inat.jpeg,inaturalist:190104357,Cymodocea serrulata,Thalassia hemprichii,0.00038,-0.717458,cleanlab
+assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/328174196_2_inat.jpg,inaturalist:328174196,Halodule uninervis,Enhalus acoroides,0.035953,-0.715394,cleanlab
+assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/143346770_8_inat.jpeg,inaturalist:143346770,Enhalus acoroides,Cymodocea rotundata,0.034715,-0.714086,cleanlab
+assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/71567467_1_inat.jpeg,inaturalist:71567467,Halophila ovalis,Thalassia hemprichii,0.031523,-0.713949,cleanlab
+assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/169147806_4_inat.jpeg,inaturalist:169147806,Enhalus acoroides,Halophila ovalis,0.034998,-0.713124,cleanlab
+assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/36160818_2_inat.jpg,inaturalist:36160818,Thalassia hemprichii,Enhalus acoroides,0.003308,-0.710325,cleanlab
+assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/252234971_2_inat.jpeg,inaturalist:252234971,Enhalus acoroides,Halodule uninervis,0.003118,-0.709788,cleanlab
+assets/species/Seagrass/Syringodium isoetifolium dataset (all)/inaturalist/342894988_1_inat.jpg,inaturalist:342894988,Syringodium isoetifolium,Cymodocea rotundata,0.000376,-0.707667,cleanlab
+assets/species/Seagrass/Syringodium isoetifolium dataset (all)/inaturalist/252194052_3_inat.jpeg,inaturalist:252194052,Syringodium isoetifolium,Halodule pinifolia,0.035193,-0.70681,cleanlab
+assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/337135661_1_inat.jpg,inaturalist:337135661,Halodule uninervis,Halophila ovalis,0.000999,-0.706617,cleanlab
+assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/272548178_1_inat.jpg,inaturalist:272548178,Enhalus acoroides,Halophila ovalis,0.009145,-0.706541,cleanlab
+assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/39784288_3_inat.jpeg,inaturalist:39784288,Halophila ovalis,Enhalus acoroides,0.001014,-0.706054,cleanlab
+assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/188880816_1_inat.jpeg,inaturalist:188880816,Halodule uninervis,Thalassia hemprichii,0.003024,-0.704122,cleanlab
+assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/325451878_2_inat.jpg,inaturalist:325451878,Halodule uninervis,Thalassia hemprichii,0.00108,-0.703607,cleanlab
+assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/307697860_1_inat.jpg,inaturalist:307697860,Halodule uninervis,Cymodocea rotundata,0.000404,-0.702633,cleanlab
+assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/197476125_1_inat.jpeg,inaturalist:197476125,Cymodocea rotundata,Halodule uninervis,0.035311,-0.702423,cleanlab
+assets/species/Seagrass/Cymodocea serrulata dataset (all)/inaturalist/111311525_9_inat.jpeg,inaturalist:111311525,Cymodocea serrulata,Halophila ovalis,0.000389,-0.701727,cleanlab
+assets/species/Seagrass/Cymodocea serrulata dataset (all)/inaturalist/257226958_1_inat.png,inaturalist:257226958,Cymodocea serrulata,Thalassia hemprichii,0.001085,-0.701714,cleanlab
+assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/174647492_5_inat.jpeg,inaturalist:174647492,Halophila ovalis,Thalassia hemprichii,0.034661,-0.701231,cleanlab
+assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/100367447_3_inat.jpeg,inaturalist:100367447,Halodule uninervis,Syringodium isoetifolium,0.035148,-0.699767,cleanlab
+assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/106888077_1_inat.jpg,inaturalist:106888077,Enhalus acoroides,Thalassia hemprichii,0.011474,-0.699036,cleanlab
+assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/320747357_1_inat.jpg,inaturalist:320747357,Halodule uninervis,Cymodocea serrulata,0.034047,-0.697765,cleanlab
+assets/species/Seagrass/Syringodium isoetifolium dataset (all)/inaturalist/14350115_1_inat.jpg,inaturalist:14350115,Syringodium isoetifolium,Thalassia hemprichii,0.034326,-0.697686,cleanlab
+assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/144013765_2_inat.jpeg,inaturalist:144013765,Enhalus acoroides,Halodule uninervis,0.035825,-0.696244,cleanlab
+assets/species/Seagrass/Cymodocea serrulata dataset (all)/inaturalist/111311525_1_inat.jpeg,inaturalist:111311525,Cymodocea serrulata,Enhalus acoroides,0.003797,-0.695218,cleanlab
+assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/96337836_9_inat.jpg,inaturalist:96337836,Thalassia hemprichii,Halophila ovalis,0.035676,-0.69412,cleanlab
+assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/1034866_1_inat.jpg,inaturalist:1034866,Halodule uninervis,Cymodocea rotundata,0.0116,-0.691072,cleanlab
+assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/367381032_8_inat.jpg,inaturalist:367381032,Halodule uninervis,Halophila ovalis,0.002926,-0.677648,cleanlab
+assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/337135661_7_inat.jpg,inaturalist:337135661,Halodule uninervis,Syringodium isoetifolium,0.001013,-0.675747,cleanlab
+assets/species/Seagrass/Cymodocea serrulata dataset (all)/inaturalist/148109306_1_inat.jpg,inaturalist:148109306,Cymodocea serrulata,Syringodium isoetifolium,0.000355,-0.673436,cleanlab
+assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/326891855_1_inat.jpg,inaturalist:326891855,Enhalus acoroides,Halophila ovalis,0.008915,-0.672576,cleanlab
+assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/174647492_6_inat.jpeg,inaturalist:174647492,Halophila ovalis,Thalassia hemprichii,0.011189,-0.670689,cleanlab
+assets/species/Seagrass/Syringodium isoetifolium dataset (all)/inaturalist/315848847_1_inat.jpg,inaturalist:315848847,Syringodium isoetifolium,Thalassia hemprichii,0.09063,-0.667666,cleanlab
+assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/328615684_3_inat.jpg,inaturalist:328615684,Enhalus acoroides,Thalassia hemprichii,0.010842,-0.666942,cleanlab
+assets/species/Seagrass/Syringodium isoetifolium dataset (all)/inaturalist/196080441_1_inat.jpg,inaturalist:196080441,Syringodium isoetifolium,Halodule uninervis,0.000994,-0.666024,cleanlab
+assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/120929227_1_inat.jpeg,inaturalist:120929227,Halodule uninervis,Halophila ovalis,0.00284,-0.665212,cleanlab
+assets/species/Seagrass/Syringodium isoetifolium dataset (all)/inaturalist/196080441_2_inat.jpg,inaturalist:196080441,Syringodium isoetifolium,Halodule uninervis,0.002826,-0.6645,cleanlab
+assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/265268299_1_inat.jpeg,inaturalist:265268299,Halodule uninervis,Thalassia hemprichii,0.003017,-0.664363,cleanlab
+assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/153905837_1_inat.jpeg,inaturalist:153905837,Cymodocea rotundata,Syringodium isoetifolium,0.011976,-0.664047,cleanlab
+assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/125930350_2_inat.jpg,inaturalist:125930350,Halophila ovalis,Thalassia hemprichii,0.092086,-0.664017,cleanlab
+assets/species/Seagrass/Syringodium isoetifolium dataset (all)/inaturalist/209976765_1_inat.jpg,inaturalist:209976765,Syringodium isoetifolium,Enhalus acoroides,0.003576,-0.663441,cleanlab
+assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/120773034_1_inat.jpeg,inaturalist:120773034,Halophila ovalis,Thalassia hemprichii,0.002862,-0.662329,cleanlab
+assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/388420356_1_inat.jpg,inaturalist:388420356,Cymodocea rotundata,Thalassia hemprichii,0.011282,-0.66012,cleanlab
+assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/341897123_1_inat.jpg,inaturalist:341897123,Cymodocea rotundata,Halodule pinifolia,0.000409,-0.659849,cleanlab
+assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/325972571_3_inat.jpg,inaturalist:325972571,Halodule pinifolia,Halodule uninervis,0.003727,-0.659013,cleanlab
+assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/145554566_1_inat.jpeg,inaturalist:145554566,Halophila ovalis,Syringodium isoetifolium,0.011004,-0.658824,cleanlab
+assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/20544708_1_inat.jpg,inaturalist:20544708,Halodule uninervis,Syringodium isoetifolium,0.003628,-0.656905,cleanlab
+assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/377676172_1_inat.jpg,inaturalist:377676172,Halodule uninervis,Syringodium isoetifolium,0.101211,-0.65629,cleanlab
+assets/species/Seagrass/Cymodocea serrulata dataset (all)/inaturalist/144344560_1_inat.jpeg,inaturalist:144344560,Cymodocea serrulata,Halodule uninervis,0.09371,-0.655046,cleanlab
+assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/106888067_1_inat.jpg,inaturalist:106888067,Enhalus acoroides,Halophila ovalis,0.002989,-0.654887,cleanlab
+assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/122147318_1_inat.jpeg,inaturalist:122147318,Cymodocea rotundata,Syringodium isoetifolium,0.029285,-0.654524,cleanlab
+assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/370598723_1_inat.jpg,inaturalist:370598723,Halodule uninervis,Thalassia hemprichii,0.023562,-0.654366,cleanlab
+assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/337135661_6_inat.jpg,inaturalist:337135661,Halodule uninervis,Thalassia hemprichii,0.000978,-0.651772,cleanlab
+assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/336230404_1_inat.jpg,inaturalist:336230404,Thalassia hemprichii,Enhalus acoroides,0.092041,-0.651762,cleanlab
+assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/138647533_4_inat.jpeg,inaturalist:138647533,Halodule pinifolia,Halodule uninervis,0.003673,-0.651691,cleanlab
+assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/255187965_1_inat.jpg,inaturalist:255187965,Enhalus acoroides,Thalassia hemprichii,0.00347,-0.651555,cleanlab
+assets/species/Seagrass/Halophila minor dataset (all)/inaturalist/390248441_2_inat.jpg,inaturalist:390248441,Halophila minor,Halophila ovalis,0.000121,-0.651391,cleanlab
+assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/273743240_1_inat.jpeg,inaturalist:273743240,Cymodocea rotundata,Thalassia hemprichii,0.001006,-0.651383,cleanlab
+assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/20325466_1_inat.jpeg,inaturalist:20325466,Cymodocea rotundata,Syringodium isoetifolium,0.096254,-0.650706,cleanlab
+assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/19727454_1_inat.jpg,inaturalist:19727454,Cymodocea rotundata,Thalassia hemprichii,0.007232,-0.650334,cleanlab
+assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/370897944_1_inat.jpg,inaturalist:370897944,Halodule uninervis,Thalassia hemprichii,0.008738,-0.650308,cleanlab
+assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/33633152_3_inat.jpg,inaturalist:33633152,Halodule pinifolia,Halodule uninervis,0.000991,-0.650303,cleanlab
+assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/340949973_1_inat.jpg,inaturalist:340949973,Cymodocea rotundata,Thalassia hemprichii,0.00287,-0.649774,cleanlab
+assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/19727712_1_inat.jpg,inaturalist:19727712,Halodule pinifolia,Halophila ovalis,0.000331,-0.649443,cleanlab
+assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/391334141_1_inat.jpg,inaturalist:391334141,Enhalus acoroides,Thalassia hemprichii,0.00292,-0.649402,cleanlab
+assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/175504193_1_inat.jpg,inaturalist:175504193,Cymodocea rotundata,Thalassia hemprichii,0.000337,-0.64907,cleanlab
+assets/species/Seagrass/Syringodium isoetifolium dataset (all)/inaturalist/66131775_2_inat.jpeg,inaturalist:66131775,Syringodium isoetifolium,Halodule pinifolia,0.02847,-0.649023,cleanlab
+assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/190523237_2_inat.jpg,inaturalist:190523237,Halodule uninervis,Syringodium isoetifolium,0.029927,-0.648888,cleanlab
+assets/species/Seagrass/Cymodocea serrulata dataset (all)/inaturalist/39697431_1_inat.jpeg,inaturalist:39697431,Cymodocea serrulata,Thalassia hemprichii,0.000918,-0.648778,cleanlab
+assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/352410467_1_inat.jpg,inaturalist:352410467,Halodule uninervis,Thalassia hemprichii,0.010127,-0.648619,cleanlab
+assets/species/Seagrass/Cymodocea serrulata dataset (all)/inaturalist/57307787_2_inat.jpeg,inaturalist:57307787,Cymodocea serrulata,Thalassia hemprichii,0.000351,-0.648519,cleanlab
+assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/16989429_1_inat.jpeg,inaturalist:16989429,Halodule pinifolia,Thalassia hemprichii,0.000328,-0.648314,cleanlab
+assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/277618587_1_inat.jpeg,inaturalist:277618587,Halodule pinifolia,Syringodium isoetifolium,0.000324,-0.648007,cleanlab
+assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/367381032_10_inat.jpg,inaturalist:367381032,Halodule uninervis,Halophila ovalis,0.000964,-0.647817,cleanlab
+assets/species/Seagrass/Cymodocea serrulata dataset (all)/inaturalist/192629049_1_inat.jpeg,inaturalist:192629049,Cymodocea serrulata,Thalassia hemprichii,0.007175,-0.647757,cleanlab
+assets/species/Seagrass/Cymodocea serrulata dataset (all)/inaturalist/14350116_2_inat.jpg,inaturalist:14350116,Cymodocea serrulata,Enhalus acoroides,0.000958,-0.647753,cleanlab
+assets/species/Seagrass/Cymodocea serrulata dataset (all)/inaturalist/196737081_1_inat.jpg,inaturalist:196737081,Cymodocea serrulata,Halodule uninervis,0.000354,-0.647668,cleanlab
+assets/species/Seagrass/Cymodocea serrulata dataset (all)/inaturalist/90526052_1_inat.jpg,inaturalist:90526052,Cymodocea serrulata,Thalassia hemprichii,0.002841,-0.647491,cleanlab
+assets/species/Seagrass/Syringodium isoetifolium dataset (all)/inaturalist/110679443_13_inat.jpeg,inaturalist:110679443,Syringodium isoetifolium,Halophila ovalis,0.000331,-0.647273,cleanlab
+assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/16989429_2_inat.jpeg,inaturalist:16989429,Halodule pinifolia,Halophila ovalis,0.000341,-0.647133,cleanlab
+assets/species/Seagrass/Syringodium isoetifolium dataset (all)/inaturalist/315848847_2_inat.jpg,inaturalist:315848847,Syringodium isoetifolium,Enhalus acoroides,0.001123,-0.646896,cleanlab
+assets/species/Seagrass/Cymodocea rotundata dataset/inaturalist/41547438_1_inat.jpg,inaturalist:41547438,Cymodocea rotundata,Syringodium isoetifolium,0.007382,-0.646528,cleanlab
+assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/337135661_2_inat.jpg,inaturalist:337135661,Halodule uninervis,Halophila ovalis,0.000915,-0.646465,cleanlab
+assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/337135661_4_inat.jpg,inaturalist:337135661,Halodule uninervis,Thalassia hemprichii,0.000953,-0.646012,cleanlab
+assets/species/Seagrass/Syringodium isoetifolium dataset (all)/inaturalist/66131775_1_inat.jpeg,inaturalist:66131775,Syringodium isoetifolium,Halodule pinifolia,0.027882,-0.645927,cleanlab
+assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/153722579_1_inat.jpg,inaturalist:153722579,Halodule pinifolia,Thalassia hemprichii,0.000345,-0.64588,cleanlab
+assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/194874310_1_inat.jpeg,inaturalist:194874310,Halodule uninervis,Thalassia hemprichii,0.009496,-0.645868,cleanlab
+assets/species/Seagrass/Halodule uninervis dataset (all)/inaturalist/14350111_3_inat.jpg,inaturalist:14350111,Halodule uninervis,Thalassia hemprichii,0.002928,-0.64586,cleanlab
+assets/species/Seagrass/Cymodocea serrulata dataset (all)/inaturalist/143027089_1_inat.jpg,inaturalist:143027089,Cymodocea serrulata,Thalassia hemprichii,0.00284,-0.645848,cleanlab
+assets/species/Seagrass/Halodule pinifolia dataset (all)/inaturalist/214535274_1_inat.jpg,inaturalist:214535274,Halodule pinifolia,Halodule uninervis,0.000415,-0.645791,cleanlab

@@ -1,0 +1,29 @@
+{
+  "phase": "phase-04-feature-engineering",
+  "owner": "Agent 4",
+  "decision": "D-014 (Phase 4 authorization)",
+  "manifest_path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-01\\split_manifest.json",
+  "data_root": "D:\\pepot\\marinesee\\assets\\species\\Seagrass",
+  "commit": "4189a49a41b99ce345230cfa720020f7aa4654d8",
+  "manifest_sha256": "6c073420a9f086e56c3df2e31a9cf8262129ef821135a240f474e32360a3eba8",
+  "split_fingerprint": "54502bc7fa7bac17ad75086fa685477cab1cd1489d36946451ea473f741127cf",
+  "counts": {
+    "listed": 2175,
+    "kept_after_dedup": 2058,
+    "duplicates_dropped": 11,
+    "after_cap": 1632,
+    "train": 1142,
+    "val": 245,
+    "test": 245
+  },
+  "order_replay": {
+    "used": true,
+    "purpose": "recover Phase 1 train order so base augmentation reproduces exactly",
+    "membership_authority": "frozen manifest",
+    "membership_match": true
+  },
+  "test_rows_counted": 245,
+  "test_rows_loaded": 0,
+  "phase3_cache": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-03\\features_cache.npz",
+  "phase4_cache": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\features_cache.npz"
+}

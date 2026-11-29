@@ -1,0 +1,1 @@
+| P4-FEATURE | 4 | Agent 4 | 2026-11-18T19:35:07Z | `4189a49a41b99ce345230cfa720020f7aa4654d8` | feature candidates | control `F0_v3_control` val macro F1 `0.474437`; winner `F0_v3_control` `0.474437`; delta `+0.000000`; all checks `True`; test loaded `0` | COMPLETE (pending review) | `ml/artifacts/candidates/phase-04/` |

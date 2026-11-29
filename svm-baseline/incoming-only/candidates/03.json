@@ -1,0 +1,11 @@
+{
+  "index": 3,
+  "settings": {
+    "kernel": "linear",
+    "C": 1,
+    "gamma": null,
+    "class_weight": "balanced"
+  },
+  "accuracy": 0.6886886886886887,
+  "macro_f1": 0.6537695276855691
+}

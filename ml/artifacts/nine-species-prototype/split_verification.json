@@ -1,0 +1,209 @@
+{
+  "allocation_seed": 42,
+  "excluded_protected_groups": 228,
+  "historical_manifest_sha256": "493bbf3d2279675df93d2e808e62c7db21e9e4bb29c9d8b9328c84acfe809cf8",
+  "historical_test_observations_checked_by_metadata": 229,
+  "historical_test_photos_checked_by_metadata": 245,
+  "review_manifest_sha256": "66465dd1a06b7f84d57607d1db8b95275d0dec97c7736253ffd40d82f8706953",
+  "split_sha256": "0204819fcba7bc9397541e4b41013fed4f3f11ac0bbf1c18373de66c1db36670",
+  "support": {
+    "cymodocea_rotundata": {
+      "development": {
+        "cleared_photos": 2,
+        "groups": 50,
+        "photos": 79
+      },
+      "test": {
+        "cleared_photos": 1,
+        "groups": 1,
+        "photos": 1
+      },
+      "validation_0": {
+        "cleared_photos": 1,
+        "groups": 1,
+        "photos": 1
+      },
+      "validation_1": {
+        "cleared_photos": 1,
+        "groups": 1,
+        "photos": 1
+      }
+    },
+    "cymodocea_serrulata": {
+      "development": {
+        "cleared_photos": 2,
+        "groups": 23,
+        "photos": 34
+      },
+      "test": {
+        "cleared_photos": 1,
+        "groups": 1,
+        "photos": 1
+      },
+      "validation_0": {
+        "cleared_photos": 1,
+        "groups": 1,
+        "photos": 1
+      },
+      "validation_1": {
+        "cleared_photos": 1,
+        "groups": 1,
+        "photos": 1
+      }
+    },
+    "enhalus_acoroides": {
+      "development": {
+        "cleared_photos": 2,
+        "groups": 297,
+        "photos": 399
+      },
+      "test": {
+        "cleared_photos": 1,
+        "groups": 1,
+        "photos": 1
+      },
+      "validation_0": {
+        "cleared_photos": 1,
+        "groups": 1,
+        "photos": 1
+      },
+      "validation_1": {
+        "cleared_photos": 1,
+        "groups": 1,
+        "photos": 1
+      }
+    },
+    "halodule_pinifolia": {
+      "development": {
+        "cleared_photos": 0,
+        "groups": 24,
+        "photos": 31
+      },
+      "test": {
+        "cleared_photos": 0,
+        "groups": 0,
+        "photos": 0
+      },
+      "validation_0": {
+        "cleared_photos": 0,
+        "groups": 0,
+        "photos": 0
+      },
+      "validation_1": {
+        "cleared_photos": 0,
+        "groups": 0,
+        "photos": 0
+      }
+    },
+    "halodule_uninervis": {
+      "development": {
+        "cleared_photos": 2,
+        "groups": 116,
+        "photos": 159
+      },
+      "test": {
+        "cleared_photos": 0,
+        "groups": 0,
+        "photos": 0
+      },
+      "validation_0": {
+        "cleared_photos": 1,
+        "groups": 1,
+        "photos": 1
+      },
+      "validation_1": {
+        "cleared_photos": 1,
+        "groups": 1,
+        "photos": 1
+      }
+    },
+    "halophila_minor": {
+      "development": {
+        "cleared_photos": 0,
+        "groups": 5,
+        "photos": 6
+      },
+      "test": {
+        "cleared_photos": 0,
+        "groups": 0,
+        "photos": 0
+      },
+      "validation_0": {
+        "cleared_photos": 0,
+        "groups": 0,
+        "photos": 0
+      },
+      "validation_1": {
+        "cleared_photos": 0,
+        "groups": 0,
+        "photos": 0
+      }
+    },
+    "halophila_ovalis": {
+      "development": {
+        "cleared_photos": 2,
+        "groups": 186,
+        "photos": 300
+      },
+      "test": {
+        "cleared_photos": 1,
+        "groups": 1,
+        "photos": 1
+      },
+      "validation_0": {
+        "cleared_photos": 1,
+        "groups": 1,
+        "photos": 1
+      },
+      "validation_1": {
+        "cleared_photos": 1,
+        "groups": 1,
+        "photos": 1
+      }
+    },
+    "syringodium_isoetifolium": {
+      "development": {
+        "cleared_photos": 2,
+        "groups": 50,
+        "photos": 71
+      },
+      "test": {
+        "cleared_photos": 1,
+        "groups": 1,
+        "photos": 1
+      },
+      "validation_0": {
+        "cleared_photos": 1,
+        "groups": 1,
+        "photos": 1
+      },
+      "validation_1": {
+        "cleared_photos": 1,
+        "groups": 1,
+        "photos": 1
+      }
+    },
+    "thalassia_hemprichii": {
+      "development": {
+        "cleared_photos": 2,
+        "groups": 110,
+        "photos": 164
+      },
+      "test": {
+        "cleared_photos": 1,
+        "groups": 1,
+        "photos": 1
+      },
+      "validation_0": {
+        "cleared_photos": 1,
+        "groups": 1,
+        "photos": 1
+      },
+      "validation_1": {
+        "cleared_photos": 1,
+        "groups": 1,
+        "photos": 1
+      }
+    }
+  }
+}

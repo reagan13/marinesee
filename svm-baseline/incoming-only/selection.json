@@ -1,0 +1,18 @@
+{
+  "winner": {
+    "index": 23,
+    "settings": {
+      "kernel": "rbf",
+      "C": 10,
+      "gamma": 0.001,
+      "class_weight": "balanced"
+    },
+    "accuracy": 0.7757757757757757,
+    "macro_f1": 0.7497842265604122
+  },
+  "split_sha256": "1e06b5934756285fb3b49edb55799a4f7b610c3b12664b4a4286c916da9eeaf4",
+  "feature_cache_sha256": "67502c60a73f6ddf30815a354050168cc39fefa2639eba1656e3d8c4ceb40946",
+  "model_sha256": "66da486186aa343ade8fb71c8e94195130ae155ec2960f7ce340ecd9aabac102",
+  "training_photos": 4663,
+  "validation_photos": 999
+}

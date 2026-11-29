@@ -1,0 +1,86 @@
+{
+  "A1_none": {
+    "schema_results": {
+      "run_record": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-03\\conditions\\A1_none\\run_record.json"
+      },
+      "metrics": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-03\\conditions\\A1_none\\metrics.json"
+      }
+    }
+  },
+  "A2_current": {
+    "schema_results": {
+      "run_record": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-03\\conditions\\A2_current\\run_record.json"
+      },
+      "metrics": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-03\\conditions\\A2_current\\metrics.json"
+      }
+    }
+  },
+  "A3_geometric": {
+    "schema_results": {
+      "run_record": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-03\\conditions\\A3_geometric\\run_record.json"
+      },
+      "metrics": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-03\\conditions\\A3_geometric\\metrics.json"
+      }
+    }
+  },
+  "A4_photometric": {
+    "schema_results": {
+      "run_record": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-03\\conditions\\A4_photometric\\run_record.json"
+      },
+      "metrics": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-03\\conditions\\A4_photometric\\metrics.json"
+      }
+    }
+  },
+  "A5_combined": {
+    "schema_results": {
+      "run_record": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-03\\conditions\\A5_combined\\run_record.json"
+      },
+      "metrics": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-03\\conditions\\A5_combined\\metrics.json"
+      }
+    }
+  },
+  "A6_targeted": {
+    "schema_results": {
+      "run_record": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-03\\conditions\\A6_targeted\\run_record.json"
+      },
+      "metrics": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-03\\conditions\\A6_targeted\\metrics.json"
+      }
+    }
+  }
+}

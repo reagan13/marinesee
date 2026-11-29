@@ -1,0 +1,817 @@
+{
+  "schema_version": "phase5-1.0",
+  "phase": "phase-05-svm-optimization",
+  "owner": "Agent 5",
+  "feature_version": "v3",
+  "feature_length": 156,
+  "augmentation_control": "A2_current",
+  "seed": 42,
+  "control": {
+    "candidate_id": "S0_control_rbf_C100_g0.01_none",
+    "params": {
+      "kernel": "rbf",
+      "C": 100.0,
+      "gamma": 0.01,
+      "class_weight": null,
+      "probability": false
+    },
+    "expected_validation_accuracy": 0.5387755102040817,
+    "expected_validation_macro_f1": 0.47443749645258915
+  },
+  "rbf_grid": {
+    "C": [
+      0.3,
+      1.0,
+      3.0,
+      10.0,
+      30.0,
+      100.0,
+      300.0,
+      1000.0
+    ],
+    "gamma": [
+      "scale",
+      0.001,
+      0.003,
+      0.01,
+      0.03,
+      0.1
+    ],
+    "class_weight": null
+  },
+  "linear_grid": {
+    "C": [
+      0.001,
+      0.003,
+      0.01,
+      0.03,
+      0.1,
+      0.3,
+      1.0,
+      3.0
+    ],
+    "gamma": null,
+    "class_weight": null
+  },
+  "class_weight_conditions": {
+    "rbf": {
+      "C": [
+        10.0,
+        100.0
+      ],
+      "gamma": [
+        "scale",
+        0.01,
+        0.03
+      ],
+      "class_weight": "balanced"
+    },
+    "linear": {
+      "C": [
+        0.01,
+        0.1,
+        1.0
+      ],
+      "gamma": null,
+      "class_weight": "balanced"
+    }
+  },
+  "additional_kernels": [],
+  "selection": {
+    "metric": "validation_macro_f1",
+    "tie_break": "validation accuracy, then smaller C, then declared grid order",
+    "search_probability": false,
+    "winner_refit_probability": true,
+    "threshold_fit": "validation probabilities; shared choose_retake_threshold rule"
+  },
+  "materiality": {
+    "absolute_macro_f1_threshold": 0.005,
+    "decision": "D-008 (OPEN, provisional)",
+    "max_gap_increase": 0.05
+  },
+  "test_access": {
+    "accessed": false,
+    "decision": "locked (D-012/D-015)",
+    "note": "Test rows counted from the manifest only; no test image opened, loaded, featurized, or scored."
+  },
+  "candidate_count": 65,
+  "candidates": [
+    {
+      "id": "S0_control_rbf_C100_g0.01_none",
+      "family": "control",
+      "changed_factor": "none (v3, A2_current control)",
+      "kernel": "rbf",
+      "C": 100.0,
+      "gamma": 0.01,
+      "class_weight": null,
+      "control": true,
+      "order": 0
+    },
+    {
+      "id": "RBF_C0.3_gscale_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=0.3, gamma=scale, class_weight=None",
+      "kernel": "rbf",
+      "C": 0.3,
+      "gamma": "scale",
+      "class_weight": null,
+      "control": false,
+      "order": 1
+    },
+    {
+      "id": "RBF_C0.3_g0.001_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=0.3, gamma=0.001, class_weight=None",
+      "kernel": "rbf",
+      "C": 0.3,
+      "gamma": 0.001,
+      "class_weight": null,
+      "control": false,
+      "order": 2
+    },
+    {
+      "id": "RBF_C0.3_g0.003_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=0.3, gamma=0.003, class_weight=None",
+      "kernel": "rbf",
+      "C": 0.3,
+      "gamma": 0.003,
+      "class_weight": null,
+      "control": false,
+      "order": 3
+    },
+    {
+      "id": "RBF_C0.3_g0.01_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=0.3, gamma=0.01, class_weight=None",
+      "kernel": "rbf",
+      "C": 0.3,
+      "gamma": 0.01,
+      "class_weight": null,
+      "control": false,
+      "order": 4
+    },
+    {
+      "id": "RBF_C0.3_g0.03_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=0.3, gamma=0.03, class_weight=None",
+      "kernel": "rbf",
+      "C": 0.3,
+      "gamma": 0.03,
+      "class_weight": null,
+      "control": false,
+      "order": 5
+    },
+    {
+      "id": "RBF_C0.3_g0.1_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=0.3, gamma=0.1, class_weight=None",
+      "kernel": "rbf",
+      "C": 0.3,
+      "gamma": 0.1,
+      "class_weight": null,
+      "control": false,
+      "order": 6
+    },
+    {
+      "id": "RBF_C1_gscale_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=1, gamma=scale, class_weight=None",
+      "kernel": "rbf",
+      "C": 1.0,
+      "gamma": "scale",
+      "class_weight": null,
+      "control": false,
+      "order": 7
+    },
+    {
+      "id": "RBF_C1_g0.001_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=1, gamma=0.001, class_weight=None",
+      "kernel": "rbf",
+      "C": 1.0,
+      "gamma": 0.001,
+      "class_weight": null,
+      "control": false,
+      "order": 8
+    },
+    {
+      "id": "RBF_C1_g0.003_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=1, gamma=0.003, class_weight=None",
+      "kernel": "rbf",
+      "C": 1.0,
+      "gamma": 0.003,
+      "class_weight": null,
+      "control": false,
+      "order": 9
+    },
+    {
+      "id": "RBF_C1_g0.01_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=1, gamma=0.01, class_weight=None",
+      "kernel": "rbf",
+      "C": 1.0,
+      "gamma": 0.01,
+      "class_weight": null,
+      "control": false,
+      "order": 10
+    },
+    {
+      "id": "RBF_C1_g0.03_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=1, gamma=0.03, class_weight=None",
+      "kernel": "rbf",
+      "C": 1.0,
+      "gamma": 0.03,
+      "class_weight": null,
+      "control": false,
+      "order": 11
+    },
+    {
+      "id": "RBF_C1_g0.1_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=1, gamma=0.1, class_weight=None",
+      "kernel": "rbf",
+      "C": 1.0,
+      "gamma": 0.1,
+      "class_weight": null,
+      "control": false,
+      "order": 12
+    },
+    {
+      "id": "RBF_C3_gscale_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=3, gamma=scale, class_weight=None",
+      "kernel": "rbf",
+      "C": 3.0,
+      "gamma": "scale",
+      "class_weight": null,
+      "control": false,
+      "order": 13
+    },
+    {
+      "id": "RBF_C3_g0.001_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=3, gamma=0.001, class_weight=None",
+      "kernel": "rbf",
+      "C": 3.0,
+      "gamma": 0.001,
+      "class_weight": null,
+      "control": false,
+      "order": 14
+    },
+    {
+      "id": "RBF_C3_g0.003_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=3, gamma=0.003, class_weight=None",
+      "kernel": "rbf",
+      "C": 3.0,
+      "gamma": 0.003,
+      "class_weight": null,
+      "control": false,
+      "order": 15
+    },
+    {
+      "id": "RBF_C3_g0.01_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=3, gamma=0.01, class_weight=None",
+      "kernel": "rbf",
+      "C": 3.0,
+      "gamma": 0.01,
+      "class_weight": null,
+      "control": false,
+      "order": 16
+    },
+    {
+      "id": "RBF_C3_g0.03_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=3, gamma=0.03, class_weight=None",
+      "kernel": "rbf",
+      "C": 3.0,
+      "gamma": 0.03,
+      "class_weight": null,
+      "control": false,
+      "order": 17
+    },
+    {
+      "id": "RBF_C3_g0.1_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=3, gamma=0.1, class_weight=None",
+      "kernel": "rbf",
+      "C": 3.0,
+      "gamma": 0.1,
+      "class_weight": null,
+      "control": false,
+      "order": 18
+    },
+    {
+      "id": "RBF_C10_gscale_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=10, gamma=scale, class_weight=None",
+      "kernel": "rbf",
+      "C": 10.0,
+      "gamma": "scale",
+      "class_weight": null,
+      "control": false,
+      "order": 19
+    },
+    {
+      "id": "RBF_C10_g0.001_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=10, gamma=0.001, class_weight=None",
+      "kernel": "rbf",
+      "C": 10.0,
+      "gamma": 0.001,
+      "class_weight": null,
+      "control": false,
+      "order": 20
+    },
+    {
+      "id": "RBF_C10_g0.003_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=10, gamma=0.003, class_weight=None",
+      "kernel": "rbf",
+      "C": 10.0,
+      "gamma": 0.003,
+      "class_weight": null,
+      "control": false,
+      "order": 21
+    },
+    {
+      "id": "RBF_C10_g0.01_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=10, gamma=0.01, class_weight=None",
+      "kernel": "rbf",
+      "C": 10.0,
+      "gamma": 0.01,
+      "class_weight": null,
+      "control": false,
+      "order": 22
+    },
+    {
+      "id": "RBF_C10_g0.03_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=10, gamma=0.03, class_weight=None",
+      "kernel": "rbf",
+      "C": 10.0,
+      "gamma": 0.03,
+      "class_weight": null,
+      "control": false,
+      "order": 23
+    },
+    {
+      "id": "RBF_C10_g0.1_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=10, gamma=0.1, class_weight=None",
+      "kernel": "rbf",
+      "C": 10.0,
+      "gamma": 0.1,
+      "class_weight": null,
+      "control": false,
+      "order": 24
+    },
+    {
+      "id": "RBF_C30_gscale_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=30, gamma=scale, class_weight=None",
+      "kernel": "rbf",
+      "C": 30.0,
+      "gamma": "scale",
+      "class_weight": null,
+      "control": false,
+      "order": 25
+    },
+    {
+      "id": "RBF_C30_g0.001_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=30, gamma=0.001, class_weight=None",
+      "kernel": "rbf",
+      "C": 30.0,
+      "gamma": 0.001,
+      "class_weight": null,
+      "control": false,
+      "order": 26
+    },
+    {
+      "id": "RBF_C30_g0.003_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=30, gamma=0.003, class_weight=None",
+      "kernel": "rbf",
+      "C": 30.0,
+      "gamma": 0.003,
+      "class_weight": null,
+      "control": false,
+      "order": 27
+    },
+    {
+      "id": "RBF_C30_g0.01_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=30, gamma=0.01, class_weight=None",
+      "kernel": "rbf",
+      "C": 30.0,
+      "gamma": 0.01,
+      "class_weight": null,
+      "control": false,
+      "order": 28
+    },
+    {
+      "id": "RBF_C30_g0.03_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=30, gamma=0.03, class_weight=None",
+      "kernel": "rbf",
+      "C": 30.0,
+      "gamma": 0.03,
+      "class_weight": null,
+      "control": false,
+      "order": 29
+    },
+    {
+      "id": "RBF_C30_g0.1_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=30, gamma=0.1, class_weight=None",
+      "kernel": "rbf",
+      "C": 30.0,
+      "gamma": 0.1,
+      "class_weight": null,
+      "control": false,
+      "order": 30
+    },
+    {
+      "id": "RBF_C100_gscale_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=100, gamma=scale, class_weight=None",
+      "kernel": "rbf",
+      "C": 100.0,
+      "gamma": "scale",
+      "class_weight": null,
+      "control": false,
+      "order": 31
+    },
+    {
+      "id": "RBF_C100_g0.001_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=100, gamma=0.001, class_weight=None",
+      "kernel": "rbf",
+      "C": 100.0,
+      "gamma": 0.001,
+      "class_weight": null,
+      "control": false,
+      "order": 32
+    },
+    {
+      "id": "RBF_C100_g0.003_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=100, gamma=0.003, class_weight=None",
+      "kernel": "rbf",
+      "C": 100.0,
+      "gamma": 0.003,
+      "class_weight": null,
+      "control": false,
+      "order": 33
+    },
+    {
+      "id": "RBF_C100_g0.03_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=100, gamma=0.03, class_weight=None",
+      "kernel": "rbf",
+      "C": 100.0,
+      "gamma": 0.03,
+      "class_weight": null,
+      "control": false,
+      "order": 34
+    },
+    {
+      "id": "RBF_C100_g0.1_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=100, gamma=0.1, class_weight=None",
+      "kernel": "rbf",
+      "C": 100.0,
+      "gamma": 0.1,
+      "class_weight": null,
+      "control": false,
+      "order": 35
+    },
+    {
+      "id": "RBF_C300_gscale_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=300, gamma=scale, class_weight=None",
+      "kernel": "rbf",
+      "C": 300.0,
+      "gamma": "scale",
+      "class_weight": null,
+      "control": false,
+      "order": 36
+    },
+    {
+      "id": "RBF_C300_g0.001_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=300, gamma=0.001, class_weight=None",
+      "kernel": "rbf",
+      "C": 300.0,
+      "gamma": 0.001,
+      "class_weight": null,
+      "control": false,
+      "order": 37
+    },
+    {
+      "id": "RBF_C300_g0.003_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=300, gamma=0.003, class_weight=None",
+      "kernel": "rbf",
+      "C": 300.0,
+      "gamma": 0.003,
+      "class_weight": null,
+      "control": false,
+      "order": 38
+    },
+    {
+      "id": "RBF_C300_g0.01_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=300, gamma=0.01, class_weight=None",
+      "kernel": "rbf",
+      "C": 300.0,
+      "gamma": 0.01,
+      "class_weight": null,
+      "control": false,
+      "order": 39
+    },
+    {
+      "id": "RBF_C300_g0.03_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=300, gamma=0.03, class_weight=None",
+      "kernel": "rbf",
+      "C": 300.0,
+      "gamma": 0.03,
+      "class_weight": null,
+      "control": false,
+      "order": 40
+    },
+    {
+      "id": "RBF_C300_g0.1_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=300, gamma=0.1, class_weight=None",
+      "kernel": "rbf",
+      "C": 300.0,
+      "gamma": 0.1,
+      "class_weight": null,
+      "control": false,
+      "order": 41
+    },
+    {
+      "id": "RBF_C1000_gscale_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=1000, gamma=scale, class_weight=None",
+      "kernel": "rbf",
+      "C": 1000.0,
+      "gamma": "scale",
+      "class_weight": null,
+      "control": false,
+      "order": 42
+    },
+    {
+      "id": "RBF_C1000_g0.001_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=1000, gamma=0.001, class_weight=None",
+      "kernel": "rbf",
+      "C": 1000.0,
+      "gamma": 0.001,
+      "class_weight": null,
+      "control": false,
+      "order": 43
+    },
+    {
+      "id": "RBF_C1000_g0.003_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=1000, gamma=0.003, class_weight=None",
+      "kernel": "rbf",
+      "C": 1000.0,
+      "gamma": 0.003,
+      "class_weight": null,
+      "control": false,
+      "order": 44
+    },
+    {
+      "id": "RBF_C1000_g0.01_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=1000, gamma=0.01, class_weight=None",
+      "kernel": "rbf",
+      "C": 1000.0,
+      "gamma": 0.01,
+      "class_weight": null,
+      "control": false,
+      "order": 45
+    },
+    {
+      "id": "RBF_C1000_g0.03_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=1000, gamma=0.03, class_weight=None",
+      "kernel": "rbf",
+      "C": 1000.0,
+      "gamma": 0.03,
+      "class_weight": null,
+      "control": false,
+      "order": 46
+    },
+    {
+      "id": "RBF_C1000_g0.1_none",
+      "family": "rbf_grid",
+      "changed_factor": "RBF C=1000, gamma=0.1, class_weight=None",
+      "kernel": "rbf",
+      "C": 1000.0,
+      "gamma": 0.1,
+      "class_weight": null,
+      "control": false,
+      "order": 47
+    },
+    {
+      "id": "LIN_C0.001_none",
+      "family": "linear_grid",
+      "changed_factor": "linear kernel C=0.001, class_weight=None",
+      "kernel": "linear",
+      "C": 0.001,
+      "gamma": null,
+      "class_weight": null,
+      "control": false,
+      "order": 48
+    },
+    {
+      "id": "LIN_C0.003_none",
+      "family": "linear_grid",
+      "changed_factor": "linear kernel C=0.003, class_weight=None",
+      "kernel": "linear",
+      "C": 0.003,
+      "gamma": null,
+      "class_weight": null,
+      "control": false,
+      "order": 49
+    },
+    {
+      "id": "LIN_C0.01_none",
+      "family": "linear_grid",
+      "changed_factor": "linear kernel C=0.01, class_weight=None",
+      "kernel": "linear",
+      "C": 0.01,
+      "gamma": null,
+      "class_weight": null,
+      "control": false,
+      "order": 50
+    },
+    {
+      "id": "LIN_C0.03_none",
+      "family": "linear_grid",
+      "changed_factor": "linear kernel C=0.03, class_weight=None",
+      "kernel": "linear",
+      "C": 0.03,
+      "gamma": null,
+      "class_weight": null,
+      "control": false,
+      "order": 51
+    },
+    {
+      "id": "LIN_C0.1_none",
+      "family": "linear_grid",
+      "changed_factor": "linear kernel C=0.1, class_weight=None",
+      "kernel": "linear",
+      "C": 0.1,
+      "gamma": null,
+      "class_weight": null,
+      "control": false,
+      "order": 52
+    },
+    {
+      "id": "LIN_C0.3_none",
+      "family": "linear_grid",
+      "changed_factor": "linear kernel C=0.3, class_weight=None",
+      "kernel": "linear",
+      "C": 0.3,
+      "gamma": null,
+      "class_weight": null,
+      "control": false,
+      "order": 53
+    },
+    {
+      "id": "LIN_C1_none",
+      "family": "linear_grid",
+      "changed_factor": "linear kernel C=1, class_weight=None",
+      "kernel": "linear",
+      "C": 1.0,
+      "gamma": null,
+      "class_weight": null,
+      "control": false,
+      "order": 54
+    },
+    {
+      "id": "LIN_C3_none",
+      "family": "linear_grid",
+      "changed_factor": "linear kernel C=3, class_weight=None",
+      "kernel": "linear",
+      "C": 3.0,
+      "gamma": null,
+      "class_weight": null,
+      "control": false,
+      "order": 55
+    },
+    {
+      "id": "RBF_C10_gscale_balanced",
+      "family": "class_weight_interaction",
+      "changed_factor": "RBF C=10, gamma=scale, class_weight=balanced",
+      "kernel": "rbf",
+      "C": 10.0,
+      "gamma": "scale",
+      "class_weight": "balanced",
+      "control": false,
+      "order": 56
+    },
+    {
+      "id": "RBF_C10_g0.01_balanced",
+      "family": "class_weight_interaction",
+      "changed_factor": "RBF C=10, gamma=0.01, class_weight=balanced",
+      "kernel": "rbf",
+      "C": 10.0,
+      "gamma": 0.01,
+      "class_weight": "balanced",
+      "control": false,
+      "order": 57
+    },
+    {
+      "id": "RBF_C10_g0.03_balanced",
+      "family": "class_weight_interaction",
+      "changed_factor": "RBF C=10, gamma=0.03, class_weight=balanced",
+      "kernel": "rbf",
+      "C": 10.0,
+      "gamma": 0.03,
+      "class_weight": "balanced",
+      "control": false,
+      "order": 58
+    },
+    {
+      "id": "RBF_C100_gscale_balanced",
+      "family": "class_weight_interaction",
+      "changed_factor": "RBF C=100, gamma=scale, class_weight=balanced",
+      "kernel": "rbf",
+      "C": 100.0,
+      "gamma": "scale",
+      "class_weight": "balanced",
+      "control": false,
+      "order": 59
+    },
+    {
+      "id": "RBF_C100_g0.01_balanced",
+      "family": "class_weight_interaction",
+      "changed_factor": "RBF C=100, gamma=0.01, class_weight=balanced",
+      "kernel": "rbf",
+      "C": 100.0,
+      "gamma": 0.01,
+      "class_weight": "balanced",
+      "control": false,
+      "order": 60
+    },
+    {
+      "id": "RBF_C100_g0.03_balanced",
+      "family": "class_weight_interaction",
+      "changed_factor": "RBF C=100, gamma=0.03, class_weight=balanced",
+      "kernel": "rbf",
+      "C": 100.0,
+      "gamma": 0.03,
+      "class_weight": "balanced",
+      "control": false,
+      "order": 61
+    },
+    {
+      "id": "LIN_C0.01_balanced",
+      "family": "class_weight_interaction",
+      "changed_factor": "linear kernel C=0.01, class_weight=balanced",
+      "kernel": "linear",
+      "C": 0.01,
+      "gamma": null,
+      "class_weight": "balanced",
+      "control": false,
+      "order": 62
+    },
+    {
+      "id": "LIN_C0.1_balanced",
+      "family": "class_weight_interaction",
+      "changed_factor": "linear kernel C=0.1, class_weight=balanced",
+      "kernel": "linear",
+      "C": 0.1,
+      "gamma": null,
+      "class_weight": "balanced",
+      "control": false,
+      "order": 63
+    },
+    {
+      "id": "LIN_C1_balanced",
+      "family": "class_weight_interaction",
+      "changed_factor": "linear kernel C=1, class_weight=balanced",
+      "kernel": "linear",
+      "C": 1.0,
+      "gamma": null,
+      "class_weight": "balanced",
+      "control": false,
+      "order": 64
+    }
+  ],
+  "declared_at": "2026-11-18T20:35:33Z",
+  "command": "D:\\pepot\\marinesee\\.venv\\Scripts\\python.exe -m ml.experiments.seagrass_ml.svm.run_phase5 --run-all"
+}

@@ -1,0 +1,72 @@
+{
+  "C1_control_none": {
+    "schema_results": {
+      "run_record": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-02\\conditions\\C1_control_none\\run_record.json"
+      },
+      "metrics": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-02\\conditions\\C1_control_none\\metrics.json"
+      }
+    }
+  },
+  "C2_balanced": {
+    "schema_results": {
+      "run_record": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-02\\conditions\\C2_balanced\\run_record.json"
+      },
+      "metrics": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-02\\conditions\\C2_balanced\\metrics.json"
+      }
+    }
+  },
+  "C3_weight_sqrt": {
+    "schema_results": {
+      "run_record": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-02\\conditions\\C3_weight_sqrt\\run_record.json"
+      },
+      "metrics": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-02\\conditions\\C3_weight_sqrt\\metrics.json"
+      }
+    }
+  },
+  "C4_sampling": {
+    "schema_results": {
+      "run_record": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-02\\conditions\\C4_sampling\\run_record.json"
+      },
+      "metrics": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-02\\conditions\\C4_sampling\\metrics.json"
+      }
+    }
+  },
+  "C5_targeted_aug": {
+    "schema_results": {
+      "run_record": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-02\\conditions\\C5_targeted_aug\\run_record.json"
+      },
+      "metrics": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-02\\conditions\\C5_targeted_aug\\metrics.json"
+      }
+    }
+  }
+}

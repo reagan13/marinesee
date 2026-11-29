@@ -1,0 +1,41 @@
+{
+  "kind": "smoke_test",
+  "timestamp": "2026-11-18T15:23:40Z",
+  "model_path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-01\\svm_seagrass_phase01.joblib",
+  "model_sha256": "268db1ebf5311568ab854c14efb0f26b631443215fa628d5c8f9e35db6ae8008",
+  "image_rel_path": "Cymodocea rotundata dataset/inaturalist/108923806_1_inat.jpeg",
+  "split": "val",
+  "expected_slug": "cymodocea_rotundata",
+  "predicted_slug": "enhalus_acoroides",
+  "confidence": 0.43848068102464965,
+  "top_k": [
+    {
+      "rank": 1,
+      "slug": "enhalus_acoroides",
+      "confidence": 0.43848068102464965
+    },
+    {
+      "rank": 2,
+      "slug": "halophila_ovalis",
+      "confidence": 0.3329130723793408
+    },
+    {
+      "rank": 3,
+      "slug": "cymodocea_rotundata",
+      "confidence": 0.14685055207044467
+    }
+  ],
+  "feature_version": "v3",
+  "feature_length": 156,
+  "prediction_matches_expected": false,
+  "checks": {
+    "model_loaded": true,
+    "feature_length_matches_spec": true,
+    "probabilities_finite": true,
+    "probabilities_sum_to_one": true,
+    "predicted_slug_valid": true,
+    "split_is_validation": true
+  },
+  "pass": true,
+  "note": "Pass is load/score integrity on a validation image; test split never used. Single-image disagreement is expected at val accuracy ~0.54."
+}

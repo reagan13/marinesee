@@ -1,0 +1,16 @@
+{
+  "all_checks_pass": true,
+  "artifact_dir": "D:\\pepot\\marinesee\\ml\\artifacts\\v3",
+  "artifact_manifest_sha256": "45c5f05db66abf36fe5267bd60e1f09bead7b867bfcc2c5a885c9c8857d4d392",
+  "checks_sha256": "6a03a96495cfeb64263f30c310d08356a1cb84146f91cf679d0aa9876c1b3f12",
+  "default_model_preference": "v2",
+  "model_sha256": "a38aa57811f16484aa0dafb7bb7dae75e83a4236196b7a13e1c033d58ab58f7c",
+  "official_test_rerun": false,
+  "owner": "Agent 7",
+  "phase": "phase-07-integration",
+  "report": "D:\\pepot\\marinesee\\reports\\PHASE_7_INTEGRATION.md",
+  "report_sha256": "7ee8d5dae487b0bc4c38e11cd9fa57632a7091b7d9bc045f5c965517ea58ac27",
+  "schema_version": "phase7-1.0",
+  "source_freeze_sha256": "461187652363f354e85762684775ccc15b470d6f7376287473cd179abe3770f4",
+  "status": "COMPLETE"
+}

@@ -1,0 +1,159 @@
+[
+  {
+    "slug": "cymodocea_rotundata",
+    "scientificName": "Cymodocea rotundata",
+    "commonName": "Smooth ribbon seagrass",
+    "botanicalCharacteristics": "Flat strap-like leaves about 2–4 mm wide, with a rounded smooth tip. Leaf-sheath scars form a continuous ring around the stem, and the rhizome is smooth (Seagrass-Watch).",
+    "ecologicalRole": "In a meadow it helps hold the sand and gives small coastal animals cover and feeding space. A seagrass meadow supports many more animals than bare sand (Seagrass-Watch).",
+    "conservationStatus": "Least Concern on the IUCN Red List. Short et al. (2011) report the global population trend as stable. That category is worldwide, not a count from Mati City.",
+    "habitat": "Shallow reef flats (Seagrass-Watch). Listed among the nine seagrass species in coastal assessments of Mati City (Lawigan, Taitaidaga, Manguihay, and Pujada Bay; Angsinco-Jimenez et al., 2003; Fortes, 2013; Sanchez-Delute et al., 2025).",
+    "growthProcess": "The patch spreads mainly when the buried rhizome grows and sends up new shoots. The plant can also flower and set seed. Rhizome growth is the usual way tropical seagrasses occupy more ground (Seagrass-Watch).",
+    "pitch": "This is one species, not a scan of a Mati meadow. It starts as one bud; the buried rhizome extends, a root grows down once that node is there, and new shoots rise until it is a patch. Turn it to see the thin edge and the flat veined face with a rounded tip. The strap is 4 mm wide, the top of the Seagrass-Watch range. How far the patch sits back from the cut is a display choice.",
+    "transcript": "This is smooth ribbon seagrass, Cymodocea rotundata. What you are seeing is a display, not a scan of a meadow in Mati.\n\nLook at the tip. It is rounded and smooth. There are no teeth along the edge.\n\nOn the short stem, the sheath scars join into a closed ring. That ring is how you tell this plant from serrated ribbon seagrass, which does not close its scars.\n\nThe patch spreads when the buried stem grows through the sand and sends up new shoots. Roots grow down at each node. The plant can also flower and set seed.",
+    "sources": [
+      "Seagrass-Watch. How to identify seagrass. https://www.seagrasswatch.org/idseagrass/",
+      "Wild Singapore. Seagrasses on Singapore shores (common name). http://wildsingapore.com/wildfacts/plants/seagrass/seagrassfi.htm",
+      "Short, F. T., et al. (2011). Extinction risk assessment of the world’s seagrass species. Biological Conservation, 144, 1961–1971.",
+      "Angsinco-Jimenez et al., 2003; Fortes, 2013; Sanchez-Delute et al., 2025, as cited in docs/11-species.md."
+    ]
+  },
+  {
+    "slug": "cymodocea_serrulata",
+    "scientificName": "Cymodocea serrulata",
+    "commonName": "Serrated ribbon seagrass",
+    "botanicalCharacteristics": "Strap-like leaves about 5–9 mm wide with a serrated tip. The leaf sheath is broadly triangular, and the leaf scars do not form a continuous ring around the stem (Seagrass-Watch).",
+    "ecologicalRole": "In a meadow it helps hold the sand and gives small coastal animals cover and feeding space. A seagrass meadow supports many more animals than bare sand (Seagrass-Watch).",
+    "conservationStatus": "Least Concern on the IUCN Red List (assessed 2008). It is widespread, and the global population is thought to be stable, with local losses from coastal development, pollution, dredging, and silt. It can recolonize after disturbance (IUCN; Short et al., 2011). That category is worldwide, not a count from Mati City.",
+    "habitat": "Shallow subtidal reef flats and sand banks (Seagrass-Watch). Listed among the nine seagrass species in coastal assessments of Mati City (Lawigan, Taitaidaga, Manguihay, and Pujada Bay; Angsinco-Jimenez et al., 2003; Fortes, 2013; Sanchez-Delute et al., 2025).",
+    "growthProcess": "The patch spreads mainly when the buried rhizome grows and sends up new shoots. The plant can also flower and set seed. It is described as fast growing and able to recolonize after disturbance (Seagrass-Watch; IUCN).",
+    "sources": [
+      "Seagrass-Watch. How to identify seagrass. https://www.seagrasswatch.org/idseagrass/",
+      "IUCN Red List. Cymodocea serrulata. https://www.iucnredlist.org/species/173358/6998619",
+      "Short, F. T., et al. (2011). Biological Conservation, 144, 1961–1971.",
+      "Wild Singapore. Seagrasses on Singapore shores. http://wildsingapore.com/wildfacts/plants/seagrass/seagrassfi.htm",
+      "Angsinco-Jimenez et al., 2003; Fortes, 2013; Sanchez-Delute et al., 2025, as cited in docs/11-species.md."
+    ],
+    "transcript": "This is serrated ribbon seagrass, Cymodocea serrulata. It is a display, not a scan of a meadow in Mati.\n\nThe leaf is a flat strap, wider than smooth ribbon seagrass. Run your eye to the tip. The edge is serrated.\n\nThe sheath is broadly triangular. Then look at the stem. The leaf scars do not form a closed ring. That open scar line is how you separate this plant from smooth ribbon seagrass.\n\nThe patch spreads as the buried stem grows through the sand. Roots grow down at each node. It can also flower and set seed."
+  },
+  {
+    "slug": "enhalus_acoroides",
+    "scientificName": "Enhalus acoroides",
+    "commonName": "Tape seagrass",
+    "botanicalCharacteristics": "Very long ribbon-like leaves, about 30–150 cm, with inrolled margins. The rhizome is thick, with long black bristles and cord-like roots (Seagrass-Watch).",
+    "ecologicalRole": "Its long leaves and thick rhizomes are part of shallow meadows that hold sediment and shelter coastal animals. A seagrass meadow supports many more animals than bare sand (Seagrass-Watch). The IUCN assessment notes local declines where the coast is disturbed.",
+    "conservationStatus": "Least Concern on the IUCN Red List (assessed 2007). It is widespread, but the global population is most likely declining because of local threats (IUCN; Short et al., 2011). That category is worldwide, not a count from Mati City.",
+    "habitat": "Shallow and intertidal sand or mud banks, often next to mangrove forest (Seagrass-Watch). Listed among the nine seagrass species in coastal assessments of Mati City (Lawigan, Taitaidaga, Manguihay, and Pujada Bay; Angsinco-Jimenez et al., 2003; Fortes, 2013; Sanchez-Delute et al., 2025).",
+    "growthProcess": "The meadow spreads by the thick buried rhizome. Male and female flowers are on separate plants. Male flowers float and can meet the female flower at the water surface. The fruit later splits and releases seeds (Wild Singapore, after Waycott et al., 2004).",
+    "sources": [
+      "Seagrass-Watch. How to identify seagrass. https://www.seagrasswatch.org/idseagrass/",
+      "IUCN Red List. Enhalus acoroides. https://www.iucnredlist.org/species/173331/6992567",
+      "Short, F. T., et al. (2011). Biological Conservation, 144, 1961–1971.",
+      "Wild Singapore. Tape seagrass. https://www.wildsingapore.com/wildfacts/plants/seagrass/enhalus.htm",
+      "Angsinco-Jimenez et al., 2003; Fortes, 2013; Sanchez-Delute et al., 2025, as cited in docs/11-species.md."
+    ],
+    "transcript": "This is tape seagrass, Enhalus acoroides. A display, not a scan of a meadow in Mati.\n\nThe leaves are very long ribbons. Their edges roll inward. They are not the short flat straps of the ribbon seagrasses.\n\nThe rhizome is thick, with long black bristles, and the roots are cord-like. The meadow spreads by that thick buried stem. Male and female flowers grow on separate plants. This model does not show the flowers."
+  },
+  {
+    "slug": "halodule_pinifolia",
+    "scientificName": "Halodule pinifolia",
+    "commonName": "Needle seagrass",
+    "botanicalCharacteristics": "Fine leaves up to about 20 cm long, with one central vein. That dark vein splits in two at a rounded leaf tip. The rhizome is usually pale, with clean black leaf scars. The rounded tip separates it from Halodule uninervis, which has a trident tip (Seagrass-Watch). Needle seagrass is also used as the common name of H. uninervis (Wild Singapore).",
+    "ecologicalRole": "On sand banks it forms a fine meadow that holds sediment and gives small animals cover. A seagrass meadow supports many more animals than bare sand (Seagrass-Watch).",
+    "conservationStatus": "Least Concern on the IUCN Red List. Short et al. (2011) report the global population trend as decreasing. That category is worldwide, not a count from Mati City.",
+    "habitat": "Intertidal sand banks (Seagrass-Watch). Native from tropical and subtropical Asia to the western Pacific, including the Philippines (Plants of the World Online). Listed among the nine seagrass species in coastal assessments of Mati City (Lawigan, Taitaidaga, Manguihay, and Pujada Bay; Angsinco-Jimenez et al., 2003; Fortes, 2013; Sanchez-Delute et al., 2025).",
+    "growthProcess": "The patch spreads mainly when the buried rhizome grows and sends up new shoots. The plant can also flower and set seed (Seagrass-Watch).",
+    "sources": [
+      "Seagrass-Watch. How to identify seagrass. https://www.seagrasswatch.org/idseagrass/",
+      "Short, F. T., et al. (2011). Biological Conservation, 144, 1961–1971.",
+      "Plants of the World Online. Halodule pinifolia. http://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:602955-1",
+      "Wild Singapore. Seagrasses on Singapore shores. http://wildsingapore.com/wildfacts/plants/seagrass/seagrassfi.htm",
+      "Angsinco-Jimenez et al., 2003; Fortes, 2013; Sanchez-Delute et al., 2025, as cited in docs/11-species.md."
+    ],
+    "transcript": "This is needle seagrass, Halodule pinifolia. A display, not a scan of a meadow in Mati.\n\nEach leaf is fine, with one dark vein down the centre. Watch the tip. That vein splits in two, and the tip stays rounded.\n\nThat rounded tip is how you tell it from the other needle seagrass, Halodule uninervis, whose tip is a trident.\n\nThe rhizome is usually pale, with clean black leaf scars. The patch spreads when the buried stem grows through the sand. Roots grow down at each node. It can also flower and set seed."
+  },
+  {
+    "slug": "halodule_uninervis",
+    "scientificName": "Halodule uninervis",
+    "commonName": "Needle seagrass",
+    "botanicalCharacteristics": "Usually larger than Halodule pinifolia, with one central vein and a trident leaf tip. The rhizome is usually pale ivory, with clean black leaf scars (Seagrass-Watch). The same common name, needle seagrass, is also used for H. pinifolia (Wild Singapore).",
+    "ecologicalRole": "Seagrass-Watch lists it as a preferred food of dugongs. On sand or mud banks it also holds sediment and shelters small animals. A seagrass meadow supports many more animals than bare sand (Seagrass-Watch).",
+    "conservationStatus": "Least Concern on the IUCN Red List (assessed 2007). It is widespread, and the global population is thought to be stable, with some local declines and increases (IUCN; Short et al., 2011). That category is worldwide, not a count from Mati City.",
+    "habitat": "Shallow and intertidal sand or mud banks (Seagrass-Watch). Listed among the nine seagrass species in coastal assessments of Mati City (Lawigan, Taitaidaga, Manguihay, and Pujada Bay; Angsinco-Jimenez et al., 2003; Fortes, 2013; Sanchez-Delute et al., 2025).",
+    "growthProcess": "The patch spreads mainly when the buried rhizome grows and sends up new shoots. The plant can also flower and set seed (Seagrass-Watch).",
+    "sources": [
+      "Seagrass-Watch. How to identify seagrass. https://www.seagrasswatch.org/idseagrass/",
+      "IUCN Red List. Halodule uninervis. https://www.iucnredlist.org/species/173328/6991773",
+      "Short, F. T., et al. (2011). Biological Conservation, 144, 1961–1971.",
+      "Angsinco-Jimenez et al., 2003; Fortes, 2013; Sanchez-Delute et al., 2025, as cited in docs/11-species.md."
+    ],
+    "transcript": "This is Halodule uninervis. People also call it needle seagrass, the same common name used for Halodule pinifolia. This model is a display, not a scan of a meadow in Mati.\n\nIt is usually the larger of the two. One vein runs up the leaf. The tip is a trident, three points, not a rounded tip.\n\nThe rhizome is usually pale ivory, with clean black leaf scars. The patch spreads when the buried stem grows through the sand. Roots grow down at each node. It can also flower and set seed."
+  },
+  {
+    "slug": "halophila_minor",
+    "scientificName": "Halophila minor",
+    "commonName": "Small spoon seagrass",
+    "botanicalCharacteristics": "Small oval leaves in pairs, with fewer than eight pairs of cross veins, smooth margins, and a wedge-shaped leaf sheath. The smaller leaf and fewer veins separate it from Halophila ovalis (Seagrass-Watch). Spoon seagrass is the name often used for the wider H. ovalis complex (Wild Singapore).",
+    "ecologicalRole": "On sand flats its small leaves are part of the meadow that holds sediment and shelters small animals. A seagrass meadow supports many more animals than bare sand (Seagrass-Watch).",
+    "conservationStatus": "Least Concern on the IUCN Red List. Short et al. (2011) report the global population trend as unknown. That category is worldwide, not a count from Mati City.",
+    "habitat": "Shallow and intertidal sand flats (Seagrass-Watch). Listed among the nine seagrass species in coastal assessments of Mati City (Lawigan, Taitaidaga, Manguihay, and Pujada Bay; Angsinco-Jimenez et al., 2003; Fortes, 2013; Sanchez-Delute et al., 2025).",
+    "growthProcess": "Leaves arise in pairs from the rhizome. The patch spreads mainly when that buried rhizome grows. The plant can also flower and set seed (Seagrass-Watch).",
+    "sources": [
+      "Seagrass-Watch. How to identify seagrass. https://www.seagrasswatch.org/idseagrass/",
+      "Short, F. T., et al. (2011). Biological Conservation, 144, 1961–1971.",
+      "Wild Singapore. Seagrasses on Singapore shores. http://wildsingapore.com/wildfacts/plants/seagrass/seagrassfi.htm",
+      "Angsinco-Jimenez et al., 2003; Fortes, 2013; Sanchez-Delute et al., 2025, as cited in docs/11-species.md."
+    ],
+    "transcript": "This is small spoon seagrass, Halophila minor. A display, not a scan of a meadow in Mati.\n\nThe leaves come up in pairs. Each one is a small oval, straight from the buried stem. There is no upright fan. The margin is smooth, and the sheath is wedge-shaped.\n\nThe cross veins are fewer than eight pairs. That smaller leaf, and those fewer veins, are how you separate it from spoon seagrass, Halophila ovalis.\n\nThe patch spreads as the buried stem grows. Roots grow down at the nodes. It can also flower and set seed."
+  },
+  {
+    "slug": "halophila_ovalis",
+    "scientificName": "Halophila ovalis",
+    "commonName": "Spoon seagrass",
+    "botanicalCharacteristics": "Oval leaves in pairs, with eight or more cross veins and no hairs on the leaf surface (Seagrass-Watch).",
+    "ecologicalRole": "Seagrass-Watch lists it as a preferred food of dugongs and as a common early coloniser of open ground. A seagrass meadow supports many more animals than bare sand (Seagrass-Watch).",
+    "conservationStatus": "Least Concern on the IUCN Red List. Short et al. (2011) report the global population trend as stable. That category is worldwide, not a count from Mati City.",
+    "habitat": "From intertidal shores down to subtidal depths (Seagrass-Watch). Listed among the nine seagrass species in coastal assessments of Mati City (Lawigan, Taitaidaga, Manguihay, and Pujada Bay; Angsinco-Jimenez et al., 2003; Fortes, 2013; Sanchez-Delute et al., 2025).",
+    "growthProcess": "It is a common early coloniser, so new patches can appear on open ground. The patch then spreads mainly by rhizome growth, and the plant can also flower and set seed (Seagrass-Watch).",
+    "sources": [
+      "Seagrass-Watch. How to identify seagrass. https://www.seagrasswatch.org/idseagrass/",
+      "Short, F. T., et al. (2011). Biological Conservation, 144, 1961–1971.",
+      "Wild Singapore. Seagrasses on Singapore shores. http://wildsingapore.com/wildfacts/plants/seagrass/seagrassfi.htm",
+      "Angsinco-Jimenez et al., 2003; Fortes, 2013; Sanchez-Delute et al., 2025, as cited in docs/11-species.md."
+    ],
+    "transcript": "This is spoon seagrass, Halophila ovalis. A display, not a scan of a meadow in Mati.\n\nThe leaves arise in pairs. Each leaf is an oval, larger than the small spoon seagrass beside it. There are no hairs on the surface.\n\nCount across the leaf. There are eight or more cross veins. Halophila minor has fewer than eight. That is the difference to remember.\n\nIt is a common early coloniser, so a new patch can appear on open ground. After that, the buried stem spreads the patch. Roots grow down at the nodes. It can also flower and set seed."
+  },
+  {
+    "slug": "syringodium_isoetifolium",
+    "scientificName": "Syringodium isoetifolium",
+    "commonName": "Noodle seagrass",
+    "botanicalCharacteristics": "Leaves are cylindrical in cross section, like spaghetti, and the tip tapers to a point. Leaves are about 7–30 cm long (Seagrass-Watch).",
+    "ecologicalRole": "In a meadow the cylindrical leaves help hold the bank and give small animals cover. A seagrass meadow supports many more animals than bare sand (Seagrass-Watch).",
+    "conservationStatus": "Least Concern on the IUCN Red List. Short et al. (2011) report the global population trend as stable. That category is worldwide, not a count from Mati City.",
+    "habitat": "Shallow subtidal reef flats and sand banks (Seagrass-Watch). Listed among the nine seagrass species in coastal assessments of Mati City (Lawigan, Taitaidaga, Manguihay, and Pujada Bay; Angsinco-Jimenez et al., 2003; Fortes, 2013; Sanchez-Delute et al., 2025).",
+    "growthProcess": "The patch spreads mainly when the buried rhizome grows and sends up new shoots. The plant can also flower and set seed (Seagrass-Watch).",
+    "sources": [
+      "Seagrass-Watch. How to identify seagrass. https://www.seagrasswatch.org/idseagrass/",
+      "Short, F. T., et al. (2011). Biological Conservation, 144, 1961–1971.",
+      "Wild Singapore. Seagrasses on Singapore shores. http://wildsingapore.com/wildfacts/plants/seagrass/seagrassfi.htm",
+      "Angsinco-Jimenez et al., 2003; Fortes, 2013; Sanchez-Delute et al., 2025, as cited in docs/11-species.md."
+    ],
+    "transcript": "This is noodle seagrass, Syringodium isoetifolium. A display, not a scan of a meadow in Mati.\n\nTurn the plant. The leaf stays round. It is not a flat strap. The tip tapers to a point, the way a piece of spaghetti does.\n\nThe leaves are about 7 to 30 centimetres long. The patch spreads when the buried stem grows through the sand and sends up new shoots. Roots grow down at each node. It can also flower and set seed."
+  },
+  {
+    "slug": "thalassia_hemprichii",
+    "scientificName": "Thalassia hemprichii",
+    "commonName": "Sickle seagrass",
+    "botanicalCharacteristics": "Curved ribbon-like leaves about 10–40 cm long, with short black bars of tannin cells in the blade. The rhizome is thick, with scars between the shoots (Seagrass-Watch).",
+    "ecologicalRole": "It is common on shallow reef flats, where the meadow holds sediment and shelters small animals. A seagrass meadow supports many more animals than bare sand (Seagrass-Watch).",
+    "conservationStatus": "Least Concern on the IUCN Red List. Short et al. (2011) report the global population trend as stable. That category is worldwide, not a count from Mati City.",
+    "habitat": "Shallow reef flats (Seagrass-Watch). Listed among the nine seagrass species in coastal assessments of Mati City (Lawigan, Taitaidaga, Manguihay, and Pujada Bay; Angsinco-Jimenez et al., 2003; Fortes, 2013; Sanchez-Delute et al., 2025).",
+    "growthProcess": "The patch spreads mainly when the thick buried rhizome grows and sends up new shoots. The plant can also flower and set seed (Seagrass-Watch).",
+    "sources": [
+      "Seagrass-Watch. How to identify seagrass. https://www.seagrasswatch.org/idseagrass/",
+      "Short, F. T., et al. (2011). Biological Conservation, 144, 1961–1971.",
+      "Wild Singapore. Seagrasses on Singapore shores. http://wildsingapore.com/wildfacts/plants/seagrass/seagrassfi.htm",
+      "Angsinco-Jimenez et al., 2003; Fortes, 2013; Sanchez-Delute et al., 2025, as cited in docs/11-species.md."
+    ],
+    "transcript": "This is sickle seagrass, Thalassia hemprichii. A display, not a scan of a meadow in Mati.\n\nThe leaves are curved ribbons, not straight straps. In the blade you can see short black bars. Those are tannin cells.\n\nThe rhizome is thick, with scars between the shoots. The patch spreads when that buried stem grows and sends up new shoots. Roots grow down at the nodes. It can also flower and set seed."
+  }
+]

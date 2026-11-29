@@ -1,0 +1,4734 @@
+{
+  "schema_version": "phase3-1.0",
+  "phase": "phase-03-augmentation",
+  "condition_id": "A6_targeted",
+  "family": "targeted",
+  "seed": 42,
+  "source_split": "train",
+  "max_copies_per_photo": 3,
+  "stop_count": 300,
+  "requested_per_class": {
+    "cymodocea_rotundata": 196,
+    "cymodocea_serrulata": 242,
+    "halodule_pinifolia": 247,
+    "halodule_uninervis": 57
+  },
+  "achieved_per_class": {
+    "cymodocea_rotundata": 196,
+    "cymodocea_serrulata": 174,
+    "halodule_pinifolia": 159,
+    "halodule_uninervis": 57
+  },
+  "reachable_per_class": {
+    "cymodocea_rotundata": true,
+    "cymodocea_serrulata": false,
+    "halodule_pinifolia": false,
+    "halodule_uninervis": true
+  },
+  "copy_budget": 3426,
+  "kinds_by_copy": {
+    "bright+12": 51,
+    "bright-12": 75,
+    "hflip": 69,
+    "rot-15": 61,
+    "rot-25": 56,
+    "rot15": 65,
+    "rot25": 64,
+    "scale115": 87,
+    "scale85": 58
+  },
+  "test_access": {
+    "accessed": false,
+    "decision": "locked (D-012/D-013)"
+  },
+  "copies": [
+    {
+      "condition": "A6_targeted",
+      "copy_index": 0,
+      "source_train_index": 4,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/171275050_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 1,
+      "source_train_index": 4,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/171275050_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 2,
+      "source_train_index": 15,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/363340082_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 3,
+      "source_train_index": 15,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/363340082_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 4,
+      "source_train_index": 33,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/19192331_2_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 5,
+      "source_train_index": 33,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/19192331_2_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 6,
+      "source_train_index": 35,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/332259262_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 7,
+      "source_train_index": 35,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/332259262_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 8,
+      "source_train_index": 40,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/340949973_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 9,
+      "source_train_index": 40,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/340949973_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 10,
+      "source_train_index": 42,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/341897123_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 11,
+      "source_train_index": 42,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/341897123_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 12,
+      "source_train_index": 55,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/146407213_1_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 13,
+      "source_train_index": 55,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/146407213_1_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 14,
+      "source_train_index": 58,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/1986_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 15,
+      "source_train_index": 58,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/1986_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 16,
+      "source_train_index": 62,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/341868578_3_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 17,
+      "source_train_index": 62,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/341868578_3_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 18,
+      "source_train_index": 72,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/19192331_3_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 19,
+      "source_train_index": 72,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/19192331_3_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 20,
+      "source_train_index": 81,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/273743240_1_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 21,
+      "source_train_index": 81,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/273743240_1_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 22,
+      "source_train_index": 84,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/363340005_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 23,
+      "source_train_index": 84,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/363340005_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 24,
+      "source_train_index": 89,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/331814172_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 25,
+      "source_train_index": 89,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/331814172_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 26,
+      "source_train_index": 117,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/152600070_6_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 27,
+      "source_train_index": 117,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/152600070_6_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 28,
+      "source_train_index": 132,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/19727454_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 29,
+      "source_train_index": 132,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/19727454_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 30,
+      "source_train_index": 133,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/230056661_1_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 31,
+      "source_train_index": 133,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/230056661_1_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 32,
+      "source_train_index": 140,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/347257117_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 33,
+      "source_train_index": 140,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/347257117_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 34,
+      "source_train_index": 141,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/143280437_1_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 35,
+      "source_train_index": 141,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/143280437_1_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 36,
+      "source_train_index": 161,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/75762981_1_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 37,
+      "source_train_index": 161,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/75762981_1_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 38,
+      "source_train_index": 182,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/363035849_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 39,
+      "source_train_index": 182,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/363035849_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 40,
+      "source_train_index": 187,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/19192331_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 41,
+      "source_train_index": 187,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/19192331_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 42,
+      "source_train_index": 192,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/41547438_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 43,
+      "source_train_index": 192,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/41547438_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 44,
+      "source_train_index": 201,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/339503169_2_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 45,
+      "source_train_index": 201,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/339503169_2_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 46,
+      "source_train_index": 213,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/251643987_3_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 47,
+      "source_train_index": 213,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/251643987_3_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 48,
+      "source_train_index": 220,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/110679439_3_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 49,
+      "source_train_index": 220,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/110679439_3_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 50,
+      "source_train_index": 250,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/197476125_1_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 51,
+      "source_train_index": 250,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/197476125_1_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 52,
+      "source_train_index": 262,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/110679439_5_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 53,
+      "source_train_index": 262,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/110679439_5_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 54,
+      "source_train_index": 265,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/255762867_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 55,
+      "source_train_index": 265,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/255762867_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 56,
+      "source_train_index": 271,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/152600070_3_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 57,
+      "source_train_index": 271,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/152600070_3_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 58,
+      "source_train_index": 287,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/318006875_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 59,
+      "source_train_index": 287,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/318006875_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 60,
+      "source_train_index": 288,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/305510669_3_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 61,
+      "source_train_index": 288,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/305510669_3_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 62,
+      "source_train_index": 296,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/320991767_2_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 63,
+      "source_train_index": 296,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/320991767_2_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 64,
+      "source_train_index": 301,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/252824349_3_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 65,
+      "source_train_index": 301,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/252824349_3_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 66,
+      "source_train_index": 322,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/152600070_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 67,
+      "source_train_index": 322,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/152600070_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 68,
+      "source_train_index": 332,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/175504193_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 69,
+      "source_train_index": 332,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/175504193_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 70,
+      "source_train_index": 357,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/19727805_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 71,
+      "source_train_index": 357,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/19727805_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 72,
+      "source_train_index": 358,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/348485016_3_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 73,
+      "source_train_index": 358,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/348485016_3_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 74,
+      "source_train_index": 362,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/330848033_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 75,
+      "source_train_index": 362,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/330848033_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 76,
+      "source_train_index": 372,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/152600070_5_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 77,
+      "source_train_index": 372,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/152600070_5_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 78,
+      "source_train_index": 390,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/110679439_2_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 79,
+      "source_train_index": 390,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/110679439_2_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 80,
+      "source_train_index": 394,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/151970943_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 81,
+      "source_train_index": 394,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/151970943_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 82,
+      "source_train_index": 398,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/332259262_3_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 83,
+      "source_train_index": 398,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/332259262_3_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 84,
+      "source_train_index": 406,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/363339994_2_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 85,
+      "source_train_index": 406,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/363339994_2_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 86,
+      "source_train_index": 418,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/341868578_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 87,
+      "source_train_index": 418,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/341868578_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 88,
+      "source_train_index": 428,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/143280436_1_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 89,
+      "source_train_index": 428,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/143280436_1_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 90,
+      "source_train_index": 447,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/249944528_1_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 91,
+      "source_train_index": 447,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/249944528_1_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 92,
+      "source_train_index": 465,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/138647562_1_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 93,
+      "source_train_index": 465,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/138647562_1_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 94,
+      "source_train_index": 490,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/217048997_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 95,
+      "source_train_index": 490,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/217048997_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 96,
+      "source_train_index": 491,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/307315392_2_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 97,
+      "source_train_index": 491,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/307315392_2_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 98,
+      "source_train_index": 508,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/192273017_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 99,
+      "source_train_index": 508,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/192273017_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 100,
+      "source_train_index": 521,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/184127215_1_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 101,
+      "source_train_index": 521,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/184127215_1_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 102,
+      "source_train_index": 523,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/171275033_3_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 103,
+      "source_train_index": 523,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/171275033_3_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 104,
+      "source_train_index": 545,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/307315392_3_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 105,
+      "source_train_index": 545,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/307315392_3_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 106,
+      "source_train_index": 576,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/122147318_3_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 107,
+      "source_train_index": 576,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/122147318_3_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 108,
+      "source_train_index": 578,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/305211954_2_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 109,
+      "source_train_index": 578,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/305211954_2_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 110,
+      "source_train_index": 602,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/305510669_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 111,
+      "source_train_index": 602,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/305510669_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 112,
+      "source_train_index": 613,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/333690725_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 113,
+      "source_train_index": 613,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/333690725_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 114,
+      "source_train_index": 614,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/331814173_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 115,
+      "source_train_index": 614,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/331814173_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 116,
+      "source_train_index": 633,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/333817073_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 117,
+      "source_train_index": 633,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/333817073_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 118,
+      "source_train_index": 661,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/110679439_7_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 119,
+      "source_train_index": 661,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/110679439_7_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 120,
+      "source_train_index": 666,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/388420356_2_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 121,
+      "source_train_index": 666,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/388420356_2_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 122,
+      "source_train_index": 668,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/348405841_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 123,
+      "source_train_index": 668,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/348405841_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 124,
+      "source_train_index": 670,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/363339985_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 125,
+      "source_train_index": 670,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/363339985_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 126,
+      "source_train_index": 688,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/110262029_1_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 127,
+      "source_train_index": 688,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/110262029_1_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 128,
+      "source_train_index": 690,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/110679439_6_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 129,
+      "source_train_index": 690,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/110679439_6_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 130,
+      "source_train_index": 714,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/110679439_8_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 131,
+      "source_train_index": 714,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/110679439_8_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 132,
+      "source_train_index": 715,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/98090203_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 133,
+      "source_train_index": 715,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/98090203_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 134,
+      "source_train_index": 724,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/332259262_2_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 135,
+      "source_train_index": 724,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/332259262_2_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 136,
+      "source_train_index": 727,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/171771627_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 137,
+      "source_train_index": 727,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/171771627_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 138,
+      "source_train_index": 732,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/315451819_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 139,
+      "source_train_index": 732,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/315451819_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 140,
+      "source_train_index": 738,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/152600070_4_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 141,
+      "source_train_index": 738,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/152600070_4_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 142,
+      "source_train_index": 747,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/333541195_5_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 143,
+      "source_train_index": 747,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/333541195_5_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 144,
+      "source_train_index": 752,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/110679439_4_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 145,
+      "source_train_index": 752,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/110679439_4_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 146,
+      "source_train_index": 764,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/249944528_2_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 147,
+      "source_train_index": 764,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/249944528_2_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 148,
+      "source_train_index": 767,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/333541195_2_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 149,
+      "source_train_index": 767,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/333541195_2_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 150,
+      "source_train_index": 794,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/362840942_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 151,
+      "source_train_index": 794,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/362840942_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 152,
+      "source_train_index": 801,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/328756951_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 153,
+      "source_train_index": 801,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/328756951_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 154,
+      "source_train_index": 823,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/339503169_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 155,
+      "source_train_index": 823,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/339503169_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 156,
+      "source_train_index": 832,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/102223851_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 157,
+      "source_train_index": 832,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/102223851_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 158,
+      "source_train_index": 836,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/171275033_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 159,
+      "source_train_index": 836,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/171275033_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 160,
+      "source_train_index": 843,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/293313077_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 161,
+      "source_train_index": 843,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/293313077_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 162,
+      "source_train_index": 852,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/151109127_1_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 163,
+      "source_train_index": 852,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/151109127_1_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 164,
+      "source_train_index": 854,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/358466747_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 165,
+      "source_train_index": 854,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/358466747_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 166,
+      "source_train_index": 871,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/321773760_2_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 167,
+      "source_train_index": 871,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/321773760_2_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 168,
+      "source_train_index": 905,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/341868578_2_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 169,
+      "source_train_index": 905,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/341868578_2_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 170,
+      "source_train_index": 909,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/307300183_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 171,
+      "source_train_index": 909,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/307300183_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 172,
+      "source_train_index": 918,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/171275033_2_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 173,
+      "source_train_index": 918,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/171275033_2_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 174,
+      "source_train_index": 927,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/293313077_2_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 175,
+      "source_train_index": 927,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/293313077_2_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 176,
+      "source_train_index": 933,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/255762867_2_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 177,
+      "source_train_index": 933,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/255762867_2_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 178,
+      "source_train_index": 950,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/108923666_1_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 179,
+      "source_train_index": 950,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/108923666_1_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 180,
+      "source_train_index": 979,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/333541195_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 181,
+      "source_train_index": 979,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/333541195_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 182,
+      "source_train_index": 987,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/363339994_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 183,
+      "source_train_index": 987,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/363339994_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 184,
+      "source_train_index": 996,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/341897123_3_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 185,
+      "source_train_index": 1017,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/110679439_1_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 186,
+      "source_train_index": 1027,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/363340074_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 187,
+      "source_train_index": 1033,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/321773760_3_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 188,
+      "source_train_index": 1045,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/305510669_2_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 189,
+      "source_train_index": 1049,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/19727711_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 190,
+      "source_train_index": 1062,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/394399493_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 191,
+      "source_train_index": 1077,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/252824349_1_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 192,
+      "source_train_index": 1088,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/289832358_1_inat.jpg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 193,
+      "source_train_index": 1093,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/179353243_1_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 194,
+      "source_train_index": 1126,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/17521895_1_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 195,
+      "source_train_index": 1137,
+      "source_rel_path": "Cymodocea rotundata dataset/inaturalist/110679439_9_inat.jpeg",
+      "label": "cymodocea_rotundata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 196,
+      "source_train_index": 12,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/111311525_11_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 197,
+      "source_train_index": 12,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/111311525_11_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 198,
+      "source_train_index": 12,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/111311525_11_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 199,
+      "source_train_index": 47,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/102985357_1_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 200,
+      "source_train_index": 47,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/102985357_1_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 201,
+      "source_train_index": 47,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/102985357_1_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 202,
+      "source_train_index": 76,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/325307674_2_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 203,
+      "source_train_index": 76,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/325307674_2_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 204,
+      "source_train_index": 76,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/325307674_2_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 205,
+      "source_train_index": 78,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/326799799_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 206,
+      "source_train_index": 78,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/326799799_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 207,
+      "source_train_index": 78,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/326799799_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 208,
+      "source_train_index": 103,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/153860175_1_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 209,
+      "source_train_index": 103,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/153860175_1_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 210,
+      "source_train_index": 103,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/153860175_1_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 211,
+      "source_train_index": 112,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/233913614_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 212,
+      "source_train_index": 112,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/233913614_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 213,
+      "source_train_index": 112,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/233913614_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 214,
+      "source_train_index": 149,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/357563721_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 215,
+      "source_train_index": 149,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/357563721_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 216,
+      "source_train_index": 149,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/357563721_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 217,
+      "source_train_index": 162,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/325307674_9_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 218,
+      "source_train_index": 162,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/325307674_9_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 219,
+      "source_train_index": 162,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/325307674_9_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 220,
+      "source_train_index": 203,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/251643954_1_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 221,
+      "source_train_index": 203,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/251643954_1_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 222,
+      "source_train_index": 203,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/251643954_1_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 223,
+      "source_train_index": 235,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/103141663_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 224,
+      "source_train_index": 235,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/103141663_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 225,
+      "source_train_index": 235,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/103141663_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 226,
+      "source_train_index": 242,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/143249214_2_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 227,
+      "source_train_index": 242,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/143249214_2_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 228,
+      "source_train_index": 242,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/143249214_2_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 229,
+      "source_train_index": 308,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/94914035_1_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 230,
+      "source_train_index": 308,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/94914035_1_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 231,
+      "source_train_index": 308,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/94914035_1_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 232,
+      "source_train_index": 333,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/325307674_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 233,
+      "source_train_index": 333,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/325307674_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 234,
+      "source_train_index": 333,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/325307674_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 235,
+      "source_train_index": 338,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/190104357_2_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 236,
+      "source_train_index": 338,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/190104357_2_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 237,
+      "source_train_index": 338,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/190104357_2_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 238,
+      "source_train_index": 339,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/144344560_1_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 239,
+      "source_train_index": 339,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/144344560_1_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 240,
+      "source_train_index": 339,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/144344560_1_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 241,
+      "source_train_index": 367,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/325307674_7_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 242,
+      "source_train_index": 367,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/325307674_7_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 243,
+      "source_train_index": 367,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/325307674_7_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 244,
+      "source_train_index": 376,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/277681239_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 245,
+      "source_train_index": 376,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/277681239_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 246,
+      "source_train_index": 376,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/277681239_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 247,
+      "source_train_index": 399,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/394711218_7_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 248,
+      "source_train_index": 399,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/394711218_7_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 249,
+      "source_train_index": 399,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/394711218_7_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 250,
+      "source_train_index": 409,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/187753021_2_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 251,
+      "source_train_index": 409,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/187753021_2_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 252,
+      "source_train_index": 409,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/187753021_2_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 253,
+      "source_train_index": 411,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/358864294_2_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 254,
+      "source_train_index": 411,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/358864294_2_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 255,
+      "source_train_index": 411,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/358864294_2_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 256,
+      "source_train_index": 412,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/394711218_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 257,
+      "source_train_index": 412,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/394711218_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 258,
+      "source_train_index": 412,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/394711218_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 259,
+      "source_train_index": 424,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/111311525_4_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 260,
+      "source_train_index": 424,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/111311525_4_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 261,
+      "source_train_index": 424,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/111311525_4_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 262,
+      "source_train_index": 456,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/394711218_3_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 263,
+      "source_train_index": 456,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/394711218_3_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 264,
+      "source_train_index": 456,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/394711218_3_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 265,
+      "source_train_index": 472,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/196737081_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 266,
+      "source_train_index": 472,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/196737081_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 267,
+      "source_train_index": 472,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/196737081_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 268,
+      "source_train_index": 510,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/111311525_10_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 269,
+      "source_train_index": 510,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/111311525_10_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 270,
+      "source_train_index": 510,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/111311525_10_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 271,
+      "source_train_index": 543,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/1989_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 272,
+      "source_train_index": 543,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/1989_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 273,
+      "source_train_index": 543,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/1989_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 274,
+      "source_train_index": 550,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/394711218_2_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 275,
+      "source_train_index": 550,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/394711218_2_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 276,
+      "source_train_index": 550,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/394711218_2_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 277,
+      "source_train_index": 562,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/297273942_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 278,
+      "source_train_index": 562,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/297273942_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 279,
+      "source_train_index": 562,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/297273942_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 280,
+      "source_train_index": 570,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/325307674_6_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 281,
+      "source_train_index": 570,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/325307674_6_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 282,
+      "source_train_index": 570,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/325307674_6_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 283,
+      "source_train_index": 575,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/1988_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 284,
+      "source_train_index": 575,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/1988_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 285,
+      "source_train_index": 575,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/1988_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 286,
+      "source_train_index": 584,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/94914013_1_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 287,
+      "source_train_index": 584,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/94914013_1_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 288,
+      "source_train_index": 584,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/94914013_1_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 289,
+      "source_train_index": 590,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/111311525_6_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 290,
+      "source_train_index": 590,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/111311525_6_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 291,
+      "source_train_index": 590,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/111311525_6_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 292,
+      "source_train_index": 591,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/148109306_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 293,
+      "source_train_index": 591,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/148109306_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 294,
+      "source_train_index": 591,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/148109306_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 295,
+      "source_train_index": 615,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/39697431_1_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 296,
+      "source_train_index": 615,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/39697431_1_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 297,
+      "source_train_index": 615,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/39697431_1_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 298,
+      "source_train_index": 655,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/66642039_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 299,
+      "source_train_index": 655,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/66642039_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 300,
+      "source_train_index": 655,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/66642039_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 301,
+      "source_train_index": 662,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/14350116_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 302,
+      "source_train_index": 662,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/14350116_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 303,
+      "source_train_index": 662,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/14350116_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 304,
+      "source_train_index": 691,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/148109305_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 305,
+      "source_train_index": 691,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/148109305_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 306,
+      "source_train_index": 691,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/148109305_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 307,
+      "source_train_index": 703,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/207544412_2_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 308,
+      "source_train_index": 703,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/207544412_2_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 309,
+      "source_train_index": 703,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/207544412_2_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 310,
+      "source_train_index": 720,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/143027089_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 311,
+      "source_train_index": 720,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/143027089_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 312,
+      "source_train_index": 720,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/143027089_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 313,
+      "source_train_index": 721,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/57307787_1_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 314,
+      "source_train_index": 721,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/57307787_1_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 315,
+      "source_train_index": 721,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/57307787_1_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 316,
+      "source_train_index": 722,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/251643954_2_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 317,
+      "source_train_index": 722,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/251643954_2_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 318,
+      "source_train_index": 722,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/251643954_2_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 319,
+      "source_train_index": 729,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/143249214_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 320,
+      "source_train_index": 729,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/143249214_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 321,
+      "source_train_index": 729,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/143249214_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 322,
+      "source_train_index": 772,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/1881160_1_inat.JPG",
+      "label": "cymodocea_serrulata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 323,
+      "source_train_index": 772,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/1881160_1_inat.JPG",
+      "label": "cymodocea_serrulata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 324,
+      "source_train_index": 772,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/1881160_1_inat.JPG",
+      "label": "cymodocea_serrulata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 325,
+      "source_train_index": 783,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/335299417_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 326,
+      "source_train_index": 783,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/335299417_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 327,
+      "source_train_index": 783,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/335299417_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 328,
+      "source_train_index": 812,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/325307674_3_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 329,
+      "source_train_index": 812,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/325307674_3_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 330,
+      "source_train_index": 812,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/325307674_3_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 331,
+      "source_train_index": 834,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/192629049_1_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 332,
+      "source_train_index": 834,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/192629049_1_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 333,
+      "source_train_index": 834,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/192629049_1_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 334,
+      "source_train_index": 837,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/111311525_5_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 335,
+      "source_train_index": 837,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/111311525_5_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 336,
+      "source_train_index": 837,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/111311525_5_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 337,
+      "source_train_index": 907,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/325307674_5_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 338,
+      "source_train_index": 907,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/325307674_5_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 339,
+      "source_train_index": 907,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/325307674_5_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 340,
+      "source_train_index": 932,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/111311525_2_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 341,
+      "source_train_index": 932,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/111311525_2_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 342,
+      "source_train_index": 932,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/111311525_2_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 343,
+      "source_train_index": 953,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/394711218_5_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 344,
+      "source_train_index": 953,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/394711218_5_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 345,
+      "source_train_index": 953,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/394711218_5_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 346,
+      "source_train_index": 965,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/111311525_7_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 347,
+      "source_train_index": 965,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/111311525_7_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 348,
+      "source_train_index": 965,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/111311525_7_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 349,
+      "source_train_index": 971,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/111311525_3_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 350,
+      "source_train_index": 971,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/111311525_3_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 351,
+      "source_train_index": 971,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/111311525_3_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 352,
+      "source_train_index": 989,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/111311525_9_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 353,
+      "source_train_index": 989,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/111311525_9_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 354,
+      "source_train_index": 989,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/111311525_9_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 355,
+      "source_train_index": 1020,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/14350116_2_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 356,
+      "source_train_index": 1020,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/14350116_2_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 357,
+      "source_train_index": 1020,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/14350116_2_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 358,
+      "source_train_index": 1024,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/358864294_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 359,
+      "source_train_index": 1024,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/358864294_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 360,
+      "source_train_index": 1024,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/358864294_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 361,
+      "source_train_index": 1059,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/94913956_1_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 362,
+      "source_train_index": 1059,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/94913956_1_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 363,
+      "source_train_index": 1059,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/94913956_1_inat.jpeg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 364,
+      "source_train_index": 1100,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/358934650_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 365,
+      "source_train_index": 1100,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/358934650_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 366,
+      "source_train_index": 1100,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/358934650_1_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 367,
+      "source_train_index": 1115,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/143249214_3_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 368,
+      "source_train_index": 1115,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/143249214_3_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 369,
+      "source_train_index": 1115,
+      "source_rel_path": "Cymodocea serrulata dataset (all)/inaturalist/143249214_3_inat.jpg",
+      "label": "cymodocea_serrulata",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 370,
+      "source_train_index": 6,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/126405252_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 371,
+      "source_train_index": 6,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/126405252_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 372,
+      "source_train_index": 6,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/126405252_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 373,
+      "source_train_index": 16,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/126404914_3_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 374,
+      "source_train_index": 16,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/126404914_3_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 375,
+      "source_train_index": 16,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/126404914_3_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 376,
+      "source_train_index": 20,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/35637390_2_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 377,
+      "source_train_index": 20,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/35637390_2_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 378,
+      "source_train_index": 20,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/35637390_2_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 379,
+      "source_train_index": 25,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/28784598_6_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 380,
+      "source_train_index": 25,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/28784598_6_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 381,
+      "source_train_index": 25,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/28784598_6_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 382,
+      "source_train_index": 32,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/273743164_1_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 383,
+      "source_train_index": 32,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/273743164_1_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 384,
+      "source_train_index": 32,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/273743164_1_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 385,
+      "source_train_index": 38,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/203849343_1_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 386,
+      "source_train_index": 38,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/203849343_1_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 387,
+      "source_train_index": 38,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/203849343_1_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 388,
+      "source_train_index": 49,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/28784598_2_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 389,
+      "source_train_index": 49,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/28784598_2_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 390,
+      "source_train_index": 49,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/28784598_2_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 391,
+      "source_train_index": 56,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/61333018_4_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 392,
+      "source_train_index": 56,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/61333018_4_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 393,
+      "source_train_index": 56,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/61333018_4_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 394,
+      "source_train_index": 64,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/316458856_2_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 395,
+      "source_train_index": 64,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/316458856_2_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 396,
+      "source_train_index": 64,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/316458856_2_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 397,
+      "source_train_index": 85,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/276837970_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 398,
+      "source_train_index": 85,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/276837970_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 399,
+      "source_train_index": 85,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/276837970_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 400,
+      "source_train_index": 131,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/33632985_8_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 401,
+      "source_train_index": 131,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/33632985_8_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 402,
+      "source_train_index": 131,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/33632985_8_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 403,
+      "source_train_index": 168,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/99878510_1_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 404,
+      "source_train_index": 168,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/99878510_1_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 405,
+      "source_train_index": 168,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/99878510_1_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 406,
+      "source_train_index": 169,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/214535274_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 407,
+      "source_train_index": 169,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/214535274_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 408,
+      "source_train_index": 169,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/214535274_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 409,
+      "source_train_index": 199,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/316458856_3_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 410,
+      "source_train_index": 199,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/316458856_3_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 411,
+      "source_train_index": 199,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/316458856_3_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 412,
+      "source_train_index": 237,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/35637390_3_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 413,
+      "source_train_index": 237,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/35637390_3_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 414,
+      "source_train_index": 237,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/35637390_3_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 415,
+      "source_train_index": 243,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/33632985_6_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 416,
+      "source_train_index": 243,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/33632985_6_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 417,
+      "source_train_index": 243,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/33632985_6_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 418,
+      "source_train_index": 252,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/33633152_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 419,
+      "source_train_index": 252,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/33633152_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 420,
+      "source_train_index": 252,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/33633152_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 421,
+      "source_train_index": 275,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/16989429_2_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 422,
+      "source_train_index": 275,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/16989429_2_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 423,
+      "source_train_index": 275,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/16989429_2_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 424,
+      "source_train_index": 282,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/33632985_9_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 425,
+      "source_train_index": 282,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/33632985_9_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 426,
+      "source_train_index": 282,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/33632985_9_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 427,
+      "source_train_index": 316,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/33632985_5_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 428,
+      "source_train_index": 316,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/33632985_5_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 429,
+      "source_train_index": 316,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/33632985_5_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 430,
+      "source_train_index": 324,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/276838116_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 431,
+      "source_train_index": 324,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/276838116_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 432,
+      "source_train_index": 324,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/276838116_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 433,
+      "source_train_index": 359,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/99879277_1_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 434,
+      "source_train_index": 359,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/99879277_1_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 435,
+      "source_train_index": 359,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/99879277_1_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 436,
+      "source_train_index": 361,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/301424270_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 437,
+      "source_train_index": 361,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/301424270_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 438,
+      "source_train_index": 361,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/301424270_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 439,
+      "source_train_index": 370,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/33632985_3_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 440,
+      "source_train_index": 370,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/33632985_3_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 441,
+      "source_train_index": 370,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/33632985_3_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 442,
+      "source_train_index": 413,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/33632985_7_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 443,
+      "source_train_index": 413,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/33632985_7_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 444,
+      "source_train_index": 413,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/33632985_7_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 445,
+      "source_train_index": 461,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/33633152_4_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 446,
+      "source_train_index": 461,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/33633152_4_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 447,
+      "source_train_index": 461,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/33633152_4_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 448,
+      "source_train_index": 469,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/149565762_1_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 449,
+      "source_train_index": 469,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/149565762_1_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 450,
+      "source_train_index": 469,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/149565762_1_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 451,
+      "source_train_index": 471,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/61333018_3_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 452,
+      "source_train_index": 471,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/61333018_3_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 453,
+      "source_train_index": 471,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/61333018_3_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 454,
+      "source_train_index": 473,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/153695993_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 455,
+      "source_train_index": 473,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/153695993_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 456,
+      "source_train_index": 473,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/153695993_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 457,
+      "source_train_index": 483,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/39323957_1_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 458,
+      "source_train_index": 483,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/39323957_1_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 459,
+      "source_train_index": 483,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/39323957_1_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 460,
+      "source_train_index": 511,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/61333018_5_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 461,
+      "source_train_index": 511,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/61333018_5_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 462,
+      "source_train_index": 511,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/61333018_5_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 463,
+      "source_train_index": 567,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/28784598_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 464,
+      "source_train_index": 567,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/28784598_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 465,
+      "source_train_index": 567,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/28784598_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 466,
+      "source_train_index": 572,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/153722579_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 467,
+      "source_train_index": 572,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/153722579_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 468,
+      "source_train_index": 572,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/153722579_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 469,
+      "source_train_index": 609,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/33632985_2_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 470,
+      "source_train_index": 609,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/33632985_2_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 471,
+      "source_train_index": 609,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/33632985_2_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 472,
+      "source_train_index": 632,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/162797948_1_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 473,
+      "source_train_index": 632,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/162797948_1_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 474,
+      "source_train_index": 632,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/162797948_1_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 475,
+      "source_train_index": 667,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/99216896_1_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 476,
+      "source_train_index": 667,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/99216896_1_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 477,
+      "source_train_index": 667,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/99216896_1_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 478,
+      "source_train_index": 759,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/293313169_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 479,
+      "source_train_index": 759,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/293313169_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 480,
+      "source_train_index": 759,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/293313169_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 481,
+      "source_train_index": 805,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/33632985_4_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 482,
+      "source_train_index": 805,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/33632985_4_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 483,
+      "source_train_index": 805,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/33632985_4_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 484,
+      "source_train_index": 818,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/16989429_1_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 485,
+      "source_train_index": 818,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/16989429_1_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 486,
+      "source_train_index": 818,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/16989429_1_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 487,
+      "source_train_index": 848,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/50751922_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 488,
+      "source_train_index": 848,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/50751922_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 489,
+      "source_train_index": 848,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/50751922_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 490,
+      "source_train_index": 851,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/362956350_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 491,
+      "source_train_index": 851,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/362956350_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 492,
+      "source_train_index": 851,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/362956350_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 493,
+      "source_train_index": 857,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/325972571_2_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 494,
+      "source_train_index": 857,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/325972571_2_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 495,
+      "source_train_index": 857,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/325972571_2_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 496,
+      "source_train_index": 870,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/10400213_2_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 497,
+      "source_train_index": 870,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/10400213_2_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 498,
+      "source_train_index": 870,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/10400213_2_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 499,
+      "source_train_index": 880,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/277618587_1_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 500,
+      "source_train_index": 880,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/277618587_1_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 501,
+      "source_train_index": 880,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/277618587_1_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 502,
+      "source_train_index": 893,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/19727712_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 503,
+      "source_train_index": 893,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/19727712_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 504,
+      "source_train_index": 893,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/19727712_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 505,
+      "source_train_index": 895,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/99216903_1_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 506,
+      "source_train_index": 895,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/99216903_1_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 507,
+      "source_train_index": 895,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/99216903_1_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 508,
+      "source_train_index": 900,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/138647533_3_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 509,
+      "source_train_index": 900,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/138647533_3_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 510,
+      "source_train_index": 900,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/138647533_3_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 511,
+      "source_train_index": 980,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/126404914_6_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 512,
+      "source_train_index": 980,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/126404914_6_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 513,
+      "source_train_index": 980,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/126404914_6_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 514,
+      "source_train_index": 997,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/138647533_2_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 515,
+      "source_train_index": 997,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/138647533_2_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 516,
+      "source_train_index": 997,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/138647533_2_inat.jpeg",
+      "label": "halodule_pinifolia",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 517,
+      "source_train_index": 1075,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/316458856_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 518,
+      "source_train_index": 1075,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/316458856_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 519,
+      "source_train_index": 1075,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/316458856_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 520,
+      "source_train_index": 1087,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/357525965_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 521,
+      "source_train_index": 1087,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/357525965_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 522,
+      "source_train_index": 1087,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/357525965_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 523,
+      "source_train_index": 1127,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/325972571_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 524,
+      "source_train_index": 1127,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/325972571_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 525,
+      "source_train_index": 1127,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/325972571_1_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 526,
+      "source_train_index": 1129,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/61333018_2_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 527,
+      "source_train_index": 1129,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/61333018_2_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 528,
+      "source_train_index": 1129,
+      "source_rel_path": "Halodule pinifolia dataset (all)/inaturalist/61333018_2_inat.jpg",
+      "label": "halodule_pinifolia",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 529,
+      "source_train_index": 18,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/370593352_1_inat.jpg",
+      "label": "halodule_uninervis",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 530,
+      "source_train_index": 23,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/394710719_1_inat.jpg",
+      "label": "halodule_uninervis",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 531,
+      "source_train_index": 26,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/214300933_2_inat.jpeg",
+      "label": "halodule_uninervis",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 532,
+      "source_train_index": 27,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/180396735_2_inat.jpeg",
+      "label": "halodule_uninervis",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 533,
+      "source_train_index": 36,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/394710719_2_inat.jpg",
+      "label": "halodule_uninervis",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 534,
+      "source_train_index": 41,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/194578985_1_inat.jpeg",
+      "label": "halodule_uninervis",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 535,
+      "source_train_index": 44,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/391127954_2_inat.jpg",
+      "label": "halodule_uninervis",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 536,
+      "source_train_index": 51,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/3333842_1_inat.jpg",
+      "label": "halodule_uninervis",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 537,
+      "source_train_index": 53,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/320178768_1_inat.jpg",
+      "label": "halodule_uninervis",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 538,
+      "source_train_index": 60,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/202490882_1_inat.jpg",
+      "label": "halodule_uninervis",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 539,
+      "source_train_index": 61,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/322843249_1_inat.jpg",
+      "label": "halodule_uninervis",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 540,
+      "source_train_index": 71,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/327223318_1_inat.jpg",
+      "label": "halodule_uninervis",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 541,
+      "source_train_index": 74,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/307697860_5_inat.jpg",
+      "label": "halodule_uninervis",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 542,
+      "source_train_index": 82,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/391665949_1_inat.jpg",
+      "label": "halodule_uninervis",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 543,
+      "source_train_index": 95,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/237412923_1_inat.jpg",
+      "label": "halodule_uninervis",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 544,
+      "source_train_index": 100,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/316540306_1_inat.jpg",
+      "label": "halodule_uninervis",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 545,
+      "source_train_index": 104,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/188797169_1_inat.jpeg",
+      "label": "halodule_uninervis",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 546,
+      "source_train_index": 105,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/19840190_1_inat.jpg",
+      "label": "halodule_uninervis",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 547,
+      "source_train_index": 108,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/251897088_1_inat.jpeg",
+      "label": "halodule_uninervis",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 548,
+      "source_train_index": 109,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/181712606_1_inat.jpeg",
+      "label": "halodule_uninervis",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 549,
+      "source_train_index": 119,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/367381032_7_inat.jpg",
+      "label": "halodule_uninervis",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 550,
+      "source_train_index": 120,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/243573071_1_inat.jpeg",
+      "label": "halodule_uninervis",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 551,
+      "source_train_index": 130,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/307697860_3_inat.jpg",
+      "label": "halodule_uninervis",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 552,
+      "source_train_index": 135,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/381383943_1_inat.jpg",
+      "label": "halodule_uninervis",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 553,
+      "source_train_index": 136,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/135527377_1_inat.jpeg",
+      "label": "halodule_uninervis",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 554,
+      "source_train_index": 142,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/381383943_2_inat.jpg",
+      "label": "halodule_uninervis",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 555,
+      "source_train_index": 143,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/121832681_3_inat.jpeg",
+      "label": "halodule_uninervis",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 556,
+      "source_train_index": 145,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/327223318_3_inat.jpg",
+      "label": "halodule_uninervis",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 557,
+      "source_train_index": 147,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/217816722_1_inat.jpeg",
+      "label": "halodule_uninervis",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 558,
+      "source_train_index": 152,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/194698231_1_inat.jpeg",
+      "label": "halodule_uninervis",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 559,
+      "source_train_index": 167,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/334105217_2_inat.jpg",
+      "label": "halodule_uninervis",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 560,
+      "source_train_index": 178,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/121709065_2_inat.jpeg",
+      "label": "halodule_uninervis",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 561,
+      "source_train_index": 186,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/105598300_1_inat.jpeg",
+      "label": "halodule_uninervis",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 562,
+      "source_train_index": 189,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/389308615_4_inat.jpg",
+      "label": "halodule_uninervis",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 563,
+      "source_train_index": 196,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/305510675_1_inat.jpg",
+      "label": "halodule_uninervis",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 564,
+      "source_train_index": 198,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/391489459_1_inat.jpg",
+      "label": "halodule_uninervis",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 565,
+      "source_train_index": 200,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/285933489_1_inat.jpg",
+      "label": "halodule_uninervis",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 566,
+      "source_train_index": 202,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/326325494_1_inat.jpg",
+      "label": "halodule_uninervis",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 567,
+      "source_train_index": 206,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/336540310_1_inat.jpg",
+      "label": "halodule_uninervis",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 568,
+      "source_train_index": 207,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/129947463_1_inat.jpeg",
+      "label": "halodule_uninervis",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 569,
+      "source_train_index": 212,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/272596805_1_inat.jpeg",
+      "label": "halodule_uninervis",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 570,
+      "source_train_index": 219,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/36160815_2_inat.jpg",
+      "label": "halodule_uninervis",
+      "kind": "bright-12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 571,
+      "source_train_index": 222,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/258943183_1_inat.jpeg",
+      "label": "halodule_uninervis",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 572,
+      "source_train_index": 224,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/368009554_1_inat.jpg",
+      "label": "halodule_uninervis",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 573,
+      "source_train_index": 234,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/360459605_1_inat.jpg",
+      "label": "halodule_uninervis",
+      "kind": "rot15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 574,
+      "source_train_index": 236,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/134551273_1_inat.jpg",
+      "label": "halodule_uninervis",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 575,
+      "source_train_index": 238,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/180396735_1_inat.jpeg",
+      "label": "halodule_uninervis",
+      "kind": "rot-15"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 576,
+      "source_train_index": 240,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/198957910_1_inat.jpg",
+      "label": "halodule_uninervis",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 577,
+      "source_train_index": 241,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/391489459_2_inat.jpg",
+      "label": "halodule_uninervis",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 578,
+      "source_train_index": 246,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/297273939_1_inat.jpg",
+      "label": "halodule_uninervis",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 579,
+      "source_train_index": 251,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/129947737_1_inat.jpeg",
+      "label": "halodule_uninervis",
+      "kind": "bright+12"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 580,
+      "source_train_index": 255,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/378069318_1_inat.jpg",
+      "label": "halodule_uninervis",
+      "kind": "scale115"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 581,
+      "source_train_index": 257,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/252490030_2_inat.jpeg",
+      "label": "halodule_uninervis",
+      "kind": "scale85"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 582,
+      "source_train_index": 264,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/315226015_4_inat.jpg",
+      "label": "halodule_uninervis",
+      "kind": "rot-25"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 583,
+      "source_train_index": 266,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/121832681_6_inat.jpeg",
+      "label": "halodule_uninervis",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 584,
+      "source_train_index": 269,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/358470036_1_inat.jpg",
+      "label": "halodule_uninervis",
+      "kind": "hflip"
+    },
+    {
+      "condition": "A6_targeted",
+      "copy_index": 585,
+      "source_train_index": 270,
+      "source_rel_path": "Halodule uninervis dataset (all)/inaturalist/3333842_4_inat.jpg",
+      "label": "halodule_uninervis",
+      "kind": "scale85"
+    }
+  ]
+}

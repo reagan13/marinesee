@@ -1,0 +1,757 @@
+{
+  "scope": "exploratory eight-species historical development data; no augmentation",
+  "manifest_sha256": "6c073420a9f086e56c3df2e31a9cf8262129ef821135a240f474e32360a3eba8",
+  "seed": 42,
+  "svm": {
+    "kernel": "rbf",
+    "C": 100.0,
+    "gamma": 0.01,
+    "class_weight": null
+  },
+  "images": 1064,
+  "observation_groups": 798,
+  "images_changed_by_crop": 257,
+  "folds": [
+    {
+      "train_n": 709,
+      "val_n": 355,
+      "val_support": {
+        "cymodocea_rotundata": 36,
+        "cymodocea_serrulata": 16,
+        "enhalus_acoroides": 96,
+        "halodule_pinifolia": 12,
+        "halodule_uninervis": 71,
+        "halophila_minor": 6,
+        "halophila_ovalis": 87,
+        "syringodium_isoetifolium": 31
+      },
+      "removed_by_class": {
+        "cymodocea_rotundata": 14,
+        "cymodocea_serrulata": 6,
+        "enhalus_acoroides": 38,
+        "halodule_pinifolia": 4,
+        "halodule_uninervis": 28,
+        "halophila_minor": 2,
+        "halophila_ovalis": 34,
+        "syringodium_isoetifolium": 12
+      },
+      "full_frame": {
+        "fit_n": 709,
+        "train_macro_f1": 1.0,
+        "val_macro_f1": 0.232621458749738,
+        "val_accuracy": 0.4056338028169014,
+        "gap": 0.7673785412502621,
+        "val_f1_by_class": {
+          "cymodocea_rotundata": 0.15873015873015872,
+          "cymodocea_serrulata": 0.13333333333333333,
+          "enhalus_acoroides": 0.580952380952381,
+          "halodule_pinifolia": 0.0,
+          "halodule_uninervis": 0.33136094674556216,
+          "halophila_minor": 0.0,
+          "halophila_ovalis": 0.5202312138728323,
+          "syringodium_isoetifolium": 0.13636363636363635
+        }
+      },
+      "automatic_crop": {
+        "fit_n": 709,
+        "train_macro_f1": 1.0,
+        "val_macro_f1": 0.24102961998319045,
+        "val_accuracy": 0.4,
+        "gap": 0.7589703800168095,
+        "val_f1_by_class": {
+          "cymodocea_rotundata": 0.19047619047619047,
+          "cymodocea_serrulata": 0.14285714285714285,
+          "enhalus_acoroides": 0.5463414634146342,
+          "halodule_pinifolia": 0.0,
+          "halodule_uninervis": 0.3473053892215569,
+          "halophila_minor": 0.0,
+          "halophila_ovalis": 0.4971751412429379,
+          "syringodium_isoetifolium": 0.20408163265306123
+        }
+      },
+      "quality_screened": {
+        "fit_n": 571,
+        "train_macro_f1": 0.8907878655832848,
+        "val_macro_f1": 0.23068861131758508,
+        "val_accuracy": 0.3971830985915493,
+        "gap": 0.6600992542656997,
+        "val_f1_by_class": {
+          "cymodocea_rotundata": 0.1694915254237288,
+          "cymodocea_serrulata": 0.13793103448275862,
+          "enhalus_acoroides": 0.52,
+          "halodule_pinifolia": 0.0,
+          "halodule_uninervis": 0.3707865168539326,
+          "halophila_minor": 0.0,
+          "halophila_ovalis": 0.5139664804469274,
+          "syringodium_isoetifolium": 0.13333333333333333
+        }
+      },
+      "random_thinning": [
+        {
+          "fit_n": 571,
+          "train_macro_f1": 0.9022059699770899,
+          "val_macro_f1": 0.25322983897253554,
+          "val_accuracy": 0.43380281690140843,
+          "gap": 0.6489761310045543,
+          "val_f1_by_class": {
+            "cymodocea_rotundata": 0.20588235294117646,
+            "cymodocea_serrulata": 0.08,
+            "enhalus_acoroides": 0.5846153846153846,
+            "halodule_pinifolia": 0.0,
+            "halodule_uninervis": 0.3742690058479532,
+            "halophila_minor": 0.0,
+            "halophila_ovalis": 0.5683060109289617,
+            "syringodium_isoetifolium": 0.2127659574468085
+          }
+        },
+        {
+          "fit_n": 571,
+          "train_macro_f1": 0.885687475632013,
+          "val_macro_f1": 0.24349164458320688,
+          "val_accuracy": 0.3971830985915493,
+          "gap": 0.6421958310488061,
+          "val_f1_by_class": {
+            "cymodocea_rotundata": 0.2,
+            "cymodocea_serrulata": 0.07692307692307693,
+            "enhalus_acoroides": 0.5050505050505051,
+            "halodule_pinifolia": 0.14285714285714285,
+            "halodule_uninervis": 0.358695652173913,
+            "halophila_minor": 0.0,
+            "halophila_ovalis": 0.5310734463276836,
+            "syringodium_isoetifolium": 0.13333333333333333
+          }
+        },
+        {
+          "fit_n": 571,
+          "train_macro_f1": 0.8869234198687658,
+          "val_macro_f1": 0.21640925233547526,
+          "val_accuracy": 0.37746478873239436,
+          "gap": 0.6705141675332905,
+          "val_f1_by_class": {
+            "cymodocea_rotundata": 0.16666666666666666,
+            "cymodocea_serrulata": 0.07142857142857142,
+            "enhalus_acoroides": 0.5151515151515151,
+            "halodule_pinifolia": 0.0,
+            "halodule_uninervis": 0.3563218390804598,
+            "halophila_minor": 0.0,
+            "halophila_ovalis": 0.4883720930232558,
+            "syringodium_isoetifolium": 0.13333333333333333
+          }
+        },
+        {
+          "fit_n": 571,
+          "train_macro_f1": 0.9024132531044946,
+          "val_macro_f1": 0.24323771367861274,
+          "val_accuracy": 0.39154929577464787,
+          "gap": 0.6591755394258818,
+          "val_f1_by_class": {
+            "cymodocea_rotundata": 0.22580645161290322,
+            "cymodocea_serrulata": 0.07407407407407407,
+            "enhalus_acoroides": 0.5247524752475248,
+            "halodule_pinifolia": 0.0,
+            "halodule_uninervis": 0.30409356725146197,
+            "halophila_minor": 0.0,
+            "halophila_ovalis": 0.4971751412429379,
+            "syringodium_isoetifolium": 0.32
+          }
+        },
+        {
+          "fit_n": 571,
+          "train_macro_f1": 0.8859284104221699,
+          "val_macro_f1": 0.21800954101496187,
+          "val_accuracy": 0.36619718309859156,
+          "gap": 0.667918869407208,
+          "val_f1_by_class": {
+            "cymodocea_rotundata": 0.1643835616438356,
+            "cymodocea_serrulata": 0.13793103448275862,
+            "enhalus_acoroides": 0.48,
+            "halodule_pinifolia": 0.0,
+            "halodule_uninervis": 0.3372093023255814,
+            "halophila_minor": 0.0,
+            "halophila_ovalis": 0.49411764705882355,
+            "syringodium_isoetifolium": 0.13043478260869565
+          }
+        },
+        {
+          "fit_n": 571,
+          "train_macro_f1": 0.8994959751500027,
+          "val_macro_f1": 0.24848621251165215,
+          "val_accuracy": 0.4112676056338028,
+          "gap": 0.6510097626383505,
+          "val_f1_by_class": {
+            "cymodocea_rotundata": 0.2153846153846154,
+            "cymodocea_serrulata": 0.09090909090909091,
+            "enhalus_acoroides": 0.5321100917431193,
+            "halodule_pinifolia": 0.0,
+            "halodule_uninervis": 0.3522012578616352,
+            "halophila_minor": 0.0,
+            "halophila_ovalis": 0.5056179775280899,
+            "syringodium_isoetifolium": 0.2916666666666667
+          }
+        },
+        {
+          "fit_n": 571,
+          "train_macro_f1": 0.8914990864532126,
+          "val_macro_f1": 0.25167866351890555,
+          "val_accuracy": 0.3971830985915493,
+          "gap": 0.6398204229343071,
+          "val_f1_by_class": {
+            "cymodocea_rotundata": 0.19672131147540983,
+            "cymodocea_serrulata": 0.14814814814814814,
+            "enhalus_acoroides": 0.5233644859813084,
+            "halodule_pinifolia": 0.125,
+            "halodule_uninervis": 0.35294117647058826,
+            "halophila_minor": 0.0,
+            "halophila_ovalis": 0.4970414201183432,
+            "syringodium_isoetifolium": 0.1702127659574468
+          }
+        },
+        {
+          "fit_n": 571,
+          "train_macro_f1": 0.9118549623479321,
+          "val_macro_f1": 0.2313795910863656,
+          "val_accuracy": 0.39154929577464787,
+          "gap": 0.6804753712615664,
+          "val_f1_by_class": {
+            "cymodocea_rotundata": 0.18181818181818182,
+            "cymodocea_serrulata": 0.09523809523809523,
+            "enhalus_acoroides": 0.5116279069767442,
+            "halodule_pinifolia": 0.0,
+            "halodule_uninervis": 0.3333333333333333,
+            "halophila_minor": 0.0,
+            "halophila_ovalis": 0.5116279069767442,
+            "syringodium_isoetifolium": 0.21739130434782608
+          }
+        },
+        {
+          "fit_n": 571,
+          "train_macro_f1": 0.9028688571559087,
+          "val_macro_f1": 0.2247518429883219,
+          "val_accuracy": 0.3971830985915493,
+          "gap": 0.6781170141675867,
+          "val_f1_by_class": {
+            "cymodocea_rotundata": 0.1694915254237288,
+            "cymodocea_serrulata": 0.08,
+            "enhalus_acoroides": 0.5174129353233831,
+            "halodule_pinifolia": 0.0,
+            "halodule_uninervis": 0.36065573770491804,
+            "halophila_minor": 0.0,
+            "halophila_ovalis": 0.5340909090909091,
+            "syringodium_isoetifolium": 0.13636363636363635
+          }
+        },
+        {
+          "fit_n": 571,
+          "train_macro_f1": 0.8935532198459144,
+          "val_macro_f1": 0.21060911083380984,
+          "val_accuracy": 0.38591549295774646,
+          "gap": 0.6829441090121046,
+          "val_f1_by_class": {
+            "cymodocea_rotundata": 0.1791044776119403,
+            "cymodocea_serrulata": 0.0,
+            "enhalus_acoroides": 0.5098039215686274,
+            "halodule_pinifolia": 0.0,
+            "halodule_uninervis": 0.34285714285714286,
+            "halophila_minor": 0.0,
+            "halophila_ovalis": 0.519774011299435,
+            "syringodium_isoetifolium": 0.13333333333333333
+          }
+        }
+      ]
+    },
+    {
+      "train_n": 710,
+      "val_n": 354,
+      "val_support": {
+        "cymodocea_rotundata": 35,
+        "cymodocea_serrulata": 16,
+        "enhalus_acoroides": 97,
+        "halodule_pinifolia": 11,
+        "halodule_uninervis": 71,
+        "halophila_minor": 6,
+        "halophila_ovalis": 87,
+        "syringodium_isoetifolium": 31
+      },
+      "removed_by_class": {
+        "cymodocea_rotundata": 14,
+        "cymodocea_serrulata": 6,
+        "enhalus_acoroides": 38,
+        "halodule_pinifolia": 4,
+        "halodule_uninervis": 28,
+        "halophila_minor": 2,
+        "halophila_ovalis": 34,
+        "syringodium_isoetifolium": 12
+      },
+      "full_frame": {
+        "fit_n": 710,
+        "train_macro_f1": 1.0,
+        "val_macro_f1": 0.21915308283229085,
+        "val_accuracy": 0.3418079096045198,
+        "gap": 0.7808469171677092,
+        "val_f1_by_class": {
+          "cymodocea_rotundata": 0.18421052631578946,
+          "cymodocea_serrulata": 0.07692307692307693,
+          "enhalus_acoroides": 0.4577114427860697,
+          "halodule_pinifolia": 0.14285714285714285,
+          "halodule_uninervis": 0.3037974683544304,
+          "halophila_minor": 0.0,
+          "halophila_ovalis": 0.4367816091954023,
+          "syringodium_isoetifolium": 0.1509433962264151
+        }
+      },
+      "automatic_crop": {
+        "fit_n": 710,
+        "train_macro_f1": 1.0,
+        "val_macro_f1": 0.21067366350398892,
+        "val_accuracy": 0.3531073446327684,
+        "gap": 0.789326336496011,
+        "val_f1_by_class": {
+          "cymodocea_rotundata": 0.18421052631578946,
+          "cymodocea_serrulata": 0.07692307692307693,
+          "enhalus_acoroides": 0.4834123222748815,
+          "halodule_pinifolia": 0.0,
+          "halodule_uninervis": 0.2911392405063291,
+          "halophila_minor": 0.0,
+          "halophila_ovalis": 0.44970414201183434,
+          "syringodium_isoetifolium": 0.2
+        }
+      },
+      "quality_screened": {
+        "fit_n": 572,
+        "train_macro_f1": 0.888591134415351,
+        "val_macro_f1": 0.21406081956671952,
+        "val_accuracy": 0.3587570621468927,
+        "gap": 0.6745303148486315,
+        "val_f1_by_class": {
+          "cymodocea_rotundata": 0.15873015873015872,
+          "cymodocea_serrulata": 0.07692307692307693,
+          "enhalus_acoroides": 0.47058823529411764,
+          "halodule_pinifolia": 0.0,
+          "halodule_uninervis": 0.3409090909090909,
+          "halophila_minor": 0.0,
+          "halophila_ovalis": 0.4431137724550898,
+          "syringodium_isoetifolium": 0.2222222222222222
+        }
+      },
+      "random_thinning": [
+        {
+          "fit_n": 572,
+          "train_macro_f1": 0.9143229127002613,
+          "val_macro_f1": 0.2540849078788455,
+          "val_accuracy": 0.3757062146892655,
+          "gap": 0.6602380048214158,
+          "val_f1_by_class": {
+            "cymodocea_rotundata": 0.2191780821917808,
+            "cymodocea_serrulata": 0.08333333333333333,
+            "enhalus_acoroides": 0.48623853211009177,
+            "halodule_pinifolia": 0.2857142857142857,
+            "halodule_uninervis": 0.2967741935483871,
+            "halophila_minor": 0.0,
+            "halophila_ovalis": 0.49122807017543857,
+            "syringodium_isoetifolium": 0.1702127659574468
+          }
+        },
+        {
+          "fit_n": 572,
+          "train_macro_f1": 0.8838453982870644,
+          "val_macro_f1": 0.21868862345868162,
+          "val_accuracy": 0.3587570621468927,
+          "gap": 0.6651567748283829,
+          "val_f1_by_class": {
+            "cymodocea_rotundata": 0.25,
+            "cymodocea_serrulata": 0.06666666666666667,
+            "enhalus_acoroides": 0.46601941747572817,
+            "halodule_pinifolia": 0.0,
+            "halodule_uninervis": 0.31446540880503143,
+            "halophila_minor": 0.0,
+            "halophila_ovalis": 0.4482758620689655,
+            "syringodium_isoetifolium": 0.20408163265306123
+          }
+        },
+        {
+          "fit_n": 572,
+          "train_macro_f1": 0.8864447757160614,
+          "val_macro_f1": 0.22676970588852977,
+          "val_accuracy": 0.3672316384180791,
+          "gap": 0.6596750698275317,
+          "val_f1_by_class": {
+            "cymodocea_rotundata": 0.17721518987341772,
+            "cymodocea_serrulata": 0.08695652173913043,
+            "enhalus_acoroides": 0.460093896713615,
+            "halodule_pinifolia": 0.0,
+            "halodule_uninervis": 0.2953020134228188,
+            "halophila_minor": 0.0,
+            "halophila_ovalis": 0.5088757396449705,
+            "syringodium_isoetifolium": 0.2857142857142857
+          }
+        },
+        {
+          "fit_n": 572,
+          "train_macro_f1": 0.8968552783424939,
+          "val_macro_f1": 0.21032548348997923,
+          "val_accuracy": 0.3389830508474576,
+          "gap": 0.6865297948525146,
+          "val_f1_by_class": {
+            "cymodocea_rotundata": 0.2857142857142857,
+            "cymodocea_serrulata": 0.07692307692307693,
+            "enhalus_acoroides": 0.44221105527638194,
+            "halodule_pinifolia": 0.0,
+            "halodule_uninervis": 0.2360248447204969,
+            "halophila_minor": 0.0,
+            "halophila_ovalis": 0.44565217391304346,
+            "syringodium_isoetifolium": 0.19607843137254902
+          }
+        },
+        {
+          "fit_n": 572,
+          "train_macro_f1": 0.9001557442311587,
+          "val_macro_f1": 0.22329777900056857,
+          "val_accuracy": 0.3644067796610169,
+          "gap": 0.6768579652305902,
+          "val_f1_by_class": {
+            "cymodocea_rotundata": 0.24324324324324326,
+            "cymodocea_serrulata": 0.07407407407407407,
+            "enhalus_acoroides": 0.484304932735426,
+            "halodule_pinifolia": 0.0,
+            "halodule_uninervis": 0.23448275862068965,
+            "halophila_minor": 0.0,
+            "halophila_ovalis": 0.49101796407185627,
+            "syringodium_isoetifolium": 0.25925925925925924
+          }
+        },
+        {
+          "fit_n": 572,
+          "train_macro_f1": 0.8969058656572597,
+          "val_macro_f1": 0.21743131768793578,
+          "val_accuracy": 0.3615819209039548,
+          "gap": 0.6794745479693239,
+          "val_f1_by_class": {
+            "cymodocea_rotundata": 0.2318840579710145,
+            "cymodocea_serrulata": 0.08,
+            "enhalus_acoroides": 0.46445497630331756,
+            "halodule_pinifolia": 0.0,
+            "halodule_uninervis": 0.3006535947712418,
+            "halophila_minor": 0.0,
+            "halophila_ovalis": 0.4772727272727273,
+            "syringodium_isoetifolium": 0.18518518518518517
+          }
+        },
+        {
+          "fit_n": 572,
+          "train_macro_f1": 0.8819561297887532,
+          "val_macro_f1": 0.228954246736046,
+          "val_accuracy": 0.3700564971751412,
+          "gap": 0.6530018830527071,
+          "val_f1_by_class": {
+            "cymodocea_rotundata": 0.24242424242424243,
+            "cymodocea_serrulata": 0.07692307692307693,
+            "enhalus_acoroides": 0.47342995169082125,
+            "halodule_pinifolia": 0.0,
+            "halodule_uninervis": 0.2891566265060241,
+            "halophila_minor": 0.0,
+            "halophila_ovalis": 0.48554913294797686,
+            "syringodium_isoetifolium": 0.2641509433962264
+          }
+        },
+        {
+          "fit_n": 572,
+          "train_macro_f1": 0.8971520663242304,
+          "val_macro_f1": 0.22304834527560152,
+          "val_accuracy": 0.3728813559322034,
+          "gap": 0.6741037210486289,
+          "val_f1_by_class": {
+            "cymodocea_rotundata": 0.1935483870967742,
+            "cymodocea_serrulata": 0.07692307692307693,
+            "enhalus_acoroides": 0.4666666666666667,
+            "halodule_pinifolia": 0.0,
+            "halodule_uninervis": 0.3333333333333333,
+            "halophila_minor": 0.0,
+            "halophila_ovalis": 0.48314606741573035,
+            "syringodium_isoetifolium": 0.23076923076923078
+          }
+        },
+        {
+          "fit_n": 572,
+          "train_macro_f1": 0.8972224439277123,
+          "val_macro_f1": 0.20770118639001123,
+          "val_accuracy": 0.3446327683615819,
+          "gap": 0.6895212575377011,
+          "val_f1_by_class": {
+            "cymodocea_rotundata": 0.20588235294117646,
+            "cymodocea_serrulata": 0.08,
+            "enhalus_acoroides": 0.43137254901960786,
+            "halodule_pinifolia": 0.0,
+            "halodule_uninervis": 0.3105590062111801,
+            "halophila_minor": 0.0,
+            "halophila_ovalis": 0.4519774011299435,
+            "syringodium_isoetifolium": 0.18181818181818182
+          }
+        },
+        {
+          "fit_n": 572,
+          "train_macro_f1": 0.8977983668468683,
+          "val_macro_f1": 0.21031232885618467,
+          "val_accuracy": 0.3531073446327684,
+          "gap": 0.6874860379906836,
+          "val_f1_by_class": {
+            "cymodocea_rotundata": 0.16901408450704225,
+            "cymodocea_serrulata": 0.08,
+            "enhalus_acoroides": 0.4716981132075472,
+            "halodule_pinifolia": 0.0,
+            "halodule_uninervis": 0.2781456953642384,
+            "halophila_minor": 0.0,
+            "halophila_ovalis": 0.47674418604651164,
+            "syringodium_isoetifolium": 0.20689655172413793
+          }
+        }
+      ]
+    },
+    {
+      "train_n": 709,
+      "val_n": 355,
+      "val_support": {
+        "cymodocea_rotundata": 35,
+        "cymodocea_serrulata": 17,
+        "enhalus_acoroides": 97,
+        "halodule_pinifolia": 12,
+        "halodule_uninervis": 71,
+        "halophila_minor": 6,
+        "halophila_ovalis": 86,
+        "syringodium_isoetifolium": 31
+      },
+      "removed_by_class": {
+        "cymodocea_rotundata": 14,
+        "cymodocea_serrulata": 6,
+        "enhalus_acoroides": 38,
+        "halodule_pinifolia": 4,
+        "halodule_uninervis": 28,
+        "halophila_minor": 2,
+        "halophila_ovalis": 34,
+        "syringodium_isoetifolium": 12
+      },
+      "full_frame": {
+        "fit_n": 709,
+        "train_macro_f1": 1.0,
+        "val_macro_f1": 0.2245856261269531,
+        "val_accuracy": 0.39154929577464787,
+        "gap": 0.7754143738730469,
+        "val_f1_by_class": {
+          "cymodocea_rotundata": 0.10344827586206896,
+          "cymodocea_serrulata": 0.16,
+          "enhalus_acoroides": 0.5502183406113537,
+          "halodule_pinifolia": 0.0,
+          "halodule_uninervis": 0.41975308641975306,
+          "halophila_minor": 0.0,
+          "halophila_ovalis": 0.4,
+          "syringodium_isoetifolium": 0.16326530612244897
+        }
+      },
+      "automatic_crop": {
+        "fit_n": 709,
+        "train_macro_f1": 1.0,
+        "val_macro_f1": 0.22270950026055986,
+        "val_accuracy": 0.38873239436619716,
+        "gap": 0.7772904997394401,
+        "val_f1_by_class": {
+          "cymodocea_rotundata": 0.10714285714285714,
+          "cymodocea_serrulata": 0.15384615384615385,
+          "enhalus_acoroides": 0.5414847161572053,
+          "halodule_pinifolia": 0.0,
+          "halodule_uninervis": 0.39751552795031053,
+          "halophila_minor": 0.0,
+          "halophila_ovalis": 0.42168674698795183,
+          "syringodium_isoetifolium": 0.16
+        }
+      },
+      "quality_screened": {
+        "fit_n": 571,
+        "train_macro_f1": 0.8986721812343565,
+        "val_macro_f1": 0.21770678709923624,
+        "val_accuracy": 0.36056338028169016,
+        "gap": 0.6809653941351204,
+        "val_f1_by_class": {
+          "cymodocea_rotundata": 0.13114754098360656,
+          "cymodocea_serrulata": 0.14814814814814814,
+          "enhalus_acoroides": 0.5173745173745173,
+          "halodule_pinifolia": 0.125,
+          "halodule_uninervis": 0.3188405797101449,
+          "halophila_minor": 0.0,
+          "halophila_ovalis": 0.36477987421383645,
+          "syringodium_isoetifolium": 0.13636363636363635
+        }
+      },
+      "random_thinning": [
+        {
+          "fit_n": 571,
+          "train_macro_f1": 0.9068952880559085,
+          "val_macro_f1": 0.22894057585857178,
+          "val_accuracy": 0.35774647887323946,
+          "gap": 0.6779547121973367,
+          "val_f1_by_class": {
+            "cymodocea_rotundata": 0.09836065573770492,
+            "cymodocea_serrulata": 0.13793103448275862,
+            "enhalus_acoroides": 0.5112107623318386,
+            "halodule_pinifolia": 0.125,
+            "halodule_uninervis": 0.32941176470588235,
+            "halophila_minor": 0.0,
+            "halophila_ovalis": 0.38961038961038963,
+            "syringodium_isoetifolium": 0.24
+          }
+        },
+        {
+          "fit_n": 571,
+          "train_macro_f1": 0.9000297908747117,
+          "val_macro_f1": 0.23017253135790722,
+          "val_accuracy": 0.35492957746478876,
+          "gap": 0.6698572595168044,
+          "val_f1_by_class": {
+            "cymodocea_rotundata": 0.07142857142857142,
+            "cymodocea_serrulata": 0.13333333333333333,
+            "enhalus_acoroides": 0.5201793721973094,
+            "halodule_pinifolia": 0.25,
+            "halodule_uninervis": 0.31137724550898205,
+            "halophila_minor": 0.0,
+            "halophila_ovalis": 0.3950617283950617,
+            "syringodium_isoetifolium": 0.16
+          }
+        },
+        {
+          "fit_n": 571,
+          "train_macro_f1": 0.902307489071801,
+          "val_macro_f1": 0.2194139725022627,
+          "val_accuracy": 0.3323943661971831,
+          "gap": 0.6828935165695383,
+          "val_f1_by_class": {
+            "cymodocea_rotundata": 0.12,
+            "cymodocea_serrulata": 0.14814814814814814,
+            "enhalus_acoroides": 0.44635193133047213,
+            "halodule_pinifolia": 0.26666666666666666,
+            "halodule_uninervis": 0.31901840490797545,
+            "halophila_minor": 0.0,
+            "halophila_ovalis": 0.37349397590361444,
+            "syringodium_isoetifolium": 0.08163265306122448
+          }
+        },
+        {
+          "fit_n": 571,
+          "train_macro_f1": 0.8832944228377441,
+          "val_macro_f1": 0.2307240962841916,
+          "val_accuracy": 0.37183098591549296,
+          "gap": 0.6525703265535525,
+          "val_f1_by_class": {
+            "cymodocea_rotundata": 0.13559322033898305,
+            "cymodocea_serrulata": 0.13793103448275862,
+            "enhalus_acoroides": 0.5575221238938053,
+            "halodule_pinifolia": 0.14285714285714285,
+            "halodule_uninervis": 0.32298136645962733,
+            "halophila_minor": 0.0,
+            "halophila_ovalis": 0.3950617283950617,
+            "syringodium_isoetifolium": 0.15384615384615385
+          }
+        },
+        {
+          "fit_n": 571,
+          "train_macro_f1": 0.9138918689746014,
+          "val_macro_f1": 0.21587638635584674,
+          "val_accuracy": 0.37183098591549296,
+          "gap": 0.6980154826187547,
+          "val_f1_by_class": {
+            "cymodocea_rotundata": 0.09836065573770492,
+            "cymodocea_serrulata": 0.15384615384615385,
+            "enhalus_acoroides": 0.5423728813559322,
+            "halodule_pinifolia": 0.0,
+            "halodule_uninervis": 0.3310344827586207,
+            "halophila_minor": 0.0,
+            "halophila_ovalis": 0.3930635838150289,
+            "syringodium_isoetifolium": 0.20833333333333334
+          }
+        },
+        {
+          "fit_n": 571,
+          "train_macro_f1": 0.9059178706620975,
+          "val_macro_f1": 0.20603585587502837,
+          "val_accuracy": 0.3464788732394366,
+          "gap": 0.6998820147870691,
+          "val_f1_by_class": {
+            "cymodocea_rotundata": 0.1935483870967742,
+            "cymodocea_serrulata": 0.07407407407407407,
+            "enhalus_acoroides": 0.497737556561086,
+            "halodule_pinifolia": 0.0,
+            "halodule_uninervis": 0.3170731707317073,
+            "halophila_minor": 0.0,
+            "halophila_ovalis": 0.36585365853658536,
+            "syringodium_isoetifolium": 0.2
+          }
+        },
+        {
+          "fit_n": 571,
+          "train_macro_f1": 0.8940859741067554,
+          "val_macro_f1": 0.23009058842392174,
+          "val_accuracy": 0.35774647887323946,
+          "gap": 0.6639953856828337,
+          "val_f1_by_class": {
+            "cymodocea_rotundata": 0.16666666666666666,
+            "cymodocea_serrulata": 0.13333333333333333,
+            "enhalus_acoroides": 0.5,
+            "halodule_pinifolia": 0.14285714285714285,
+            "halodule_uninervis": 0.3333333333333333,
+            "halophila_minor": 0.0,
+            "halophila_ovalis": 0.38271604938271603,
+            "syringodium_isoetifolium": 0.18181818181818182
+          }
+        },
+        {
+          "fit_n": 571,
+          "train_macro_f1": 0.8951250721780191,
+          "val_macro_f1": 0.25279163529311094,
+          "val_accuracy": 0.38591549295774646,
+          "gap": 0.6423334368849081,
+          "val_f1_by_class": {
+            "cymodocea_rotundata": 0.14814814814814814,
+            "cymodocea_serrulata": 0.13793103448275862,
+            "enhalus_acoroides": 0.5462555066079295,
+            "halodule_pinifolia": 0.23529411764705882,
+            "halodule_uninervis": 0.37037037037037035,
+            "halophila_minor": 0.0,
+            "halophila_ovalis": 0.4025157232704403,
+            "syringodium_isoetifolium": 0.18181818181818182
+          }
+        },
+        {
+          "fit_n": 571,
+          "train_macro_f1": 0.8917865035448771,
+          "val_macro_f1": 0.2250873737307305,
+          "val_accuracy": 0.36056338028169016,
+          "gap": 0.6666991298141466,
+          "val_f1_by_class": {
+            "cymodocea_rotundata": 0.19672131147540983,
+            "cymodocea_serrulata": 0.0,
+            "enhalus_acoroides": 0.5089285714285714,
+            "halodule_pinifolia": 0.21052631578947367,
+            "halodule_uninervis": 0.35,
+            "halophila_minor": 0.0,
+            "halophila_ovalis": 0.3712574850299401,
+            "syringodium_isoetifolium": 0.16326530612244897
+          }
+        },
+        {
+          "fit_n": 571,
+          "train_macro_f1": 0.8896026459473455,
+          "val_macro_f1": 0.21582898990773866,
+          "val_accuracy": 0.36901408450704226,
+          "gap": 0.6737736560396068,
+          "val_f1_by_class": {
+            "cymodocea_rotundata": 0.13559322033898305,
+            "cymodocea_serrulata": 0.13793103448275862,
+            "enhalus_acoroides": 0.48760330578512395,
+            "halodule_pinifolia": 0.0,
+            "halodule_uninervis": 0.410958904109589,
+            "halophila_minor": 0.0,
+            "halophila_ovalis": 0.3878787878787879,
+            "syringodium_isoetifolium": 0.16666666666666666
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "schema_version": "phase2-1.0",
+  "phase": "phase-02-imbalance",
+  "owner": "Agent 2",
+  "seed": 42,
+  "manifest_sha256": "6c073420a9f086e56c3df2e31a9cf8262129ef821135a240f474e32360a3eba8",
+  "split_fingerprint": "54502bc7fa7bac17ad75086fa685477cab1cd1489d36946451ea473f741127cf",
+  "test_rows_counted": 245,
+  "test_rows_loaded": 0,
+  "data_root": "D:\\pepot\\marinesee\\assets\\species\\Seagrass",
+  "checks": {
+    "manifest_hash_match": true,
+    "split_fingerprint_match": true,
+    "order_replay_membership_match": true,
+    "train_counts_match_manifest": true,
+    "val_counts_match_manifest": true,
+    "test_rows_counted_from_manifest": true,
+    "test_rows_loaded_zero": true,
+    "val_rows_unchanged": true,
+    "treatment_train_only": true,
+    "feature_v3_length_156": true,
+    "determinism_sampling": true,
+    "determinism_targeted_selection": true,
+    "targeted_extra_labels_match_plan": true,
+    "targeted_extra_source_match_plan": true,
+    "same_svm_config_except_studied_factor": true,
+    "no_test_metric_keys": true,
+    "test_access_locked": true,
+    "all_5_conditions_run": true,
+    "materiality_threshold_0.005": true,
+    "schemas_valid": true,
+    "determinism_full_run": true,
+    "all_pass": true
+  },
+  "all_pass": true,
+  "targeted_plan": {
+    "cymodocea_rotundata": {
+      "real": 104,
+      "base_augmented": 200,
+      "target": 300,
+      "requested_extra": 100,
+      "extra": 100,
+      "achieved_total": 300,
+      "reachable": true
+    },
+    "cymodocea_serrulata": {
+      "real": 58,
+      "base_augmented": 200,
+      "target": 300,
+      "requested_extra": 100,
+      "extra": 100,
+      "achieved_total": 300,
+      "reachable": true
+    },
+    "halodule_pinifolia": {
+      "real": 53,
+      "base_augmented": 200,
+      "target": 300,
+      "requested_extra": 100,
+      "extra": 100,
+      "achieved_total": 300,
+      "reachable": true
+    },
+    "halodule_uninervis": {
+      "real": 243,
+      "base_augmented": 243,
+      "target": 300,
+      "requested_extra": 57,
+      "extra": 57,
+      "achieved_total": 300,
+      "reachable": true
+    }
+  },
+  "sampling_result_digest": "3ce37a910b143b2de1ff3b76c30c2757ad2eb3ac5a4a1e01d604445635732fd3",
+  "val_features_digest": "e97debd3d697369e155b89ab65079b8883f38504dec728d63aa7530496ed396c",
+  "schema_results": {
+    "C1_control_none": {
+      "schema_results": {
+        "run_record": {
+          "valid": true,
+          "errors": [],
+          "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-02\\conditions\\C1_control_none\\run_record.json"
+        },
+        "metrics": {
+          "valid": true,
+          "errors": [],
+          "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-02\\conditions\\C1_control_none\\metrics.json"
+        }
+      }
+    },
+    "C2_balanced": {
+      "schema_results": {
+        "run_record": {
+          "valid": true,
+          "errors": [],
+          "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-02\\conditions\\C2_balanced\\run_record.json"
+        },
+        "metrics": {
+          "valid": true,
+          "errors": [],
+          "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-02\\conditions\\C2_balanced\\metrics.json"
+        }
+      }
+    },
+    "C3_weight_sqrt": {
+      "schema_results": {
+        "run_record": {
+          "valid": true,
+          "errors": [],
+          "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-02\\conditions\\C3_weight_sqrt\\run_record.json"
+        },
+        "metrics": {
+          "valid": true,
+          "errors": [],
+          "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-02\\conditions\\C3_weight_sqrt\\metrics.json"
+        }
+      }
+    },
+    "C4_sampling": {
+      "schema_results": {
+        "run_record": {
+          "valid": true,
+          "errors": [],
+          "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-02\\conditions\\C4_sampling\\run_record.json"
+        },
+        "metrics": {
+          "valid": true,
+          "errors": [],
+          "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-02\\conditions\\C4_sampling\\metrics.json"
+        }
+      }
+    },
+    "C5_targeted_aug": {
+      "schema_results": {
+        "run_record": {
+          "valid": true,
+          "errors": [],
+          "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-02\\conditions\\C5_targeted_aug\\run_record.json"
+        },
+        "metrics": {
+          "valid": true,
+          "errors": [],
+          "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-02\\conditions\\C5_targeted_aug\\metrics.json"
+        }
+      }
+    }
+  },
+  "notes": [
+    "Test rows are counted from the manifest only; no test image is loaded.",
+    "Treatments operate on cached train arrays only; validation is untouched.",
+    "Ordering replay recovers Phase 1 train order; membership is asserted equal to the manifest."
+  ],
+  "determinism_per_condition": {
+    "C1_control_none": true,
+    "C2_balanced": true,
+    "C3_weight_sqrt": true,
+    "C4_sampling": true,
+    "C5_targeted_aug": true
+  },
+  "feature_cache": {
+    "source": "cache",
+    "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-02\\features_cache.npz"
+  },
+  "c2_reproduction": {
+    "reference_val_macro_f1": 0.47443749645258915,
+    "observed_val_macro_f1": 0.47443749645258915,
+    "abs_delta_macro_f1": 0.0,
+    "reference_val_accuracy": 0.5387755102040817,
+    "observed_val_accuracy": 0.5387755102040817,
+    "abs_delta_accuracy": 0.0,
+    "tolerance": 1e-06,
+    "exact_within_1e-6": true,
+    "pass": true,
+    "status": "reproduced Phase 1 balanced reference"
+  }
+}

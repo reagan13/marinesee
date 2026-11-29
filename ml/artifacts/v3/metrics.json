@@ -1,0 +1,195 @@
+{
+  "artifact_version": "v3",
+  "augmentation_control": "A2_current",
+  "candidate_id": "P5-S0_control_rbf_C100_g0.01_none",
+  "confusion_matrix": {
+    "labels": [
+      "cymodocea_rotundata",
+      "cymodocea_serrulata",
+      "enhalus_acoroides",
+      "halodule_pinifolia",
+      "halodule_uninervis",
+      "halophila_minor",
+      "halophila_ovalis",
+      "syringodium_isoetifolium"
+    ],
+    "matrix": [
+      [
+        8,
+        0,
+        0,
+        0,
+        6,
+        0,
+        5,
+        3
+      ],
+      [
+        2,
+        6,
+        1,
+        0,
+        0,
+        0,
+        3,
+        1
+      ],
+      [
+        3,
+        0,
+        35,
+        1,
+        9,
+        0,
+        10,
+        2
+      ],
+      [
+        0,
+        0,
+        2,
+        5,
+        3,
+        0,
+        1,
+        0
+      ],
+      [
+        3,
+        1,
+        5,
+        2,
+        30,
+        0,
+        6,
+        5
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        2,
+        1,
+        8,
+        3,
+        14,
+        0,
+        30,
+        2
+      ],
+      [
+        3,
+        3,
+        3,
+        1,
+        5,
+        0,
+        1,
+        7
+      ]
+    ]
+  },
+  "feature_length": 156,
+  "feature_version": "v3",
+  "image_size": 256,
+  "kind": "svm",
+  "notes": [
+    "Raw and accepted-photo metrics are separate.",
+    "The accepted threshold was fitted on validation only.",
+    "Eight trainable classes; Thalassia hemprichii is held out."
+  ],
+  "official_test": {
+    "accessed_at": "2026-11-18T21:37:16Z",
+    "freeze_sha256": "461187652363f354e85762684775ccc15b470d6f7376287473cd179abe3770f4",
+    "metrics_sha256": "7e3a921e6568f66175c49a02eaacb5881cdc732aa46ef56307bc65642ebddbd1"
+  },
+  "per_class": {
+    "cymodocea_rotundata": {
+      "f1": 0.36363636363636365,
+      "precision": 0.36363636363636365,
+      "recall": 0.36363636363636365,
+      "support": 22
+    },
+    "cymodocea_serrulata": {
+      "f1": 0.5,
+      "precision": 0.5454545454545454,
+      "recall": 0.46153846153846156,
+      "support": 13
+    },
+    "enhalus_acoroides": {
+      "f1": 0.6086956521739131,
+      "precision": 0.6363636363636364,
+      "recall": 0.5833333333333334,
+      "support": 60
+    },
+    "halodule_pinifolia": {
+      "f1": 0.43478260869565216,
+      "precision": 0.4166666666666667,
+      "recall": 0.45454545454545453,
+      "support": 11
+    },
+    "halodule_uninervis": {
+      "f1": 0.5,
+      "precision": 0.4411764705882353,
+      "recall": 0.5769230769230769,
+      "support": 52
+    },
+    "halophila_minor": {
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "support": 4
+    },
+    "halophila_ovalis": {
+      "f1": 0.5128205128205128,
+      "precision": 0.5263157894736842,
+      "recall": 0.5,
+      "support": 60
+    },
+    "syringodium_isoetifolium": {
+      "f1": 0.32558139534883723,
+      "precision": 0.35,
+      "recall": 0.30434782608695654,
+      "support": 23
+    }
+  },
+  "retake_rule": "best accepted accuracy with coverage >= 0.50",
+  "retake_study_line_met": false,
+  "retake_threshold": 0.44,
+  "schema_version": "phase7-1.0",
+  "seed": 42,
+  "source_phase": "phase-06-evaluation",
+  "study_line_met": {
+    "accepted_accuracy_met": false,
+    "accepted_coverage_met": true,
+    "accepted_study_line_met": false,
+    "raw_accuracy_met": false,
+    "target": 0.85
+  },
+  "study_target_accuracy": 0.85,
+  "svm": {
+    "C": 100.0,
+    "class_weight": null,
+    "gamma": 0.01,
+    "kernel": "rbf",
+    "probability": true
+  },
+  "test_accepted": 145,
+  "test_accepted_accuracy": 0.6,
+  "test_accepted_coverage": 0.5918367346938775,
+  "test_accuracy": 0.49387755102040815,
+  "test_macro_f1": 0.40568956658440986,
+  "test_rows": 245,
+  "test_weighted_f1": 0.49004877831975907,
+  "val_accepted_accuracy": 0.6549295774647887,
+  "val_accepted_coverage": 0.5795918367346938,
+  "val_accuracy": 0.5387755102040817,
+  "val_macro_f1": 0.47443749645258915
+}

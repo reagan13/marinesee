@@ -1,0 +1,444 @@
+{
+  "schema_version": "phase2-1.0",
+  "experiment_id": "P2-C3_weight_sqrt",
+  "condition_id": "C3_weight_sqrt",
+  "phase": "phase-02-imbalance",
+  "owner": "Agent 2",
+  "date": "2026-11-18",
+  "recorded_at": "2026-11-18T16:48:55Z",
+  "started_at": "2026-11-18T16:48:54Z",
+  "finished_at": "2026-11-18T16:48:55Z",
+  "run_id": "20261118T164854Z-C3_weight_sqrt",
+  "commit": "4189a49a41b99ce345230cfa720020f7aa4654d8",
+  "data_root": "D:\\pepot\\marinesee\\assets\\species\\Seagrass",
+  "manifest_sha256": "6c073420a9f086e56c3df2e31a9cf8262129ef821135a240f474e32360a3eba8",
+  "split_fingerprint": "54502bc7fa7bac17ad75086fa685477cab1cd1489d36946451ea473f741127cf",
+  "manifest_path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-01\\split_manifest.json",
+  "seed": 42,
+  "feature_version": "v3",
+  "feature_length": 156,
+  "test_access_decision": "locked (D-011/D-012)",
+  "config": {
+    "best_params": {
+      "kernel": "rbf",
+      "C": 100.0,
+      "gamma": 0.01
+    },
+    "max_per_class": 400,
+    "variant": "all",
+    "image_size": 256,
+    "tuning_metric": "val_macro_f1",
+    "augment": {
+      "splits": "train only",
+      "copies_per_photo": 3,
+      "max_per_class": 200,
+      "kinds": [
+        "hflip",
+        "rot15",
+        "rot-15",
+        "rot25",
+        "rot-25",
+        "scale85",
+        "scale115",
+        "bright-12",
+        "bright+12"
+      ],
+      "rotation_deg": [
+        15,
+        25
+      ],
+      "scale": [
+        0.85,
+        1.15
+      ],
+      "brightness": 0.12,
+      "hue": "unchanged",
+      "stop": "median real-train count of classes above the overall median, capped at 200"
+    },
+    "random_state": 42,
+    "probability": false,
+    "imbalance_treatment": {
+      "kind": "sqrt_weights",
+      "class_weight": {
+        "cymodocea_rotundata": 0.95633221131634,
+        "cymodocea_serrulata": 0.95633221131634,
+        "enhalus_acoroides": 0.8082482373279356,
+        "halodule_pinifolia": 0.95633221131634,
+        "halodule_uninervis": 0.8676022008564925,
+        "halophila_minor": 1.690572479222276,
+        "halophila_ovalis": 0.8082482373279356,
+        "syringodium_isoetifolium": 0.95633221131634
+      },
+      "details": {
+        "treatment": "sqrt_weights",
+        "weights": {
+          "formula": "w_c = N / (K * sqrt(n_c)); normalized by mean(w) to mean 1.0",
+          "n_total": 1667,
+          "k_classes": 8,
+          "mean_weight": 15.407132980173968,
+          "raw": {
+            "cymodocea_rotundata": 14.734337552974683,
+            "cymodocea_serrulata": 14.734337552974683,
+            "enhalus_acoroides": 12.452788073502713,
+            "halodule_pinifolia": 14.734337552974683,
+            "halodule_uninervis": 13.367262482487584,
+            "halophila_minor": 26.046875,
+            "halophila_ovalis": 12.452788073502713,
+            "syringodium_isoetifolium": 14.734337552974683
+          },
+          "normalized": {
+            "cymodocea_rotundata": 0.95633221131634,
+            "cymodocea_serrulata": 0.95633221131634,
+            "enhalus_acoroides": 0.8082482373279356,
+            "halodule_pinifolia": 0.95633221131634,
+            "halodule_uninervis": 0.8676022008564925,
+            "halophila_minor": 1.690572479222276,
+            "halophila_ovalis": 0.8082482373279356,
+            "syringodium_isoetifolium": 0.95633221131634
+          },
+          "class_weight": {
+            "cymodocea_rotundata": 0.95633221131634,
+            "cymodocea_serrulata": 0.95633221131634,
+            "enhalus_acoroides": 0.8082482373279356,
+            "halodule_pinifolia": 0.95633221131634,
+            "halodule_uninervis": 0.8676022008564925,
+            "halophila_minor": 1.690572479222276,
+            "halophila_ovalis": 0.8082482373279356,
+            "syringodium_isoetifolium": 0.95633221131634
+          }
+        }
+      }
+    }
+  },
+  "changed_factor": "class weights w_c = N/(K*sqrt(n_c)) normalized to mean 1.0",
+  "control_id": "C1_control_none",
+  "command": "D:\\pepot\\marinesee\\.venv\\Scripts\\python.exe -m ml.experiments.seagrass_ml.imbalance.run_phase2 --data-root D:\\pepot\\marinesee\\assets\\species\\Seagrass --manifest ml\\artifacts\\candidates\\phase-01\\split_manifest.json --out ml\\artifacts\\candidates\\phase-02 --seed 42",
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.5.4",
+    "sklearn": "1.9.1",
+    "skimage": "0.26.0",
+    "scipy": "1.18.1",
+    "PIL": "12.3.0",
+    "joblib": "1.6.0",
+    "tqdm": "4.70.1"
+  },
+  "counts": {
+    "listed": 2175,
+    "kept_after_dedup": 2058,
+    "duplicates_dropped": 11,
+    "after_cap": 1632,
+    "train": 1142,
+    "val": 245,
+    "test": 245,
+    "train_real_by_class": {
+      "cymodocea_rotundata": 104,
+      "cymodocea_serrulata": 58,
+      "enhalus_acoroides": 280,
+      "halodule_pinifolia": 53,
+      "halodule_uninervis": 243,
+      "halophila_minor": 16,
+      "halophila_ovalis": 280,
+      "syringodium_isoetifolium": 108
+    },
+    "val_by_class": {
+      "cymodocea_rotundata": 23,
+      "cymodocea_serrulata": 13,
+      "enhalus_acoroides": 60,
+      "halodule_pinifolia": 11,
+      "halodule_uninervis": 52,
+      "halophila_minor": 3,
+      "halophila_ovalis": 60,
+      "syringodium_isoetifolium": 23
+    },
+    "test_rows_counted": 245
+  },
+  "real_vs_treated_train_counts": {
+    "real": 1142,
+    "real_by_class": {
+      "cymodocea_rotundata": 104,
+      "cymodocea_serrulata": 58,
+      "enhalus_acoroides": 280,
+      "halodule_pinifolia": 53,
+      "halodule_uninervis": 243,
+      "halophila_minor": 16,
+      "halophila_ovalis": 280,
+      "syringodium_isoetifolium": 108
+    },
+    "base_augmented": 1667,
+    "base_augmented_by_class": {
+      "cymodocea_rotundata": 200,
+      "cymodocea_serrulata": 200,
+      "enhalus_acoroides": 280,
+      "halodule_pinifolia": 200,
+      "halodule_uninervis": 243,
+      "halophila_minor": 64,
+      "halophila_ovalis": 280,
+      "syringodium_isoetifolium": 200
+    },
+    "extra": 0,
+    "extra_by_class": {},
+    "treated_total": 1667,
+    "treated_by_class": {
+      "cymodocea_rotundata": 200,
+      "cymodocea_serrulata": 200,
+      "enhalus_acoroides": 280,
+      "halodule_pinifolia": 200,
+      "halodule_uninervis": 243,
+      "halophila_minor": 64,
+      "halophila_ovalis": 280,
+      "syringodium_isoetifolium": 200
+    },
+    "images_augmented": 0,
+    "duplicated_by_class": {},
+    "undersampled_by_class": {}
+  },
+  "validation_metrics": {
+    "accuracy": 0.5387755102040817,
+    "macro_f1": 0.47443749645258915,
+    "per_class": {
+      "cymodocea_rotundata": {
+        "precision": 0.4166666666666667,
+        "recall": 0.21739130434782608,
+        "f1": 0.2857142857142857,
+        "support": 23
+      },
+      "cymodocea_serrulata": {
+        "precision": 0.46153846153846156,
+        "recall": 0.46153846153846156,
+        "f1": 0.46153846153846156,
+        "support": 13
+      },
+      "enhalus_acoroides": {
+        "precision": 0.6716417910447762,
+        "recall": 0.75,
+        "f1": 0.7086614173228346,
+        "support": 60
+      },
+      "halodule_pinifolia": {
+        "precision": 0.3333333333333333,
+        "recall": 0.18181818181818182,
+        "f1": 0.23529411764705882,
+        "support": 11
+      },
+      "halodule_uninervis": {
+        "precision": 0.4,
+        "recall": 0.5,
+        "f1": 0.4444444444444444,
+        "support": 52
+      },
+      "halophila_minor": {
+        "precision": 1.0,
+        "recall": 0.3333333333333333,
+        "f1": 0.5,
+        "support": 3
+      },
+      "halophila_ovalis": {
+        "precision": 0.5789473684210527,
+        "recall": 0.55,
+        "f1": 0.5641025641025641,
+        "support": 60
+      },
+      "syringodium_isoetifolium": {
+        "precision": 0.5833333333333334,
+        "recall": 0.6086956521739131,
+        "f1": 0.5957446808510638,
+        "support": 23
+      }
+    },
+    "labels": [
+      "cymodocea_rotundata",
+      "cymodocea_serrulata",
+      "enhalus_acoroides",
+      "halodule_pinifolia",
+      "halodule_uninervis",
+      "halophila_minor",
+      "halophila_ovalis",
+      "syringodium_isoetifolium"
+    ]
+  },
+  "train_metrics": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "per_class": {
+      "cymodocea_rotundata": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 200
+      },
+      "cymodocea_serrulata": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 200
+      },
+      "enhalus_acoroides": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 280
+      },
+      "halodule_pinifolia": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 200
+      },
+      "halodule_uninervis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 243
+      },
+      "halophila_minor": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 64
+      },
+      "halophila_ovalis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 280
+      },
+      "syringodium_isoetifolium": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 200
+      }
+    },
+    "labels": [
+      "cymodocea_rotundata",
+      "cymodocea_serrulata",
+      "enhalus_acoroides",
+      "halodule_pinifolia",
+      "halodule_uninervis",
+      "halophila_minor",
+      "halophila_ovalis",
+      "syringodium_isoetifolium"
+    ]
+  },
+  "confusion_matrix_val": [
+    [
+      5,
+      2,
+      4,
+      0,
+      7,
+      0,
+      5,
+      0
+    ],
+    [
+      0,
+      6,
+      2,
+      0,
+      3,
+      0,
+      2,
+      0
+    ],
+    [
+      2,
+      2,
+      45,
+      0,
+      7,
+      0,
+      3,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      2,
+      4,
+      0,
+      4,
+      1
+    ],
+    [
+      1,
+      2,
+      6,
+      3,
+      26,
+      0,
+      8,
+      6
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      2,
+      0,
+      9,
+      0,
+      14,
+      0,
+      33,
+      2
+    ],
+    [
+      2,
+      1,
+      1,
+      1,
+      3,
+      0,
+      1,
+      14
+    ]
+  ],
+  "confusion_labels": [
+    "cymodocea_rotundata",
+    "cymodocea_serrulata",
+    "enhalus_acoroides",
+    "halodule_pinifolia",
+    "halodule_uninervis",
+    "halophila_minor",
+    "halophila_ovalis",
+    "syringodium_isoetifolium"
+  ],
+  "train_val_gap_macro_f1": 0.5255625035,
+  "test_access": {
+    "accessed": false,
+    "decision": "locked (D-011/D-012)",
+    "note": "Test rows counted from the manifest only; no test image opened, loaded, featurized, or scored."
+  },
+  "schema_decision": "D-012 phase-scoped run record; no test metrics by design",
+  "runtime": {
+    "fit_seconds": 0.2413,
+    "elapsed_seconds": 0.7
+  },
+  "artifacts": {
+    "model": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-02\\conditions\\C3_weight_sqrt\\model.joblib",
+    "metrics": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-02\\conditions\\C3_weight_sqrt\\metrics.json",
+    "run_record": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-02\\conditions\\C3_weight_sqrt\\run_record.json",
+    "val_confusion_matrix": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-02\\conditions\\C3_weight_sqrt\\val_confusion_matrix.json"
+  },
+  "known_limitations": [
+    "Validation-only selection; test split remains locked (D-011/D-012).",
+    "Local dataset root; not the Drive-full dataset (D-004).",
+    "Thalassia hemprichii held out; eight-class result (D-001).",
+    "halophila_minor validation support is small (3 photos), so its F1 is unstable.",
+    "Near-duplicate cross-split risk exists; no split change (D-003 open).",
+    "Materiality threshold uses D-008, which is OPEN (proposed default)."
+  ],
+  "acceptance_status": "APPROVED",
+  "recommended_next_action": "Phase 2 approved 2026-11-19; no imbalance treatment promoted; test scoring deferred to Phase 6."
+}

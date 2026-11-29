@@ -1,0 +1,60 @@
+{
+  "phase": "phase-03-augmentation",
+  "owner": "Agent 3",
+  "out_dir": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-03",
+  "started_at": "2026-11-18T18:52:17Z",
+  "finished_at": "2026-11-18T18:52:34Z",
+  "cache": {
+    "source": "phase3_cache",
+    "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-03\\features_cache.npz"
+  },
+  "commit": "4189a49a41b99ce345230cfa720020f7aa4654d8",
+  "winner": "A2_current",
+  "recommendation": "no improvement (no non-control condition beats A2_current by +0.005)",
+  "all_checks_pass": true,
+  "test_rows_loaded": 0,
+  "conditions": {
+    "A1_none": {
+      "val_accuracy": 0.5142857142857142,
+      "val_macro_f1": 0.4041356925703815,
+      "delta_vs_a1": 0.0,
+      "delta_vs_a2": -0.07030180388220764,
+      "fit_seconds": 0.1616
+    },
+    "A2_current": {
+      "val_accuracy": 0.5387755102040817,
+      "val_macro_f1": 0.47443749645258915,
+      "delta_vs_a1": 0.07030180388220764,
+      "delta_vs_a2": 0.0,
+      "fit_seconds": 0.2761
+    },
+    "A3_geometric": {
+      "val_accuracy": 0.5102040816326531,
+      "val_macro_f1": 0.4497390919822531,
+      "delta_vs_a1": 0.04560339941187158,
+      "delta_vs_a2": -0.024698404470336055,
+      "fit_seconds": 0.2821
+    },
+    "A4_photometric": {
+      "val_accuracy": 0.5183673469387755,
+      "val_macro_f1": 0.4015819140025129,
+      "delta_vs_a1": -0.002553778567868592,
+      "delta_vs_a2": -0.07285558245007623,
+      "fit_seconds": 0.2706
+    },
+    "A5_combined": {
+      "val_accuracy": 0.5102040816326531,
+      "val_macro_f1": 0.4575369714349977,
+      "delta_vs_a1": 0.05340127886461621,
+      "delta_vs_a2": -0.016900525017591428,
+      "fit_seconds": 0.2486
+    },
+    "A6_targeted": {
+      "val_accuracy": 0.5387755102040817,
+      "val_macro_f1": 0.4684064487223285,
+      "delta_vs_a1": 0.064270756151947,
+      "delta_vs_a2": -0.006031047730260641,
+      "fit_seconds": 0.3115
+    }
+  }
+}

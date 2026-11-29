@@ -1,0 +1,14 @@
+{
+  "run_record": {
+    "valid": true,
+    "errors": []
+  },
+  "metrics": {
+    "valid": true,
+    "errors": []
+  },
+  "provenance": {
+    "valid": true,
+    "errors": []
+  }
+}

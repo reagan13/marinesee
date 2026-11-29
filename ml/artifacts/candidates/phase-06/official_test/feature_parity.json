@@ -1,0 +1,9 @@
+{
+  "checked": 245,
+  "labels_checked": 8,
+  "max_abs_diff": 0.0,
+  "mismatches": [],
+  "pass": true,
+  "scope": "validation rows only; test rows not opened",
+  "seconds": 48.49043020000681
+}

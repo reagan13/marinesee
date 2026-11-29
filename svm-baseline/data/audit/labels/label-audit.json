@@ -1,0 +1,33 @@
+{
+  "flag_counts": {
+    "below_species_source_id": 25,
+    "exact_photo_match_uncertain": 1,
+    "higher_taxon_only_source_id": 27,
+    "source_identification_conflict": 18,
+    "source_label_disagreement": 9,
+    "source_species_outside_locked_list": 8
+  },
+  "lookup": {
+    "cached_before": 1729,
+    "lookup_sources": {
+      "cache": 1729,
+      "network": 0
+    },
+    "unique_observations": 1729
+  },
+  "manifest_photos_checked": 2918,
+  "photos_with_any_source_flag": 62,
+  "source_conflicts_by_pair": {
+    "Enhalus acoroides -> Thalassia hemprichii": 1,
+    "Halophila ovalis -> Halophila major": 8
+  },
+  "source_label_conflicts": 9,
+  "source_name_normalization_reference": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77183513-1",
+  "source_name_normalizations": {
+    "Oceana serrulata -> Cymodocea serrulata": 87
+  },
+  "split_photos_covered": 2889,
+  "staged_corrections": 1,
+  "synonym_only_disagreements_cleared": 87,
+  "validation_model_disagreements_kept_separate": 245
+}

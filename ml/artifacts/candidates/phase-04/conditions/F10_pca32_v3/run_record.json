@@ -1,0 +1,443 @@
+{
+  "schema_version": "phase4-1.0",
+  "experiment_id": "P4-F10_pca32_v3",
+  "condition_id": "F10_pca32_v3",
+  "phase": "phase-04-feature-engineering",
+  "owner": "Agent 4",
+  "date": "2026-11-18",
+  "recorded_at": "2026-11-18T19:35:00Z",
+  "started_at": "2026-11-18T19:35:00Z",
+  "finished_at": "2026-11-18T19:35:00Z",
+  "run_id": "P4-F10_pca32_v3-20261118T193500Z",
+  "commit": "4189a49a41b99ce345230cfa720020f7aa4654d8",
+  "data_root": "D:\\pepot\\marinesee\\assets\\species\\Seagrass",
+  "manifest_sha256": "6c073420a9f086e56c3df2e31a9cf8262129ef821135a240f474e32360a3eba8",
+  "split_fingerprint": "54502bc7fa7bac17ad75086fa685477cab1cd1489d36946451ea473f741127cf",
+  "seed": 42,
+  "feature_version": "F10_pca32_v3",
+  "feature_length": 32,
+  "test_access_decision": "locked (D-012/D-014)",
+  "config": {
+    "condition": {
+      "id": "F10_pca32_v3",
+      "family": "reduction",
+      "changed_factor": "32 principal components of the v3 vector",
+      "description": "Train-only PCA(32) applied to the frozen v3 vector.",
+      "source": "v3",
+      "transform": "pca",
+      "indices": [],
+      "select_k": null,
+      "pca_components": 32
+    },
+    "best_params": {
+      "kernel": "rbf",
+      "C": 100.0,
+      "gamma": 0.01
+    },
+    "class_weight": null,
+    "image_size": 256,
+    "augmentation_control": "A2_current",
+    "seed": 42,
+    "tuning_metric": "val_macro_f1",
+    "probability": false,
+    "materiality_threshold": 0.005,
+    "materiality_decision": "D-008 (OPEN, provisional)",
+    "decision_record": "D-014 (Phase 4 authorization)"
+  },
+  "changed_factor": "32 principal components of the v3 vector",
+  "control_id": "F0_v3_control",
+  "command": "D:\\pepot\\marinesee\\.venv\\Scripts\\python.exe -m ml.experiments.seagrass_ml.features.run_phase4 --run-all",
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.5.4",
+    "sklearn": "1.9.1",
+    "skimage": "0.26.0",
+    "scipy": "1.18.1",
+    "PIL": "12.3.0",
+    "joblib": "1.6.0",
+    "tqdm": "4.70.1"
+  },
+  "counts": {
+    "real_total": 1142,
+    "augmented_total": 525,
+    "train_total": 1667,
+    "val_total": 245,
+    "test_total_counted": 245,
+    "test_total_loaded": 0,
+    "real_by_class": {
+      "cymodocea_rotundata": 104,
+      "cymodocea_serrulata": 58,
+      "enhalus_acoroides": 280,
+      "halodule_pinifolia": 53,
+      "halodule_uninervis": 243,
+      "halophila_minor": 16,
+      "halophila_ovalis": 280,
+      "syringodium_isoetifolium": 108
+    },
+    "val_by_class": {
+      "cymodocea_rotundata": 23,
+      "cymodocea_serrulata": 13,
+      "enhalus_acoroides": 60,
+      "halodule_pinifolia": 11,
+      "halodule_uninervis": 52,
+      "halophila_minor": 3,
+      "halophila_ovalis": 60,
+      "syringodium_isoetifolium": 23
+    }
+  },
+  "copy_plan_summary": {
+    "augmentation_control": "A2_current",
+    "real_total": 1142,
+    "augmented_total": 525,
+    "train_total": 1667,
+    "real_by_class": {
+      "cymodocea_rotundata": 104,
+      "cymodocea_serrulata": 58,
+      "enhalus_acoroides": 280,
+      "halodule_pinifolia": 53,
+      "halodule_uninervis": 243,
+      "halophila_minor": 16,
+      "halophila_ovalis": 280,
+      "syringodium_isoetifolium": 108
+    },
+    "augmented_by_class": {
+      "cymodocea_rotundata": 96,
+      "cymodocea_serrulata": 142,
+      "halodule_pinifolia": 147,
+      "halophila_minor": 48,
+      "syringodium_isoetifolium": 92
+    },
+    "max_extra_copies_per_photo": 3
+  },
+  "validation_metrics": {
+    "accuracy": 0.42448979591836733,
+    "macro_f1": 0.35293803002254726,
+    "per_class": {
+      "cymodocea_rotundata": {
+        "precision": 0.2,
+        "recall": 0.08695652173913043,
+        "f1": 0.12121212121212122,
+        "support": 23
+      },
+      "cymodocea_serrulata": {
+        "precision": 0.29411764705882354,
+        "recall": 0.38461538461538464,
+        "f1": 0.3333333333333333,
+        "support": 13
+      },
+      "enhalus_acoroides": {
+        "precision": 0.4868421052631579,
+        "recall": 0.6166666666666667,
+        "f1": 0.5441176470588235,
+        "support": 60
+      },
+      "halodule_pinifolia": {
+        "precision": 0.25,
+        "recall": 0.18181818181818182,
+        "f1": 0.21052631578947367,
+        "support": 11
+      },
+      "halodule_uninervis": {
+        "precision": 0.3469387755102041,
+        "recall": 0.3269230769230769,
+        "f1": 0.33663366336633666,
+        "support": 52
+      },
+      "halophila_minor": {
+        "precision": 0.3333333333333333,
+        "recall": 0.3333333333333333,
+        "f1": 0.3333333333333333,
+        "support": 3
+      },
+      "halophila_ovalis": {
+        "precision": 0.5272727272727272,
+        "recall": 0.48333333333333334,
+        "f1": 0.5043478260869565,
+        "support": 60
+      },
+      "syringodium_isoetifolium": {
+        "precision": 0.4074074074074074,
+        "recall": 0.4782608695652174,
+        "f1": 0.44,
+        "support": 23
+      }
+    }
+  },
+  "train_metrics": {
+    "accuracy": 0.9994001199760048,
+    "macro_f1": 0.9995194516419501,
+    "per_class": {
+      "cymodocea_rotundata": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 200
+      },
+      "cymodocea_serrulata": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 200
+      },
+      "enhalus_acoroides": {
+        "precision": 0.99644128113879,
+        "recall": 1.0,
+        "f1": 0.9982174688057041,
+        "support": 280
+      },
+      "halodule_pinifolia": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 200
+      },
+      "halodule_uninervis": {
+        "precision": 1.0,
+        "recall": 0.9958847736625515,
+        "f1": 0.9979381443298969,
+        "support": 243
+      },
+      "halophila_minor": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 64
+      },
+      "halophila_ovalis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 280
+      },
+      "syringodium_isoetifolium": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 200
+      }
+    }
+  },
+  "confusion_matrix_val": [
+    [
+      2,
+      2,
+      7,
+      0,
+      5,
+      1,
+      5,
+      1
+    ],
+    [
+      1,
+      5,
+      2,
+      0,
+      3,
+      0,
+      1,
+      1
+    ],
+    [
+      2,
+      3,
+      37,
+      0,
+      9,
+      0,
+      6,
+      3
+    ],
+    [
+      0,
+      0,
+      2,
+      2,
+      3,
+      0,
+      3,
+      1
+    ],
+    [
+      2,
+      2,
+      11,
+      5,
+      17,
+      0,
+      8,
+      7
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      2,
+      2,
+      15,
+      0,
+      8,
+      1,
+      29,
+      3
+    ],
+    [
+      1,
+      3,
+      2,
+      1,
+      3,
+      0,
+      2,
+      11
+    ]
+  ],
+  "train_val_gap_macro_f1": 0.6465814216194028,
+  "feature_spec": {
+    "version": "F10_pca32_v3",
+    "source_version": "v3",
+    "base_version": "v3",
+    "length": 32,
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "groups": {
+      "color": [
+        0,
+        102
+      ],
+      "texture": [
+        102,
+        138
+      ],
+      "shape_v2": [
+        138,
+        148
+      ],
+      "blade_tip": [
+        148,
+        156
+      ],
+      "shape_combined": [
+        138,
+        156
+      ]
+    },
+    "input": "prepared plant crop, 256x256 RGB",
+    "transform": "pca",
+    "condition_id": "F10_pca32_v3",
+    "family": "reduction",
+    "source_indices": null,
+    "reduction": {
+      "method": "PCA",
+      "components": 32,
+      "fit_scope": "train only"
+    },
+    "model_input_length": 32,
+    "no_learned_representation": true,
+    "explained_variance_ratio": [
+      0.13086102895962945,
+      0.09865525585644053,
+      0.07634348351371688,
+      0.05350784799566032,
+      0.051906390615783504,
+      0.040442319589647495,
+      0.036078447671845974,
+      0.0330502914872712,
+      0.025899592665134433,
+      0.024976787715453395,
+      0.021009279252098216,
+      0.020062806942041624,
+      0.017644867689061566,
+      0.017263635335693018,
+      0.015689134643462048,
+      0.015187996170576697,
+      0.013714439163432884,
+      0.012317964880484214,
+      0.011967413544794516,
+      0.011671732875178031,
+      0.010893741953119578,
+      0.010524132688114094,
+      0.009814410576704305,
+      0.00886929687161302,
+      0.008292436775899581,
+      0.007822633615947972,
+      0.007536595555948041,
+      0.007433179454143966,
+      0.007084222887807676,
+      0.006832581573714668,
+      0.006813193599826433,
+      0.006714573416136161
+    ],
+    "explained_variance_total": 0.8268817155363815,
+    "scaler": "StandardScaler fit on train only"
+  },
+  "feature_spec_path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\conditions\\F10_pca32_v3\\feature_spec.json",
+  "source_val_features_digest": "e97debd3d697369e155b89ab65079b8883f38504dec728d63aa7530496ed396c",
+  "transformed_val_features_digest": "bc329821c950b096de80cdb54463af3558b844af4abc6c37f43130169cf2e703",
+  "checks": {},
+  "test_access": {
+    "accessed": false,
+    "decision": "locked (D-012/D-014)",
+    "note": "Test rows counted from the manifest only; no test image opened, loaded, featurized, or scored."
+  },
+  "model_path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\conditions\\F10_pca32_v3\\model.joblib",
+  "runtime": {
+    "fit_seconds": 0.189,
+    "elapsed_seconds": 0.5
+  },
+  "artifacts": {
+    "model": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\conditions\\F10_pca32_v3\\model.joblib",
+    "metrics": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\conditions\\F10_pca32_v3\\metrics.json",
+    "run_record": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\conditions\\F10_pca32_v3\\run_record.json",
+    "feature_spec": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\conditions\\F10_pca32_v3\\feature_spec.json"
+  },
+  "known_limitations": [
+    "Validation-only experiment; the test split is locked (D-012/D-014).",
+    "The +0.005 materiality threshold is provisional (D-008 OPEN).",
+    "Local-only dataset (D-004) and eight trainable classes; thalassia_hemprichii is held out.",
+    "Handcrafted features only; no learned or deep representation.",
+    "PCA is unsupervised and may mix color, texture, and shape information."
+  ],
+  "status": "COMPLETE (pending review)",
+  "recommended_next_action": "review"
+}

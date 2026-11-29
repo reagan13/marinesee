@@ -1,0 +1,100 @@
+{
+  "accuracy": 0.16666666666666666,
+  "hinge_loss": 3.5244278325883127,
+  "historical_test_photos_loaded": 0,
+  "lock_sha256": "afa506dd9e349a62f880f8e4c34280925f8c023e73d5adf1139e60e21f645e28",
+  "macro_f1": 0.08333333333333333,
+  "new_test_photos_loaded": 6,
+  "per_species": {
+    "cymodocea_rotundata": {
+      "groups": 1,
+      "photos": 1,
+      "recall": 0.0,
+      "status": "exploratory"
+    },
+    "cymodocea_serrulata": {
+      "groups": 1,
+      "photos": 1,
+      "recall": 0.0,
+      "status": "exploratory"
+    },
+    "enhalus_acoroides": {
+      "groups": 1,
+      "photos": 1,
+      "recall": 0.0,
+      "status": "exploratory"
+    },
+    "halodule_pinifolia": {
+      "groups": 0,
+      "photos": 0,
+      "recall": null,
+      "status": "unevaluated"
+    },
+    "halodule_uninervis": {
+      "groups": 0,
+      "photos": 0,
+      "recall": null,
+      "status": "unevaluated"
+    },
+    "halophila_minor": {
+      "groups": 0,
+      "photos": 0,
+      "recall": null,
+      "status": "unevaluated"
+    },
+    "halophila_ovalis": {
+      "groups": 1,
+      "photos": 1,
+      "recall": 1.0,
+      "status": "exploratory"
+    },
+    "syringodium_isoetifolium": {
+      "groups": 1,
+      "photos": 1,
+      "recall": 0.0,
+      "status": "exploratory"
+    },
+    "thalassia_hemprichii": {
+      "groups": 1,
+      "photos": 1,
+      "recall": 0.0,
+      "status": "exploratory"
+    }
+  },
+  "predictions": [
+    {
+      "actual": "cymodocea_rotundata",
+      "group_id": "151109127",
+      "predicted": "enhalus_acoroides"
+    },
+    {
+      "actual": "cymodocea_serrulata",
+      "group_id": "251643954",
+      "predicted": "halophila_ovalis"
+    },
+    {
+      "actual": "enhalus_acoroides",
+      "group_id": "197682617",
+      "predicted": "thalassia_hemprichii"
+    },
+    {
+      "actual": "halophila_ovalis",
+      "group_id": "104743856",
+      "predicted": "halophila_ovalis"
+    },
+    {
+      "actual": "syringodium_isoetifolium",
+      "group_id": "338409957",
+      "predicted": "enhalus_acoroides"
+    },
+    {
+      "actual": "thalassia_hemprichii",
+      "group_id": "11197313",
+      "predicted": "halophila_ovalis"
+    }
+  ],
+  "status": "exploratory",
+  "validation_only_species": [
+    "halodule_uninervis"
+  ]
+}

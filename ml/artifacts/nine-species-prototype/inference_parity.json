@@ -1,0 +1,18 @@
+{
+  "all_features_bit_exact": true,
+  "all_predictions_and_decision_scores_exact": true,
+  "development_sample_sha256_by_species": {
+    "cymodocea_rotundata": "ee9efe429fc9096e82b3cf4306f3c42d34a40724fefe62fce6c70dff7f5f8f63",
+    "cymodocea_serrulata": "72cf2f92a785c079109046d053877db61c72a48e9105c73af06d6fd6873ede11",
+    "enhalus_acoroides": "28da096e6e42f076f37c19a688a389e1541834210d4f3d74871aa989e4339b50",
+    "halodule_pinifolia": "1e2f13a5884c88f001e3ec463267d4037d07817f74925debf5f63b97a5650ead",
+    "halodule_uninervis": "724ba7477d3fd5ab287a1bd4327db8052f5eec9e8a36a5270cece3d3d42f2057",
+    "halophila_minor": "a7e8004dacd762d4be0ee77c248c81d771d0a3bdd6cd02ae7b915ba43f64e4f8",
+    "halophila_ovalis": "0a8da045a1755e90e68c025bd2519c056b75122b9d229b20857a889ee0c99611",
+    "syringodium_isoetifolium": "e0015ad45a310dc98b1c76abce0e3df757e0030ff9523aa255e1bc07889a7c00",
+    "thalassia_hemprichii": "ad902e10294860535f9acd0b4d81aec312cafce966ff3c587c3f74a0c857de67"
+  },
+  "lock_sha256": "afa506dd9e349a62f880f8e4c34280925f8c023e73d5adf1139e60e21f645e28",
+  "passed": true,
+  "photos": 9
+}

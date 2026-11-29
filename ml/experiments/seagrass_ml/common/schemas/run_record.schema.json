@@ -1,0 +1,164 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Phase 1 Run Record",
+  "type": "object",
+  "required": [
+    "schema_version", "experiment_id", "phase", "owner", "date",
+    "recorded_at", "started_at", "finished_at", "commit", "data_root",
+    "manifest_sha256", "split_fingerprint", "seed", "feature_version",
+    "config", "changed_factor", "control_id", "command", "environment",
+    "counts", "real_vs_augmented_train_counts", "validation_metrics",
+    "test_metrics", "threshold", "coverage", "runtime", "artifacts",
+    "known_limitations", "acceptance_status", "recommended_next_action",
+    "test_access_decision"
+  ],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "experiment_id": {"type": "string"},
+    "phase": {"type": "string"},
+    "owner": {"type": "string"},
+    "date": {"type": "string"},
+    "recorded_at": {"type": "string"},
+    "started_at": {"type": "string"},
+    "finished_at": {"type": "string"},
+    "run_id": {"type": "string"},
+    "commit": {"type": "string"},
+    "data_root": {"type": "string"},
+    "manifest_sha256": {"type": "string"},
+    "split_fingerprint": {"type": "string"},
+    "seed": {"type": "integer"},
+    "feature_version": {"type": "string"},
+    "test_access_decision": {"type": "string"},
+    "config": {
+      "type": "object",
+      "required": ["best_params", "max_per_class", "variant", "image_size", "tuning_metric"],
+      "properties": {
+        "best_params": {
+          "type": "object",
+          "required": ["kernel", "C", "gamma"],
+          "properties": {
+            "kernel": {"type": "string"},
+            "C": {"type": "number"},
+            "gamma": {"type": ["number", "string", "null"]}
+          }
+        },
+        "max_per_class": {"type": "integer"},
+        "variant": {"type": "string"},
+        "image_size": {"type": "integer"},
+        "tuning_metric": {"type": "string"},
+        "augment": {"type": "object"},
+        "selection": {"type": "object"}
+      }
+    },
+    "changed_factor": {"type": "string"},
+    "control_id": {"type": ["string", "null"]},
+    "command": {"type": ["string", "array"]},
+    "environment": {
+      "type": "object",
+      "required": ["python", "platform", "numpy", "sklearn", "skimage", "scipy", "PIL", "joblib", "tqdm"],
+      "properties": {
+        "python": {"type": "string"},
+        "platform": {"type": "string"},
+        "numpy": {"type": "string"},
+        "sklearn": {"type": "string"},
+        "skimage": {"type": "string"},
+        "scipy": {"type": "string"},
+        "PIL": {"type": "string"},
+        "joblib": {"type": "string"},
+        "tqdm": {"type": "string"}
+      }
+    },
+    "counts": {
+      "type": "object",
+      "required": [
+        "listed", "kept", "skipped", "duplicates_dropped", "after_cap",
+        "n_train_real", "n_train_augmented", "n_val", "n_test",
+        "train_real_counts", "train_class_counts"
+      ],
+      "properties": {
+        "listed": {"type": "integer"},
+        "kept": {"type": "integer"},
+        "skipped": {"type": "integer"},
+        "duplicates_dropped": {"type": "integer"},
+        "after_cap": {"type": "integer"},
+        "n_train_real": {"type": "integer"},
+        "n_train_augmented": {"type": "integer"},
+        "n_val": {"type": "integer"},
+        "n_test": {"type": "integer"},
+        "train_real_counts": {"type": "object", "additionalProperties": {"type": "integer"}},
+        "train_class_counts": {"type": "object", "additionalProperties": {"type": "integer"}}
+      }
+    },
+    "real_vs_augmented_train_counts": {
+      "type": "object",
+      "required": ["real", "augmented_total_train", "real_by_class", "augmented_by_class"],
+      "properties": {
+        "real": {"type": "integer"},
+        "augmented_total_train": {"type": "integer"},
+        "real_by_class": {"type": "object", "additionalProperties": {"type": "integer"}},
+        "augmented_by_class": {"type": "object", "additionalProperties": {"type": "integer"}}
+      }
+    },
+    "validation_metrics": {
+      "type": "object",
+      "required": ["accuracy", "macro_f1", "accepted_accuracy", "accepted_coverage"],
+      "properties": {
+        "accuracy": {"type": "number"},
+        "macro_f1": {"type": "number"},
+        "accepted_accuracy": {"type": ["number", "null"]},
+        "accepted_coverage": {"type": "number"}
+      }
+    },
+    "test_metrics": {
+      "type": "object",
+      "required": ["accuracy", "macro_f1", "accepted_accuracy", "accepted_coverage", "authorization", "note"],
+      "properties": {
+        "accuracy": {"type": "number"},
+        "macro_f1": {"type": "number"},
+        "accepted_accuracy": {"type": ["number", "null"]},
+        "accepted_coverage": {"type": "number"},
+        "authorization": {"type": "string"},
+        "note": {"type": "string"}
+      }
+    },
+    "threshold": {
+      "type": "object",
+      "required": ["value", "rule", "study_line_met"],
+      "properties": {
+        "value": {"type": "number"},
+        "rule": {"type": "string"},
+        "study_line_met": {"type": "boolean"}
+      }
+    },
+    "coverage": {
+      "type": "object",
+      "required": ["val", "test"],
+      "properties": {
+        "val": {"type": "number"},
+        "test": {"type": "number"}
+      }
+    },
+    "runtime": {
+      "type": "object",
+      "required": ["elapsed_seconds", "fit_seconds"],
+      "properties": {
+        "elapsed_seconds": {"type": "number"},
+        "fit_seconds": {"type": "number"}
+      }
+    },
+    "artifacts": {
+      "type": "object",
+      "required": ["model", "label_map", "feature_spec", "metrics", "manifest"],
+      "properties": {
+        "model": {"type": "string"},
+        "label_map": {"type": "string"},
+        "feature_spec": {"type": "string"},
+        "metrics": {"type": "string"},
+        "manifest": {"type": "string"}
+      }
+    },
+    "known_limitations": {"type": "array", "items": {"type": "string"}},
+    "acceptance_status": {"type": "string"},
+    "recommended_next_action": {"type": "string"}
+  }
+}

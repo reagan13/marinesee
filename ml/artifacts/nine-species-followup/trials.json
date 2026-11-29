@@ -1,0 +1,863 @@
+{
+  "candidate_packaged": false,
+  "evaluation_scope": "development_only",
+  "historical_test_photos_loaded": 0,
+  "new_test_photos_loaded": 0,
+  "reference_lock_sha256": "afa506dd9e349a62f880f8e4c34280925f8c023e73d5adf1139e60e21f645e28",
+  "selected_config": {
+    "sample_weight": null,
+    "svm": {
+      "C": 1.0,
+      "class_weight": null,
+      "gamma": "scale",
+      "kernel": "rbf"
+    }
+  },
+  "split_sha256": "0204819fcba7bc9397541e4b41013fed4f3f11ac0bbf1c18373de66c1db36670",
+  "stop_reason": "two_consecutive_rejections",
+  "trials": [
+    {
+      "accepted": true,
+      "change": "baseline",
+      "config": {
+        "sample_weight": null,
+        "svm": {
+          "C": 1.0,
+          "class_weight": null,
+          "gamma": "scale",
+          "kernel": "rbf"
+        }
+      },
+      "folds": [
+        {
+          "fold": 0,
+          "training": {
+            "accuracy": 0.6623376623376623,
+            "hinge_loss": 1.1223875094310702,
+            "macro_f1": 0.5151366624178767,
+            "per_species": {
+              "cymodocea_rotundata": {
+                "photos": 78,
+                "recall": 0.41025641025641024
+              },
+              "cymodocea_serrulata": {
+                "photos": 32,
+                "recall": 0.1875
+              },
+              "enhalus_acoroides": {
+                "photos": 398,
+                "recall": 0.8618090452261307
+              },
+              "halodule_pinifolia": {
+                "photos": 31,
+                "recall": 0.06451612903225806
+              },
+              "halodule_uninervis": {
+                "photos": 156,
+                "recall": 0.4935897435897436
+              },
+              "halophila_minor": {
+                "photos": 6,
+                "recall": 0.3333333333333333
+              },
+              "halophila_ovalis": {
+                "photos": 299,
+                "recall": 0.8595317725752508
+              },
+              "syringodium_isoetifolium": {
+                "photos": 69,
+                "recall": 0.37681159420289856
+              },
+              "thalassia_hemprichii": {
+                "photos": 163,
+                "recall": 0.43558282208588955
+              }
+            }
+          },
+          "training_on_validation_species": {
+            "accuracy": 0.6794979079497908,
+            "hinge_loss": 0.9913768316070632,
+            "macro_f1": 0.5790544124573416,
+            "per_species": {
+              "cymodocea_rotundata": {
+                "photos": 78,
+                "recall": 0.41025641025641024
+              },
+              "cymodocea_serrulata": {
+                "photos": 32,
+                "recall": 0.1875
+              },
+              "enhalus_acoroides": {
+                "photos": 398,
+                "recall": 0.8618090452261307
+              },
+              "halodule_pinifolia": {
+                "photos": 0,
+                "recall": null
+              },
+              "halodule_uninervis": {
+                "photos": 156,
+                "recall": 0.4935897435897436
+              },
+              "halophila_minor": {
+                "photos": 0,
+                "recall": null
+              },
+              "halophila_ovalis": {
+                "photos": 299,
+                "recall": 0.8595317725752508
+              },
+              "syringodium_isoetifolium": {
+                "photos": 69,
+                "recall": 0.37681159420289856
+              },
+              "thalassia_hemprichii": {
+                "photos": 163,
+                "recall": 0.43558282208588955
+              }
+            }
+          },
+          "validation": {
+            "accuracy": 0.2857142857142857,
+            "hinge_loss": 3.4405741456244106,
+            "macro_f1": 0.18367346938775508,
+            "per_species": {
+              "cymodocea_rotundata": {
+                "photos": 1,
+                "recall": 0.0
+              },
+              "cymodocea_serrulata": {
+                "photos": 1,
+                "recall": 0.0
+              },
+              "enhalus_acoroides": {
+                "photos": 1,
+                "recall": 1.0
+              },
+              "halodule_pinifolia": {
+                "photos": 0,
+                "recall": null
+              },
+              "halodule_uninervis": {
+                "photos": 1,
+                "recall": 0.0
+              },
+              "halophila_minor": {
+                "photos": 0,
+                "recall": null
+              },
+              "halophila_ovalis": {
+                "photos": 1,
+                "recall": 1.0
+              },
+              "syringodium_isoetifolium": {
+                "photos": 1,
+                "recall": 0.0
+              },
+              "thalassia_hemprichii": {
+                "photos": 1,
+                "recall": 0.0
+              }
+            }
+          }
+        },
+        {
+          "fold": 1,
+          "training": {
+            "accuracy": 0.6620065789473685,
+            "hinge_loss": 1.1475467350034885,
+            "macro_f1": 0.49800089792396374,
+            "per_species": {
+              "cymodocea_rotundata": {
+                "photos": 75,
+                "recall": 0.36
+              },
+              "cymodocea_serrulata": {
+                "photos": 24,
+                "recall": 0.125
+              },
+              "enhalus_acoroides": {
+                "photos": 394,
+                "recall": 0.8578680203045685
+              },
+              "halodule_pinifolia": {
+                "photos": 31,
+                "recall": 0.06451612903225806
+              },
+              "halodule_uninervis": {
+                "photos": 155,
+                "recall": 0.49032258064516127
+              },
+              "halophila_minor": {
+                "photos": 6,
+                "recall": 0.3333333333333333
+              },
+              "halophila_ovalis": {
+                "photos": 299,
+                "recall": 0.862876254180602
+              },
+              "syringodium_isoetifolium": {
+                "photos": 69,
+                "recall": 0.36231884057971014
+              },
+              "thalassia_hemprichii": {
+                "photos": 163,
+                "recall": 0.4539877300613497
+              }
+            }
+          },
+          "training_on_validation_species": {
+            "accuracy": 0.6793893129770993,
+            "hinge_loss": 1.0147800403038252,
+            "macro_f1": 0.5572080629483105,
+            "per_species": {
+              "cymodocea_rotundata": {
+                "photos": 75,
+                "recall": 0.36
+              },
+              "cymodocea_serrulata": {
+                "photos": 24,
+                "recall": 0.125
+              },
+              "enhalus_acoroides": {
+                "photos": 394,
+                "recall": 0.8578680203045685
+              },
+              "halodule_pinifolia": {
+                "photos": 0,
+                "recall": null
+              },
+              "halodule_uninervis": {
+                "photos": 155,
+                "recall": 0.49032258064516127
+              },
+              "halophila_minor": {
+                "photos": 0,
+                "recall": null
+              },
+              "halophila_ovalis": {
+                "photos": 299,
+                "recall": 0.862876254180602
+              },
+              "syringodium_isoetifolium": {
+                "photos": 69,
+                "recall": 0.36231884057971014
+              },
+              "thalassia_hemprichii": {
+                "photos": 163,
+                "recall": 0.4539877300613497
+              }
+            }
+          },
+          "validation": {
+            "accuracy": 0.14285714285714285,
+            "hinge_loss": 3.863362593952801,
+            "macro_f1": 0.09523809523809523,
+            "per_species": {
+              "cymodocea_rotundata": {
+                "photos": 1,
+                "recall": 0.0
+              },
+              "cymodocea_serrulata": {
+                "photos": 1,
+                "recall": 0.0
+              },
+              "enhalus_acoroides": {
+                "photos": 1,
+                "recall": 0.0
+              },
+              "halodule_pinifolia": {
+                "photos": 0,
+                "recall": null
+              },
+              "halodule_uninervis": {
+                "photos": 1,
+                "recall": 0.0
+              },
+              "halophila_minor": {
+                "photos": 0,
+                "recall": null
+              },
+              "halophila_ovalis": {
+                "photos": 1,
+                "recall": 1.0
+              },
+              "syringodium_isoetifolium": {
+                "photos": 1,
+                "recall": 0.0
+              },
+              "thalassia_hemprichii": {
+                "photos": 1,
+                "recall": 0.0
+              }
+            }
+          }
+        }
+      ],
+      "folds_improved": null,
+      "median_validation_macro_f1": 0.13945578231292516
+    },
+    {
+      "accepted": false,
+      "change": "group_weights",
+      "config": {
+        "sample_weight": "inverse_group_size_and_sqrt_inverse_class_groups",
+        "svm": {
+          "C": 1.0,
+          "class_weight": null,
+          "gamma": "scale",
+          "kernel": "rbf"
+        }
+      },
+      "folds": [
+        {
+          "fold": 0,
+          "training": {
+            "accuracy": 0.6599025974025974,
+            "hinge_loss": 0.990723123673272,
+            "macro_f1": 0.6274066320264162,
+            "per_species": {
+              "cymodocea_rotundata": {
+                "photos": 78,
+                "recall": 0.28205128205128205
+              },
+              "cymodocea_serrulata": {
+                "photos": 32,
+                "recall": 0.3125
+              },
+              "enhalus_acoroides": {
+                "photos": 398,
+                "recall": 0.8015075376884422
+              },
+              "halodule_pinifolia": {
+                "photos": 31,
+                "recall": 0.5483870967741935
+              },
+              "halodule_uninervis": {
+                "photos": 156,
+                "recall": 0.7115384615384616
+              },
+              "halophila_minor": {
+                "photos": 6,
+                "recall": 0.6666666666666666
+              },
+              "halophila_ovalis": {
+                "photos": 299,
+                "recall": 0.6755852842809364
+              },
+              "syringodium_isoetifolium": {
+                "photos": 69,
+                "recall": 0.6086956521739131
+              },
+              "thalassia_hemprichii": {
+                "photos": 163,
+                "recall": 0.5276073619631901
+              }
+            }
+          },
+          "training_on_validation_species": {
+            "accuracy": 0.6627615062761506,
+            "hinge_loss": 0.9750871206521268,
+            "macro_f1": 0.6017296005149101,
+            "per_species": {
+              "cymodocea_rotundata": {
+                "photos": 78,
+                "recall": 0.28205128205128205
+              },
+              "cymodocea_serrulata": {
+                "photos": 32,
+                "recall": 0.3125
+              },
+              "enhalus_acoroides": {
+                "photos": 398,
+                "recall": 0.8015075376884422
+              },
+              "halodule_pinifolia": {
+                "photos": 0,
+                "recall": null
+              },
+              "halodule_uninervis": {
+                "photos": 156,
+                "recall": 0.7115384615384616
+              },
+              "halophila_minor": {
+                "photos": 0,
+                "recall": null
+              },
+              "halophila_ovalis": {
+                "photos": 299,
+                "recall": 0.6755852842809364
+              },
+              "syringodium_isoetifolium": {
+                "photos": 69,
+                "recall": 0.6086956521739131
+              },
+              "thalassia_hemprichii": {
+                "photos": 163,
+                "recall": 0.5276073619631901
+              }
+            }
+          },
+          "validation": {
+            "accuracy": 0.2857142857142857,
+            "hinge_loss": 3.1308653981479897,
+            "macro_f1": 0.14285714285714285,
+            "per_species": {
+              "cymodocea_rotundata": {
+                "photos": 1,
+                "recall": 0.0
+              },
+              "cymodocea_serrulata": {
+                "photos": 1,
+                "recall": 0.0
+              },
+              "enhalus_acoroides": {
+                "photos": 1,
+                "recall": 1.0
+              },
+              "halodule_pinifolia": {
+                "photos": 0,
+                "recall": null
+              },
+              "halodule_uninervis": {
+                "photos": 1,
+                "recall": 0.0
+              },
+              "halophila_minor": {
+                "photos": 0,
+                "recall": null
+              },
+              "halophila_ovalis": {
+                "photos": 1,
+                "recall": 1.0
+              },
+              "syringodium_isoetifolium": {
+                "photos": 1,
+                "recall": 0.0
+              },
+              "thalassia_hemprichii": {
+                "photos": 1,
+                "recall": 0.0
+              }
+            }
+          }
+        },
+        {
+          "fold": 1,
+          "training": {
+            "accuracy": 0.6620065789473685,
+            "hinge_loss": 0.9621304417731548,
+            "macro_f1": 0.6469536469862297,
+            "per_species": {
+              "cymodocea_rotundata": {
+                "photos": 75,
+                "recall": 0.30666666666666664
+              },
+              "cymodocea_serrulata": {
+                "photos": 24,
+                "recall": 0.5
+              },
+              "enhalus_acoroides": {
+                "photos": 394,
+                "recall": 0.799492385786802
+              },
+              "halodule_pinifolia": {
+                "photos": 31,
+                "recall": 0.5483870967741935
+              },
+              "halodule_uninervis": {
+                "photos": 155,
+                "recall": 0.6903225806451613
+              },
+              "halophila_minor": {
+                "photos": 6,
+                "recall": 0.6666666666666666
+              },
+              "halophila_ovalis": {
+                "photos": 299,
+                "recall": 0.6722408026755853
+              },
+              "syringodium_isoetifolium": {
+                "photos": 69,
+                "recall": 0.5797101449275363
+              },
+              "thalassia_hemprichii": {
+                "photos": 163,
+                "recall": 0.5276073619631901
+              }
+            }
+          },
+          "training_on_validation_species": {
+            "accuracy": 0.6649703138252756,
+            "hinge_loss": 0.9462202842555972,
+            "macro_f1": 0.6268863655033875,
+            "per_species": {
+              "cymodocea_rotundata": {
+                "photos": 75,
+                "recall": 0.30666666666666664
+              },
+              "cymodocea_serrulata": {
+                "photos": 24,
+                "recall": 0.5
+              },
+              "enhalus_acoroides": {
+                "photos": 394,
+                "recall": 0.799492385786802
+              },
+              "halodule_pinifolia": {
+                "photos": 0,
+                "recall": null
+              },
+              "halodule_uninervis": {
+                "photos": 155,
+                "recall": 0.6903225806451613
+              },
+              "halophila_minor": {
+                "photos": 0,
+                "recall": null
+              },
+              "halophila_ovalis": {
+                "photos": 299,
+                "recall": 0.6722408026755853
+              },
+              "syringodium_isoetifolium": {
+                "photos": 69,
+                "recall": 0.5797101449275363
+              },
+              "thalassia_hemprichii": {
+                "photos": 163,
+                "recall": 0.5276073619631901
+              }
+            }
+          },
+          "validation": {
+            "accuracy": 0.42857142857142855,
+            "hinge_loss": 2.872174447038996,
+            "macro_f1": 0.3333333333333333,
+            "per_species": {
+              "cymodocea_rotundata": {
+                "photos": 1,
+                "recall": 0.0
+              },
+              "cymodocea_serrulata": {
+                "photos": 1,
+                "recall": 0.0
+              },
+              "enhalus_acoroides": {
+                "photos": 1,
+                "recall": 1.0
+              },
+              "halodule_pinifolia": {
+                "photos": 0,
+                "recall": null
+              },
+              "halodule_uninervis": {
+                "photos": 1,
+                "recall": 0.0
+              },
+              "halophila_minor": {
+                "photos": 0,
+                "recall": null
+              },
+              "halophila_ovalis": {
+                "photos": 1,
+                "recall": 1.0
+              },
+              "syringodium_isoetifolium": {
+                "photos": 1,
+                "recall": 1.0
+              },
+              "thalassia_hemprichii": {
+                "photos": 1,
+                "recall": 0.0
+              }
+            }
+          }
+        }
+      ],
+      "folds_improved": 1,
+      "median_validation_macro_f1": 0.23809523809523808
+    },
+    {
+      "accepted": false,
+      "change": "lower_c",
+      "config": {
+        "sample_weight": null,
+        "svm": {
+          "C": 0.3333333333333333,
+          "class_weight": null,
+          "gamma": "scale",
+          "kernel": "rbf"
+        }
+      },
+      "folds": [
+        {
+          "fold": 0,
+          "training": {
+            "accuracy": 0.44886363636363635,
+            "hinge_loss": 2.023443576122025,
+            "macro_f1": 0.14632756343890355,
+            "per_species": {
+              "cymodocea_rotundata": {
+                "photos": 78,
+                "recall": 0.05128205128205128
+              },
+              "cymodocea_serrulata": {
+                "photos": 32,
+                "recall": 0.0
+              },
+              "enhalus_acoroides": {
+                "photos": 398,
+                "recall": 0.8291457286432161
+              },
+              "halodule_pinifolia": {
+                "photos": 31,
+                "recall": 0.0
+              },
+              "halodule_uninervis": {
+                "photos": 156,
+                "recall": 0.04487179487179487
+              },
+              "halophila_minor": {
+                "photos": 6,
+                "recall": 0.0
+              },
+              "halophila_ovalis": {
+                "photos": 299,
+                "recall": 0.705685618729097
+              },
+              "syringodium_isoetifolium": {
+                "photos": 69,
+                "recall": 0.0
+              },
+              "thalassia_hemprichii": {
+                "photos": 163,
+                "recall": 0.006134969325153374
+              }
+            }
+          },
+          "training_on_validation_species": {
+            "accuracy": 0.46276150627615065,
+            "hinge_loss": 1.838286785663616,
+            "macro_f1": 0.1913154151660434,
+            "per_species": {
+              "cymodocea_rotundata": {
+                "photos": 78,
+                "recall": 0.05128205128205128
+              },
+              "cymodocea_serrulata": {
+                "photos": 32,
+                "recall": 0.0
+              },
+              "enhalus_acoroides": {
+                "photos": 398,
+                "recall": 0.8291457286432161
+              },
+              "halodule_pinifolia": {
+                "photos": 0,
+                "recall": null
+              },
+              "halodule_uninervis": {
+                "photos": 156,
+                "recall": 0.04487179487179487
+              },
+              "halophila_minor": {
+                "photos": 0,
+                "recall": null
+              },
+              "halophila_ovalis": {
+                "photos": 299,
+                "recall": 0.705685618729097
+              },
+              "syringodium_isoetifolium": {
+                "photos": 69,
+                "recall": 0.0
+              },
+              "thalassia_hemprichii": {
+                "photos": 163,
+                "recall": 0.006134969325153374
+              }
+            }
+          },
+          "validation": {
+            "accuracy": 0.2857142857142857,
+            "hinge_loss": 3.598002973791124,
+            "macro_f1": 0.18367346938775508,
+            "per_species": {
+              "cymodocea_rotundata": {
+                "photos": 1,
+                "recall": 0.0
+              },
+              "cymodocea_serrulata": {
+                "photos": 1,
+                "recall": 0.0
+              },
+              "enhalus_acoroides": {
+                "photos": 1,
+                "recall": 1.0
+              },
+              "halodule_pinifolia": {
+                "photos": 0,
+                "recall": null
+              },
+              "halodule_uninervis": {
+                "photos": 1,
+                "recall": 0.0
+              },
+              "halophila_minor": {
+                "photos": 0,
+                "recall": null
+              },
+              "halophila_ovalis": {
+                "photos": 1,
+                "recall": 1.0
+              },
+              "syringodium_isoetifolium": {
+                "photos": 1,
+                "recall": 0.0
+              },
+              "thalassia_hemprichii": {
+                "photos": 1,
+                "recall": 0.0
+              }
+            }
+          }
+        },
+        {
+          "fold": 1,
+          "training": {
+            "accuracy": 0.45476973684210525,
+            "hinge_loss": 1.999115562048904,
+            "macro_f1": 0.1433952591131263,
+            "per_species": {
+              "cymodocea_rotundata": {
+                "photos": 75,
+                "recall": 0.013333333333333334
+              },
+              "cymodocea_serrulata": {
+                "photos": 24,
+                "recall": 0.0
+              },
+              "enhalus_acoroides": {
+                "photos": 394,
+                "recall": 0.8299492385786802
+              },
+              "halodule_pinifolia": {
+                "photos": 31,
+                "recall": 0.0
+              },
+              "halodule_uninervis": {
+                "photos": 155,
+                "recall": 0.04516129032258064
+              },
+              "halophila_minor": {
+                "photos": 6,
+                "recall": 0.0
+              },
+              "halophila_ovalis": {
+                "photos": 299,
+                "recall": 0.7224080267558528
+              },
+              "syringodium_isoetifolium": {
+                "photos": 69,
+                "recall": 0.014492753623188406
+              },
+              "thalassia_hemprichii": {
+                "photos": 163,
+                "recall": 0.006134969325153374
+              }
+            }
+          },
+          "training_on_validation_species": {
+            "accuracy": 0.46904156064461405,
+            "hinge_loss": 1.816899096069418,
+            "macro_f1": 0.1876090604227084,
+            "per_species": {
+              "cymodocea_rotundata": {
+                "photos": 75,
+                "recall": 0.013333333333333334
+              },
+              "cymodocea_serrulata": {
+                "photos": 24,
+                "recall": 0.0
+              },
+              "enhalus_acoroides": {
+                "photos": 394,
+                "recall": 0.8299492385786802
+              },
+              "halodule_pinifolia": {
+                "photos": 0,
+                "recall": null
+              },
+              "halodule_uninervis": {
+                "photos": 155,
+                "recall": 0.04516129032258064
+              },
+              "halophila_minor": {
+                "photos": 0,
+                "recall": null
+              },
+              "halophila_ovalis": {
+                "photos": 299,
+                "recall": 0.7224080267558528
+              },
+              "syringodium_isoetifolium": {
+                "photos": 69,
+                "recall": 0.014492753623188406
+              },
+              "thalassia_hemprichii": {
+                "photos": 163,
+                "recall": 0.006134969325153374
+              }
+            }
+          },
+          "validation": {
+            "accuracy": 0.2857142857142857,
+            "hinge_loss": 3.7243940259977255,
+            "macro_f1": 0.18367346938775508,
+            "per_species": {
+              "cymodocea_rotundata": {
+                "photos": 1,
+                "recall": 0.0
+              },
+              "cymodocea_serrulata": {
+                "photos": 1,
+                "recall": 0.0
+              },
+              "enhalus_acoroides": {
+                "photos": 1,
+                "recall": 1.0
+              },
+              "halodule_pinifolia": {
+                "photos": 0,
+                "recall": null
+              },
+              "halodule_uninervis": {
+                "photos": 1,
+                "recall": 0.0
+              },
+              "halophila_minor": {
+                "photos": 0,
+                "recall": null
+              },
+              "halophila_ovalis": {
+                "photos": 1,
+                "recall": 1.0
+              },
+              "syringodium_isoetifolium": {
+                "photos": 1,
+                "recall": 0.0
+              },
+              "thalassia_hemprichii": {
+                "photos": 1,
+                "recall": 0.0
+              }
+            }
+          }
+        }
+      ],
+      "folds_improved": 1,
+      "median_validation_macro_f1": 0.18367346938775508
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "index": 18,
+  "settings": {
+    "kernel": "rbf",
+    "C": 1,
+    "gamma": 0.01,
+    "class_weight": null
+  },
+  "accuracy": 0.6016016016016016,
+  "macro_f1": 0.4878740854106433
+}

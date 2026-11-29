@@ -1,0 +1,427 @@
+{
+  "schema_version": "phase4-1.0",
+  "experiment_id": "P4-F3_shape_only",
+  "condition_id": "F3_shape_only",
+  "phase": "phase-04-feature-engineering",
+  "owner": "Agent 4",
+  "date": "2026-11-18",
+  "recorded_at": "2026-11-18T19:34:56Z",
+  "started_at": "2026-11-18T19:34:56Z",
+  "finished_at": "2026-11-18T19:34:56Z",
+  "run_id": "P4-F3_shape_only-20261118T193456Z",
+  "commit": "4189a49a41b99ce345230cfa720020f7aa4654d8",
+  "data_root": "D:\\pepot\\marinesee\\assets\\species\\Seagrass",
+  "manifest_sha256": "6c073420a9f086e56c3df2e31a9cf8262129ef821135a240f474e32360a3eba8",
+  "split_fingerprint": "54502bc7fa7bac17ad75086fa685477cab1cd1489d36946451ea473f741127cf",
+  "seed": 42,
+  "feature_version": "F3_shape_only",
+  "feature_length": 18,
+  "test_access_decision": "locked (D-012/D-014)",
+  "config": {
+    "condition": {
+      "id": "F3_shape_only",
+      "family": "ablation",
+      "changed_factor": "shape features only",
+      "description": "18 shape, blade, and tip features; color and texture removed.",
+      "source": "v3",
+      "transform": "slice",
+      "indices": [
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155
+      ],
+      "select_k": null,
+      "pca_components": null
+    },
+    "best_params": {
+      "kernel": "rbf",
+      "C": 100.0,
+      "gamma": 0.01
+    },
+    "class_weight": null,
+    "image_size": 256,
+    "augmentation_control": "A2_current",
+    "seed": 42,
+    "tuning_metric": "val_macro_f1",
+    "probability": false,
+    "materiality_threshold": 0.005,
+    "materiality_decision": "D-008 (OPEN, provisional)",
+    "decision_record": "D-014 (Phase 4 authorization)"
+  },
+  "changed_factor": "shape features only",
+  "control_id": "F0_v3_control",
+  "command": "D:\\pepot\\marinesee\\.venv\\Scripts\\python.exe -m ml.experiments.seagrass_ml.features.run_phase4 --run-all",
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.5.4",
+    "sklearn": "1.9.1",
+    "skimage": "0.26.0",
+    "scipy": "1.18.1",
+    "PIL": "12.3.0",
+    "joblib": "1.6.0",
+    "tqdm": "4.70.1"
+  },
+  "counts": {
+    "real_total": 1142,
+    "augmented_total": 525,
+    "train_total": 1667,
+    "val_total": 245,
+    "test_total_counted": 245,
+    "test_total_loaded": 0,
+    "real_by_class": {
+      "cymodocea_rotundata": 104,
+      "cymodocea_serrulata": 58,
+      "enhalus_acoroides": 280,
+      "halodule_pinifolia": 53,
+      "halodule_uninervis": 243,
+      "halophila_minor": 16,
+      "halophila_ovalis": 280,
+      "syringodium_isoetifolium": 108
+    },
+    "val_by_class": {
+      "cymodocea_rotundata": 23,
+      "cymodocea_serrulata": 13,
+      "enhalus_acoroides": 60,
+      "halodule_pinifolia": 11,
+      "halodule_uninervis": 52,
+      "halophila_minor": 3,
+      "halophila_ovalis": 60,
+      "syringodium_isoetifolium": 23
+    }
+  },
+  "copy_plan_summary": {
+    "augmentation_control": "A2_current",
+    "real_total": 1142,
+    "augmented_total": 525,
+    "train_total": 1667,
+    "real_by_class": {
+      "cymodocea_rotundata": 104,
+      "cymodocea_serrulata": 58,
+      "enhalus_acoroides": 280,
+      "halodule_pinifolia": 53,
+      "halodule_uninervis": 243,
+      "halophila_minor": 16,
+      "halophila_ovalis": 280,
+      "syringodium_isoetifolium": 108
+    },
+    "augmented_by_class": {
+      "cymodocea_rotundata": 96,
+      "cymodocea_serrulata": 142,
+      "halodule_pinifolia": 147,
+      "halophila_minor": 48,
+      "syringodium_isoetifolium": 92
+    },
+    "max_extra_copies_per_photo": 3
+  },
+  "validation_metrics": {
+    "accuracy": 0.34285714285714286,
+    "macro_f1": 0.312142200869745,
+    "per_class": {
+      "cymodocea_rotundata": {
+        "precision": 0.16,
+        "recall": 0.17391304347826086,
+        "f1": 0.16666666666666666,
+        "support": 23
+      },
+      "cymodocea_serrulata": {
+        "precision": 0.13636363636363635,
+        "recall": 0.23076923076923078,
+        "f1": 0.17142857142857143,
+        "support": 13
+      },
+      "enhalus_acoroides": {
+        "precision": 0.4489795918367347,
+        "recall": 0.36666666666666664,
+        "f1": 0.4036697247706422,
+        "support": 60
+      },
+      "halodule_pinifolia": {
+        "precision": 0.19230769230769232,
+        "recall": 0.45454545454545453,
+        "f1": 0.2702702702702703,
+        "support": 11
+      },
+      "halodule_uninervis": {
+        "precision": 0.3142857142857143,
+        "recall": 0.21153846153846154,
+        "f1": 0.25287356321839083,
+        "support": 52
+      },
+      "halophila_minor": {
+        "precision": 0.5,
+        "recall": 0.3333333333333333,
+        "f1": 0.4,
+        "support": 3
+      },
+      "halophila_ovalis": {
+        "precision": 0.4838709677419355,
+        "recall": 0.5,
+        "f1": 0.4918032786885246,
+        "support": 60
+      },
+      "syringodium_isoetifolium": {
+        "precision": 0.3333333333333333,
+        "recall": 0.34782608695652173,
+        "f1": 0.3404255319148936,
+        "support": 23
+      }
+    }
+  },
+  "train_metrics": {
+    "accuracy": 0.5296940611877624,
+    "macro_f1": 0.5305751585505585,
+    "per_class": {
+      "cymodocea_rotundata": {
+        "precision": 0.41379310344827586,
+        "recall": 0.42,
+        "f1": 0.41687344913151364,
+        "support": 200
+      },
+      "cymodocea_serrulata": {
+        "precision": 0.5569620253164557,
+        "recall": 0.66,
+        "f1": 0.6041189931350115,
+        "support": 200
+      },
+      "enhalus_acoroides": {
+        "precision": 0.4588607594936709,
+        "recall": 0.5178571428571429,
+        "f1": 0.4865771812080537,
+        "support": 280
+      },
+      "halodule_pinifolia": {
+        "precision": 0.6278026905829597,
+        "recall": 0.7,
+        "f1": 0.6619385342789598,
+        "support": 200
+      },
+      "halodule_uninervis": {
+        "precision": 0.5,
+        "recall": 0.38271604938271603,
+        "f1": 0.43356643356643354,
+        "support": 243
+      },
+      "halophila_minor": {
+        "precision": 0.84375,
+        "recall": 0.421875,
+        "f1": 0.5625,
+        "support": 64
+      },
+      "halophila_ovalis": {
+        "precision": 0.5771812080536913,
+        "recall": 0.6142857142857143,
+        "f1": 0.5951557093425606,
+        "support": 280
+      },
+      "syringodium_isoetifolium": {
+        "precision": 0.5232558139534884,
+        "recall": 0.45,
+        "f1": 0.4838709677419355,
+        "support": 200
+      }
+    }
+  },
+  "confusion_matrix_val": [
+    [
+      4,
+      4,
+      5,
+      1,
+      4,
+      0,
+      3,
+      2
+    ],
+    [
+      2,
+      3,
+      3,
+      1,
+      2,
+      0,
+      2,
+      0
+    ],
+    [
+      7,
+      5,
+      22,
+      1,
+      7,
+      0,
+      14,
+      4
+    ],
+    [
+      1,
+      0,
+      1,
+      5,
+      3,
+      0,
+      1,
+      0
+    ],
+    [
+      6,
+      5,
+      8,
+      11,
+      11,
+      1,
+      7,
+      3
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      0
+    ],
+    [
+      2,
+      4,
+      8,
+      5,
+      4,
+      0,
+      30,
+      7
+    ],
+    [
+      3,
+      1,
+      2,
+      2,
+      4,
+      0,
+      3,
+      8
+    ]
+  ],
+  "train_val_gap_macro_f1": 0.2184329576808135,
+  "feature_spec": {
+    "version": "F3_shape_only",
+    "source_version": "v3",
+    "base_version": "v3",
+    "length": 18,
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "groups": {
+      "color": [
+        0,
+        102
+      ],
+      "texture": [
+        102,
+        138
+      ],
+      "shape_v2": [
+        138,
+        148
+      ],
+      "blade_tip": [
+        148,
+        156
+      ],
+      "shape_combined": [
+        138,
+        156
+      ]
+    },
+    "input": "prepared plant crop, 256x256 RGB",
+    "transform": "slice",
+    "condition_id": "F3_shape_only",
+    "family": "ablation",
+    "source_indices": [
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155
+    ],
+    "model_input_length": 18,
+    "no_learned_representation": true,
+    "scaler": "StandardScaler fit on train only"
+  },
+  "feature_spec_path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\conditions\\F3_shape_only\\feature_spec.json",
+  "source_val_features_digest": "6246a0856a032eca8445c44489abe94a1df47216415a7290b9850b133b3189a6",
+  "transformed_val_features_digest": "6246a0856a032eca8445c44489abe94a1df47216415a7290b9850b133b3189a6",
+  "checks": {},
+  "test_access": {
+    "accessed": false,
+    "decision": "locked (D-012/D-014)",
+    "note": "Test rows counted from the manifest only; no test image opened, loaded, featurized, or scored."
+  },
+  "model_path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\conditions\\F3_shape_only\\model.joblib",
+  "runtime": {
+    "fit_seconds": 0.166,
+    "elapsed_seconds": 0.5
+  },
+  "artifacts": {
+    "model": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\conditions\\F3_shape_only\\model.joblib",
+    "metrics": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\conditions\\F3_shape_only\\metrics.json",
+    "run_record": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\conditions\\F3_shape_only\\run_record.json",
+    "feature_spec": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\conditions\\F3_shape_only\\feature_spec.json"
+  },
+  "known_limitations": [
+    "Validation-only experiment; the test split is locked (D-012/D-014).",
+    "The +0.005 materiality threshold is provisional (D-008 OPEN).",
+    "Local-only dataset (D-004) and eight trainable classes; thalassia_hemprichii is held out.",
+    "Handcrafted features only; no learned or deep representation.",
+    "Group ablation can remove complementary signal; the result is not a causal claim."
+  ],
+  "status": "COMPLETE (pending review)",
+  "recommended_next_action": "review"
+}

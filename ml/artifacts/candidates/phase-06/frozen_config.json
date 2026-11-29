@@ -1,0 +1,84 @@
+{
+  "artifacts": {
+    "feature_spec": {
+      "bytes": 2302,
+      "frozen_path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-06\\frozen\\feature_spec.json",
+      "sha256": "d9eacbf0a73058119891ad1113bfa271aa6f6cc2ef7950cc9da50bfa5fccaaee",
+      "source": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-05\\winner\\feature_spec.json"
+    },
+    "label_map": {
+      "bytes": 247,
+      "frozen_path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-06\\frozen\\label_map.json",
+      "sha256": "2277c0c1b917f6277b438be3606a2e1d5d74680de990e446385541768a256216",
+      "source": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-05\\winner\\label_map.json"
+    },
+    "model": {
+      "bytes": 2090601,
+      "frozen_path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-06\\frozen\\model.joblib",
+      "sha256": "a38aa57811f16484aa0dafb7bb7dae75e83a4236196b7a13e1c033d58ab58f7c",
+      "source": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-05\\winner\\model.joblib"
+    },
+    "threshold": {
+      "bytes": 283,
+      "frozen_path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-06\\frozen\\threshold.json",
+      "sha256": "89fc8257dcc0d25cfedb537f440f3aea013a0abcca0dda8f1b44b54f1059d766",
+      "source": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-05\\winner\\threshold.json"
+    }
+  },
+  "commit": "4189a49a41b99ce345230cfa720020f7aa4654d8",
+  "feature_cache": {
+    "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\features_cache.npz",
+    "sha256": "195289c3318dda36ea10ea7dc8377570fdc3bf636b975a8886c7aa5a5d3a4e58"
+  },
+  "freeze_sha256": "461187652363f354e85762684775ccc15b470d6f7376287473cd179abe3770f4",
+  "frozen_at": "2026-11-18T21:24:21Z",
+  "manifest": {
+    "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-01\\split_manifest.json",
+    "sha256": "6c073420a9f086e56c3df2e31a9cf8262129ef821135a240f474e32360a3eba8",
+    "split_fingerprint": "54502bc7fa7bac17ad75086fa685477cab1cd1489d36946451ea473f741127cf"
+  },
+  "official_test": {
+    "blocked_by": "Separate written test-access authorization after this freeze.",
+    "runs_completed": 0,
+    "status": "PENDING"
+  },
+  "phase": "phase-06-evaluation",
+  "schema_version": "phase6-1.0",
+  "selected": "P5-S0_control_rbf_C100_g0.01_none",
+  "selected_config": {
+    "augmentation_control": "A2_current",
+    "candidate_id": "P5-S0_control_rbf_C100_g0.01_none",
+    "condition_id": "S0_control_rbf_C100_g0.01_none",
+    "feature_length": 156,
+    "feature_spec": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-06\\frozen\\feature_spec.json",
+    "feature_version": "v3",
+    "image_size": 256,
+    "label_map": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-06\\frozen\\label_map.json",
+    "model": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-06\\frozen\\model.joblib",
+    "retake_rule": "best accepted accuracy with coverage >= 0.50",
+    "retake_threshold": 0.44,
+    "seed": 42,
+    "source_phase": "phase-05-svm-optimization",
+    "svm": {
+      "C": 100.0,
+      "class_weight": null,
+      "gamma": 0.01,
+      "kernel": "rbf",
+      "probability": true
+    },
+    "validation_accuracy": 0.5387755102040817,
+    "validation_macro_f1": 0.47443749645258915
+  },
+  "test_access": {
+    "accessed": false,
+    "decision": "locked (D-012/D-016)",
+    "note": "Test rows counted from the manifest only; no test image opened, loaded, featurized, or scored."
+  },
+  "validation": {
+    "accepted_accuracy": 0.6549295774647887,
+    "accepted_coverage": 0.5795918367346938,
+    "accuracy": 0.5387755102040817,
+    "macro_f1": 0.47443749645258915,
+    "train_val_gap_macro_f1": 0.5255625035474109
+  }
+}

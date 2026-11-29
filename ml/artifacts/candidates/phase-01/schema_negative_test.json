@@ -1,0 +1,27 @@
+{
+  "kind": "schema_negative_test",
+  "timestamp": "2026-11-18T15:52:42Z",
+  "mutation": {
+    "field": "counts.n_train_real",
+    "from": 1142,
+    "to": 8
+  },
+  "schema_valid": true,
+  "schema_errors": [],
+  "semantic_valid": false,
+  "semantic_checks": {
+    "train_real_counts_sum_equals_n_train_real": false,
+    "n_train_augmented_equals_train_class_counts_sum": true,
+    "after_cap_equals_train_val_test": false,
+    "by_slug_selected_sum_equals_after_cap": true,
+    "by_slug_kept_sum_equals_kept_after_dedup": true,
+    "listed_equals_kept_plus_skipped": true
+  },
+  "semantic_errors": [
+    "train_real_counts_sum_equals_n_train_real",
+    "after_cap_equals_train_val_test"
+  ],
+  "combined_valid": false,
+  "failed_as_expected": true,
+  "note": "8 is a valid integer, so the cross-field semantic check is required to catch the bug."
+}

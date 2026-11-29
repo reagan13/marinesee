@@ -1,0 +1,33 @@
+{
+  "input": "image",
+  "output": "logits",
+  "size": 160,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "slugs": [
+    "cymodocea_rotundata",
+    "cymodocea_serrulata",
+    "enhalus_acoroides",
+    "halodule_pinifolia",
+    "halodule_uninervis",
+    "halophila_minor",
+    "halophila_ovalis",
+    "syringodium_isoetifolium",
+    "thalassia_hemprichii"
+  ],
+  "checkpoint_sha256": "0dc92daa769e67beb19d9d92181641737fa09d92536ad3a10dc98fb8c8fbde0b",
+  "model_sha256": "6f9e228118a33c13293fb75ff7eaee4bee3bc8e96d3720e57d09be16fe12017e",
+  "parity": {
+    "photos": 27,
+    "top1_matches": 27,
+    "max_logit_error": 7.62939453125e-06
+  }
+}

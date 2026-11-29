@@ -1,0 +1,70 @@
+{
+  "schema_version": "phase3-1.0",
+  "phase": "phase-03-augmentation",
+  "owner": "Agent 3",
+  "manifest_path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-01\\split_manifest.json",
+  "data_root": "D:\\pepot\\marinesee\\assets\\species\\Seagrass",
+  "expected_manifest_sha256": "6c073420a9f086e56c3df2e31a9cf8262129ef821135a240f474e32360a3eba8",
+  "observed_manifest_sha256": "6c073420a9f086e56c3df2e31a9cf8262129ef821135a240f474e32360a3eba8",
+  "manifest_hash_match": true,
+  "expected_split_fingerprint": "54502bc7fa7bac17ad75086fa685477cab1cd1489d36946451ea473f741127cf",
+  "observed_split_fingerprint": "54502bc7fa7bac17ad75086fa685477cab1cd1489d36946451ea473f741127cf",
+  "split_fingerprint_match": true,
+  "counts": {
+    "listed": 2175,
+    "kept_after_dedup": 2058,
+    "duplicates_dropped": 11,
+    "after_cap": 1632,
+    "train": 1142,
+    "val": 245,
+    "test": 245
+  },
+  "train_real_by_class": {
+    "cymodocea_rotundata": 104,
+    "cymodocea_serrulata": 58,
+    "enhalus_acoroides": 280,
+    "halodule_pinifolia": 53,
+    "halodule_uninervis": 243,
+    "halophila_minor": 16,
+    "halophila_ovalis": 280,
+    "syringodium_isoetifolium": 108
+  },
+  "val_by_class": {
+    "cymodocea_rotundata": 23,
+    "cymodocea_serrulata": 13,
+    "enhalus_acoroides": 60,
+    "halodule_pinifolia": 11,
+    "halodule_uninervis": 52,
+    "halophila_minor": 3,
+    "halophila_ovalis": 60,
+    "syringodium_isoetifolium": 23
+  },
+  "test_by_class": {
+    "cymodocea_rotundata": 22,
+    "cymodocea_serrulata": 13,
+    "enhalus_acoroides": 60,
+    "halodule_pinifolia": 11,
+    "halodule_uninervis": 52,
+    "halophila_minor": 4,
+    "halophila_ovalis": 60,
+    "syringodium_isoetifolium": 23
+  },
+  "test_rows_counted": 245,
+  "test_rows_loaded": 0,
+  "test_access": {
+    "accessed": false,
+    "decision": "locked (D-012/D-013)"
+  },
+  "test_note": "Test rows counted from the frozen manifest only; no test image opened.",
+  "decisions_cited": [
+    "D-012",
+    "D-013"
+  ],
+  "selection_rule": "decision == 'selected' and split in {'train','val'}",
+  "order_replay": {
+    "used": true,
+    "purpose": "recover Phase 1 train order so base augmentation reproduces exactly",
+    "membership_authority": "frozen manifest",
+    "membership_match": true
+  }
+}

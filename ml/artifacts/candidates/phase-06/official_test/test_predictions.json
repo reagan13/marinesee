@@ -1,0 +1,1964 @@
+{
+  "predictions": [
+    {
+      "accepted": false,
+      "confidence": 0.35568503921711064,
+      "correct": true,
+      "predicted": "cymodocea_rotundata",
+      "rel_path": "Cymodocea rotundata dataset/inaturalist/106786440_1_inat.jpg",
+      "true": "cymodocea_rotundata"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.3451743527025567,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Cymodocea rotundata dataset/inaturalist/122147318_1_inat.jpeg",
+      "true": "cymodocea_rotundata"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5418227286594225,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Cymodocea rotundata dataset/inaturalist/144379389_1_inat.jpeg",
+      "true": "cymodocea_rotundata"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.4071343570753074,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Cymodocea rotundata dataset/inaturalist/146352760_1_inat.jpeg",
+      "true": "cymodocea_rotundata"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.38144669352529265,
+      "correct": true,
+      "predicted": "cymodocea_rotundata",
+      "rel_path": "Cymodocea rotundata dataset/inaturalist/171771645_1_inat.jpg",
+      "true": "cymodocea_rotundata"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.7144706570373789,
+      "correct": true,
+      "predicted": "cymodocea_rotundata",
+      "rel_path": "Cymodocea rotundata dataset/inaturalist/20325466_1_inat.jpeg",
+      "true": "cymodocea_rotundata"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.456114278814096,
+      "correct": false,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Cymodocea rotundata dataset/inaturalist/249944528_3_inat.jpeg",
+      "true": "cymodocea_rotundata"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5225528407661953,
+      "correct": false,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Cymodocea rotundata dataset/inaturalist/289832358_2_inat.jpg",
+      "true": "cymodocea_rotundata"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.3942825302211735,
+      "correct": true,
+      "predicted": "cymodocea_rotundata",
+      "rel_path": "Cymodocea rotundata dataset/inaturalist/305211954_1_inat.jpg",
+      "true": "cymodocea_rotundata"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.48931987451035364,
+      "correct": false,
+      "predicted": "syringodium_isoetifolium",
+      "rel_path": "Cymodocea rotundata dataset/inaturalist/320991767_1_inat.jpg",
+      "true": "cymodocea_rotundata"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.7575546817676623,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Cymodocea rotundata dataset/inaturalist/329557893_1_inat.jpg",
+      "true": "cymodocea_rotundata"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.2828570652435133,
+      "correct": true,
+      "predicted": "cymodocea_rotundata",
+      "rel_path": "Cymodocea rotundata dataset/inaturalist/332259262_4_inat.jpg",
+      "true": "cymodocea_rotundata"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.3200456794204144,
+      "correct": true,
+      "predicted": "cymodocea_rotundata",
+      "rel_path": "Cymodocea rotundata dataset/inaturalist/333541195_3_inat.jpg",
+      "true": "cymodocea_rotundata"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.3265554186680383,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Cymodocea rotundata dataset/inaturalist/333541195_4_inat.jpg",
+      "true": "cymodocea_rotundata"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5741813333930261,
+      "correct": false,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Cymodocea rotundata dataset/inaturalist/333690728_1_inat.jpg",
+      "true": "cymodocea_rotundata"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.4950990603448527,
+      "correct": true,
+      "predicted": "cymodocea_rotundata",
+      "rel_path": "Cymodocea rotundata dataset/inaturalist/341897123_2_inat.jpg",
+      "true": "cymodocea_rotundata"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.7363965495101706,
+      "correct": false,
+      "predicted": "syringodium_isoetifolium",
+      "rel_path": "Cymodocea rotundata dataset/inaturalist/348485016_2_inat.jpg",
+      "true": "cymodocea_rotundata"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.39940418070295247,
+      "correct": false,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Cymodocea rotundata dataset/inaturalist/348485016_5_inat.jpg",
+      "true": "cymodocea_rotundata"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5847261874588847,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Cymodocea rotundata dataset/inaturalist/36063983_1_inat.jpeg",
+      "true": "cymodocea_rotundata"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.6102662209971781,
+      "correct": false,
+      "predicted": "syringodium_isoetifolium",
+      "rel_path": "Cymodocea rotundata dataset/inaturalist/36063983_2_inat.jpeg",
+      "true": "cymodocea_rotundata"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.35666854554542127,
+      "correct": true,
+      "predicted": "cymodocea_rotundata",
+      "rel_path": "Cymodocea rotundata dataset/inaturalist/388420356_1_inat.jpg",
+      "true": "cymodocea_rotundata"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.3096312792200697,
+      "correct": false,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Cymodocea rotundata dataset/inaturalist/60562225_1_inat.jpg",
+      "true": "cymodocea_rotundata"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.6643668484290502,
+      "correct": false,
+      "predicted": "syringodium_isoetifolium",
+      "rel_path": "Cymodocea serrulata dataset (all)/inaturalist/127472985_1_inat.jpg",
+      "true": "cymodocea_serrulata"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5576463832628771,
+      "correct": false,
+      "predicted": "cymodocea_rotundata",
+      "rel_path": "Cymodocea serrulata dataset (all)/inaturalist/143193621_1_inat.jpeg",
+      "true": "cymodocea_serrulata"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.44909400079923006,
+      "correct": true,
+      "predicted": "cymodocea_serrulata",
+      "rel_path": "Cymodocea serrulata dataset (all)/inaturalist/144344560_2_inat.jpeg",
+      "true": "cymodocea_serrulata"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.7549490126115016,
+      "correct": false,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Cymodocea serrulata dataset (all)/inaturalist/154418693_1_inat.jpg",
+      "true": "cymodocea_serrulata"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.7117881900505661,
+      "correct": true,
+      "predicted": "cymodocea_serrulata",
+      "rel_path": "Cymodocea serrulata dataset (all)/inaturalist/187753021_1_inat.jpeg",
+      "true": "cymodocea_serrulata"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.35272963985939143,
+      "correct": false,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Cymodocea serrulata dataset (all)/inaturalist/190104357_1_inat.jpeg",
+      "true": "cymodocea_serrulata"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.6717996122862901,
+      "correct": false,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Cymodocea serrulata dataset (all)/inaturalist/192218287_1_inat.jpeg",
+      "true": "cymodocea_serrulata"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.4633402594770088,
+      "correct": false,
+      "predicted": "cymodocea_rotundata",
+      "rel_path": "Cymodocea serrulata dataset (all)/inaturalist/203595292_1_inat.jpeg",
+      "true": "cymodocea_serrulata"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.464582789528133,
+      "correct": false,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Cymodocea serrulata dataset (all)/inaturalist/207544412_1_inat.jpeg",
+      "true": "cymodocea_serrulata"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.3047816048014902,
+      "correct": true,
+      "predicted": "cymodocea_serrulata",
+      "rel_path": "Cymodocea serrulata dataset (all)/inaturalist/209243316_1_inat.jpeg",
+      "true": "cymodocea_serrulata"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.41597130899038803,
+      "correct": true,
+      "predicted": "cymodocea_serrulata",
+      "rel_path": "Cymodocea serrulata dataset (all)/inaturalist/325307674_8_inat.jpg",
+      "true": "cymodocea_serrulata"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.2659347761713706,
+      "correct": true,
+      "predicted": "cymodocea_serrulata",
+      "rel_path": "Cymodocea serrulata dataset (all)/inaturalist/358934543_1_inat.jpg",
+      "true": "cymodocea_serrulata"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.9748114559987632,
+      "correct": true,
+      "predicted": "cymodocea_serrulata",
+      "rel_path": "Cymodocea serrulata dataset (all)/inaturalist/394711218_4_inat.jpg",
+      "true": "cymodocea_serrulata"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.7122226118442543,
+      "correct": true,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/129548978_3_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.3369448321538345,
+      "correct": false,
+      "predicted": "cymodocea_rotundata",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/14015213_1_inat.jpeg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.361611154731931,
+      "correct": true,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/14015213_2_inat.jpeg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.3805530776678322,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/144060186_13_inat.jpeg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.6134752502922197,
+      "correct": true,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/145276256_1_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.4582212012192259,
+      "correct": false,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/149565727_1_inat.jpeg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.47752226817965476,
+      "correct": true,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/151228757_1_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.317483207745192,
+      "correct": false,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/166491321_2_inat.jpeg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.6518765366084645,
+      "correct": true,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/175228272_3_inat.jpeg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.3746400278096116,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/175666088_6_inat.jpeg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.6021899597311806,
+      "correct": true,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/179353240_2_inat.jpeg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5355031048131673,
+      "correct": true,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/18003348_1_inat.jpeg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.333354169578154,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/180561376_2_inat.jpeg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5998469809143067,
+      "correct": true,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/189607081_1_inat.jpeg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.2552155992645986,
+      "correct": false,
+      "predicted": "halodule_pinifolia",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/202054740_1_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5603408043320723,
+      "correct": true,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/216979881_1_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.4974476148160241,
+      "correct": true,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/218370797_1_inat.jpeg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5804751708527517,
+      "correct": false,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/238028804_1_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.3374587737101984,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/240309628_2_inat.jpeg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.562467332461352,
+      "correct": true,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/240309628_3_inat.jpeg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.3509191172866174,
+      "correct": true,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/246766776_1_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.40514699174949226,
+      "correct": false,
+      "predicted": "cymodocea_rotundata",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/248557118_1_inat.jpeg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.6833286512895582,
+      "correct": false,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/252488188_6_inat.jpeg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.399747365118494,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/254631397_1_inat.jpeg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.4531617308927821,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/260309866_1_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.44908664196689957,
+      "correct": false,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/263022004_1_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.6180857704684829,
+      "correct": true,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/263111853_1_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.4625909664353641,
+      "correct": false,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/265681020_1_inat.jpeg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.4764130040498566,
+      "correct": true,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/268344946_1_inat.jpeg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5283160891368023,
+      "correct": true,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/284734476_1_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5743618348750623,
+      "correct": true,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/292857824_1_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.3946300461524378,
+      "correct": false,
+      "predicted": "cymodocea_rotundata",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/303860499_2_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5535065274438667,
+      "correct": true,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/306006832_1_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.555470681033492,
+      "correct": true,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/306006911_1_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.43754922704474103,
+      "correct": true,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/307292837_1_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.7028015799387227,
+      "correct": true,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/307469267_3_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.33702149076536636,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/307469267_5_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5611965630619733,
+      "correct": true,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/316514024_1_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.42846967114642,
+      "correct": true,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/326163080_1_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.6261180956755094,
+      "correct": true,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/328622372_2_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5958314356058136,
+      "correct": false,
+      "predicted": "syringodium_isoetifolium",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/330846955_1_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.3252133549236451,
+      "correct": true,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/335368624_1_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.42196669412844756,
+      "correct": true,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/341130570_1_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.4589669797373443,
+      "correct": false,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/346698490_1_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5935740868418683,
+      "correct": true,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/351022673_3_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.7750902373789248,
+      "correct": true,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/355439228_1_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.688552695738982,
+      "correct": false,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/358280231_1_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5146577462190081,
+      "correct": true,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/358935898_1_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.4399390186156711,
+      "correct": true,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/361900623_1_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.4649209946683031,
+      "correct": true,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/373899491_1_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.36919411786459655,
+      "correct": false,
+      "predicted": "syringodium_isoetifolium",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/376052873_1_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5497965704707004,
+      "correct": true,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/376185182_1_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.571169193103585,
+      "correct": true,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/376873730_1_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.41652213229404594,
+      "correct": true,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/386857995_1_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5112701596247511,
+      "correct": false,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/391334141_1_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.4113019762457528,
+      "correct": true,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/39759203_1_inat.jpeg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.3504860743034106,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/56488299_7_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.378739519581821,
+      "correct": true,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/67770657_3_inat.jpeg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.30886583098226267,
+      "correct": false,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/71193419_2_inat.png",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.3513301460270762,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Enhalus acoroides dataset (all)/inaturalist/93488967_2_inat.jpg",
+      "true": "enhalus_acoroides"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.4256801945174544,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halodule pinifolia dataset (all)/inaturalist/126404914_4_inat.jpg",
+      "true": "halodule_pinifolia"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5248442609603107,
+      "correct": false,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halodule pinifolia dataset (all)/inaturalist/276837902_1_inat.jpg",
+      "true": "halodule_pinifolia"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.9822505006173307,
+      "correct": true,
+      "predicted": "halodule_pinifolia",
+      "rel_path": "Halodule pinifolia dataset (all)/inaturalist/28784598_4_inat.jpg",
+      "true": "halodule_pinifolia"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.3358281767027144,
+      "correct": false,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Halodule pinifolia dataset (all)/inaturalist/28784598_5_inat.jpg",
+      "true": "halodule_pinifolia"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.8597788215157742,
+      "correct": true,
+      "predicted": "halodule_pinifolia",
+      "rel_path": "Halodule pinifolia dataset (all)/inaturalist/301424270_2_inat.jpg",
+      "true": "halodule_pinifolia"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.9426831475569231,
+      "correct": true,
+      "predicted": "halodule_pinifolia",
+      "rel_path": "Halodule pinifolia dataset (all)/inaturalist/325972571_3_inat.jpg",
+      "true": "halodule_pinifolia"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.3240580569052759,
+      "correct": false,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Halodule pinifolia dataset (all)/inaturalist/33632985_1_inat.jpg",
+      "true": "halodule_pinifolia"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.9585996925936501,
+      "correct": true,
+      "predicted": "halodule_pinifolia",
+      "rel_path": "Halodule pinifolia dataset (all)/inaturalist/33633152_3_inat.jpg",
+      "true": "halodule_pinifolia"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5533277077391404,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halodule pinifolia dataset (all)/inaturalist/35637390_1_inat.jpg",
+      "true": "halodule_pinifolia"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5344702034217476,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halodule pinifolia dataset (all)/inaturalist/368283002_1_inat.jpg",
+      "true": "halodule_pinifolia"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.4204217624434568,
+      "correct": true,
+      "predicted": "halodule_pinifolia",
+      "rel_path": "Halodule pinifolia dataset (all)/inaturalist/61333018_1_inat.jpg",
+      "true": "halodule_pinifolia"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.28742522539977483,
+      "correct": false,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/100367447_1_inat.jpeg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.604305407230912,
+      "correct": true,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/101818050_1_inat.jpg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.6337028938779989,
+      "correct": false,
+      "predicted": "syringodium_isoetifolium",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/102234970_1_inat.jpg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.503030265739051,
+      "correct": true,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/121832681_1_inat.jpeg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.803809326261112,
+      "correct": true,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/134275493_1_inat.jpeg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.3298400389832355,
+      "correct": true,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/14350111_1_inat.jpeg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5601066597770392,
+      "correct": true,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/163922041_1_inat.jpg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.4962634612917363,
+      "correct": true,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/169404062_1_inat.jpeg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.4312567258889705,
+      "correct": false,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/169404062_2_inat.jpeg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.61648732610229,
+      "correct": false,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/188880816_1_inat.jpeg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.32781919916877456,
+      "correct": true,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/189282647_1_inat.jpeg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5111085104039923,
+      "correct": true,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/191253388_2_inat.jpeg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.33436305357566165,
+      "correct": false,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/194334445_3_inat.jpg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.4852367907743753,
+      "correct": false,
+      "predicted": "syringodium_isoetifolium",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/194874310_1_inat.jpeg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5205867932680915,
+      "correct": false,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/195366925_1_inat.jpeg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.6445130664138852,
+      "correct": false,
+      "predicted": "cymodocea_serrulata",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/203317311_1_inat.jpg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.3688216291900478,
+      "correct": false,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/20802195_1_inat.jpeg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5275613882523528,
+      "correct": true,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/214300933_1_inat.jpeg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.8989027381900279,
+      "correct": false,
+      "predicted": "halodule_pinifolia",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/238041796_1_inat.jpeg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.4691987183958622,
+      "correct": false,
+      "predicted": "syringodium_isoetifolium",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/259610446_1_inat.jpeg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.30053366471025916,
+      "correct": false,
+      "predicted": "cymodocea_rotundata",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/259611863_1_inat.jpeg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5055943730057441,
+      "correct": true,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/27458160_14_inat.jpg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.48044730132342695,
+      "correct": true,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/27458160_7_inat.jpg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.3945472253089552,
+      "correct": false,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/27458160_8_inat.jpg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.42590082790648165,
+      "correct": true,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/292964958_1_inat.jpg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.3773927792121956,
+      "correct": false,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/305510675_3_inat.jpg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.4417465548822393,
+      "correct": true,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/307697860_1_inat.jpg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.48441990048920186,
+      "correct": true,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/315226015_3_inat.jpg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.39363866415242854,
+      "correct": true,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/315226015_7_inat.jpg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5403645876068313,
+      "correct": true,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/325023432_1_inat.jpg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.368293504355743,
+      "correct": true,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/325116933_1_inat.jpg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5381357218043363,
+      "correct": true,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/325517608_1_inat.jpg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.4006378461735924,
+      "correct": true,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/332259986_1_inat.jpg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.6141231761881595,
+      "correct": true,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/3333842_3_inat.jpg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5390074302315001,
+      "correct": true,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/333732776_1_inat.jpg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.3295356441605865,
+      "correct": false,
+      "predicted": "syringodium_isoetifolium",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/336835078_2_inat.jpg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5283315290960289,
+      "correct": true,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/337135661_3_inat.jpg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.47476673240722056,
+      "correct": false,
+      "predicted": "syringodium_isoetifolium",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/343100434_2_inat.jpg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.46194822980494804,
+      "correct": false,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/346784816_1_inat.jpg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5457573105479133,
+      "correct": true,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/348966380_1_inat.jpg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.4501603470216993,
+      "correct": false,
+      "predicted": "halodule_pinifolia",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/348966380_2_inat.jpg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.6789708008445771,
+      "correct": true,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/353244970_2_inat.jpg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.2892866348128162,
+      "correct": false,
+      "predicted": "cymodocea_rotundata",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/355017659_1_inat.jpg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.45994522787647063,
+      "correct": true,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/363335671_2_inat.jpg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.3088383617282524,
+      "correct": false,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/363335671_3_inat.jpg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.49833744239239464,
+      "correct": true,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/367381032_1_inat.jpg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5507117435415835,
+      "correct": true,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/367381032_2_inat.jpg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.33796601708496915,
+      "correct": true,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/372777554_1_inat.jpg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.7766162734828898,
+      "correct": false,
+      "predicted": "cymodocea_rotundata",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/376319387_1_inat.jpg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.7379094896020678,
+      "correct": false,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/389308615_1_inat.jpg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.3673881206454669,
+      "correct": true,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/394710719_5_inat.jpg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.42305994213818693,
+      "correct": true,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halodule uninervis dataset (all)/inaturalist/99877751_1_inat.jpeg",
+      "true": "halodule_uninervis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.37242839127597976,
+      "correct": false,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Halophila minor dataset (all)/inaturalist/115358420_1_inat.jpeg",
+      "true": "halophila_minor"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.4250879640438665,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halophila minor dataset (all)/inaturalist/125132942_1_inat.jpeg",
+      "true": "halophila_minor"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.4886012889131767,
+      "correct": false,
+      "predicted": "cymodocea_rotundata",
+      "rel_path": "Halophila minor dataset (all)/inaturalist/152599382_1_inat.jpg",
+      "true": "halophila_minor"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.382545386806473,
+      "correct": false,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halophila minor dataset (all)/inaturalist/98965319_1_inat.jpeg",
+      "true": "halophila_minor"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.3245363890791918,
+      "correct": false,
+      "predicted": "syringodium_isoetifolium",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/100743465_2_inat.jpeg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5294717956537817,
+      "correct": true,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/101089513_1_inat.jpeg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.8068371482324115,
+      "correct": false,
+      "predicted": "cymodocea_serrulata",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/10136532_1_inat.jpeg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.3757802576445957,
+      "correct": true,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/107015264_1_inat.jpg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.31949794476845145,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/113849006_2_inat.jpeg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.7190099699322764,
+      "correct": false,
+      "predicted": "halodule_pinifolia",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/11894307_2_inat.jpg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.9035282576330536,
+      "correct": true,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/120929221_1_inat.jpg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.6166503886177476,
+      "correct": true,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/127181020_1_inat.jpeg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.3918899095862008,
+      "correct": true,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/131028252_1_inat.jpeg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.30148396854390236,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/133704230_2_inat.jpg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.3516626699747176,
+      "correct": false,
+      "predicted": "halodule_pinifolia",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/136651808_1_inat.jpeg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.3460179878427469,
+      "correct": false,
+      "predicted": "cymodocea_rotundata",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/144060197_9_inat.jpeg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.343025840284086,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/145554566_1_inat.jpeg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.41401487302919265,
+      "correct": false,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/149106862_10_inat.jpeg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.6214715568740079,
+      "correct": true,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/149106862_5_inat.jpeg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.35189878942288755,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/149802730_1_inat.jpg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5323277767080892,
+      "correct": false,
+      "predicted": "syringodium_isoetifolium",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/150655305_2_inat.jpeg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.6548693367663758,
+      "correct": true,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/151407153_3_inat.jpeg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.676688352617698,
+      "correct": true,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/152366990_3_inat.jpeg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.34953668976988467,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/153511373_1_inat.jpg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.47055991793763824,
+      "correct": true,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/155001644_1_inat.jpg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.51175715353417,
+      "correct": true,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/159421114_1_inat.jpeg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.6489456399237608,
+      "correct": true,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/166360184_4_inat.jpeg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.9083401128005903,
+      "correct": true,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/166533490_2_inat.jpg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.6112394809996998,
+      "correct": true,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/169272468_1_inat.jpg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.619367278431546,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/174647492_2_inat.jpeg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.4244042685198106,
+      "correct": false,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/175666125_1_inat.jpeg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.7719512814445495,
+      "correct": true,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/186225980_1_inat.jpeg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5560821999858797,
+      "correct": true,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/187462254_1_inat.jpeg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.3765037755123952,
+      "correct": false,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/19192317_2_inat.jpg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.33350299310411574,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/19727150_1_inat.jpg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.33221887950167467,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/201234615_1_inat.jpg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.6476261721760065,
+      "correct": true,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/21109623_1_inat.jpeg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.779431451304318,
+      "correct": true,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/234815776_1_inat.jpeg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5286515923511992,
+      "correct": false,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/31722728_1_inat.jpeg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5754937193962083,
+      "correct": true,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/3186_1_inat.jpg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.6222813993509204,
+      "correct": false,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/334287895_1_inat.jpg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.8450558717307326,
+      "correct": true,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/33633071_1_inat.jpg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5515670059411126,
+      "correct": true,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/33943458_3_inat.jpg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.7235597145700423,
+      "correct": true,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/34686019_2_inat.jpeg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.6213702005795853,
+      "correct": true,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/34767729_1_inat.jpeg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.3583905312947055,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/34767729_2_inat.jpeg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.6892018419965491,
+      "correct": true,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/35637408_1_inat.jpg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.3374509085465416,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/36160814_1_inat.jpg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5148252058473916,
+      "correct": false,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/361812658_1_inat.jpg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5386566623413047,
+      "correct": true,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/39784288_23_inat.jpeg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.3387338507279295,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/40806784_1_inat.jpeg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.555465328162065,
+      "correct": true,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/43264962_2_inat.jpeg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.706154161841841,
+      "correct": true,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/43274847_1_inat.jpeg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.34850415528850753,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/45545805_1_inat.jpg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.372317984263177,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/46193644_1_inat.jpg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.2852064909708152,
+      "correct": false,
+      "predicted": "cymodocea_rotundata",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/4976896_1_inat.jpg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.9839100629853555,
+      "correct": false,
+      "predicted": "halodule_pinifolia",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/61426326_1_inat.jpg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5450236040491182,
+      "correct": true,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/64506590_1_inat.jpeg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.6378520802797472,
+      "correct": true,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/65323126_3_inat.jpeg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.4272702674683894,
+      "correct": false,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/66690696_3_inat.jpeg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.337936608788441,
+      "correct": false,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/68480923_3_inat.jpeg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.6355224400674501,
+      "correct": true,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/74913470_1_inat.jpeg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.43583464202408784,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/94914039_1_inat.jpeg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.38601432804677344,
+      "correct": true,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Halophila ovalis dataset (all)/inaturalist/9687758_1_inat.jpeg",
+      "true": "halophila_ovalis"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.46173110595890576,
+      "correct": false,
+      "predicted": "cymodocea_serrulata",
+      "rel_path": "Syringodium isoetifolium dataset (all)/inaturalist/105092359_2_inat.jpg",
+      "true": "syringodium_isoetifolium"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.7050494457014012,
+      "correct": true,
+      "predicted": "syringodium_isoetifolium",
+      "rel_path": "Syringodium isoetifolium dataset (all)/inaturalist/110679443_15_inat.jpeg",
+      "true": "syringodium_isoetifolium"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5430462208183797,
+      "correct": true,
+      "predicted": "syringodium_isoetifolium",
+      "rel_path": "Syringodium isoetifolium dataset (all)/inaturalist/161939289_2_inat.jpeg",
+      "true": "syringodium_isoetifolium"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.4613814278787703,
+      "correct": false,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Syringodium isoetifolium dataset (all)/inaturalist/166419261_1_inat.jpg",
+      "true": "syringodium_isoetifolium"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.4673160685001984,
+      "correct": true,
+      "predicted": "syringodium_isoetifolium",
+      "rel_path": "Syringodium isoetifolium dataset (all)/inaturalist/195054562_1_inat.jpeg",
+      "true": "syringodium_isoetifolium"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.874169339298395,
+      "correct": true,
+      "predicted": "syringodium_isoetifolium",
+      "rel_path": "Syringodium isoetifolium dataset (all)/inaturalist/1981_1_inat.jpg",
+      "true": "syringodium_isoetifolium"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.35263319638855567,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Syringodium isoetifolium dataset (all)/inaturalist/209243318_1_inat.jpeg",
+      "true": "syringodium_isoetifolium"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.7623075730316031,
+      "correct": false,
+      "predicted": "halodule_pinifolia",
+      "rel_path": "Syringodium isoetifolium dataset (all)/inaturalist/217496471_1_inat.jpeg",
+      "true": "syringodium_isoetifolium"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5213876641000389,
+      "correct": false,
+      "predicted": "cymodocea_serrulata",
+      "rel_path": "Syringodium isoetifolium dataset (all)/inaturalist/222819671_1_inat.jpg",
+      "true": "syringodium_isoetifolium"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.25968445733135387,
+      "correct": false,
+      "predicted": "cymodocea_rotundata",
+      "rel_path": "Syringodium isoetifolium dataset (all)/inaturalist/233410860_1_inat.jpeg",
+      "true": "syringodium_isoetifolium"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.3923694215936283,
+      "correct": false,
+      "predicted": "halophila_ovalis",
+      "rel_path": "Syringodium isoetifolium dataset (all)/inaturalist/243573199_1_inat.jpeg",
+      "true": "syringodium_isoetifolium"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.7812867707038991,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Syringodium isoetifolium dataset (all)/inaturalist/249960899_1_inat.jpg",
+      "true": "syringodium_isoetifolium"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.3414021028065407,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Syringodium isoetifolium dataset (all)/inaturalist/252194052_2_inat.jpeg",
+      "true": "syringodium_isoetifolium"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.6656901829460071,
+      "correct": false,
+      "predicted": "cymodocea_rotundata",
+      "rel_path": "Syringodium isoetifolium dataset (all)/inaturalist/252670843_1_inat.jpeg",
+      "true": "syringodium_isoetifolium"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.2704933549660762,
+      "correct": false,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Syringodium isoetifolium dataset (all)/inaturalist/294284890_2_inat.jpg",
+      "true": "syringodium_isoetifolium"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.42164533137583377,
+      "correct": false,
+      "predicted": "enhalus_acoroides",
+      "rel_path": "Syringodium isoetifolium dataset (all)/inaturalist/314055467_1_inat.jpg",
+      "true": "syringodium_isoetifolium"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.4024165095190353,
+      "correct": false,
+      "predicted": "cymodocea_rotundata",
+      "rel_path": "Syringodium isoetifolium dataset (all)/inaturalist/330855663_1_inat.jpg",
+      "true": "syringodium_isoetifolium"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.6892435330780129,
+      "correct": false,
+      "predicted": "cymodocea_serrulata",
+      "rel_path": "Syringodium isoetifolium dataset (all)/inaturalist/333558832_1_inat.jpg",
+      "true": "syringodium_isoetifolium"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.3947562239818453,
+      "correct": true,
+      "predicted": "syringodium_isoetifolium",
+      "rel_path": "Syringodium isoetifolium dataset (all)/inaturalist/337083227_5_inat.jpg",
+      "true": "syringodium_isoetifolium"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5081533866856457,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Syringodium isoetifolium dataset (all)/inaturalist/340607880_1_inat.jpg",
+      "true": "syringodium_isoetifolium"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.5264272256932121,
+      "correct": false,
+      "predicted": "halodule_uninervis",
+      "rel_path": "Syringodium isoetifolium dataset (all)/inaturalist/358024445_1_inat.jpg",
+      "true": "syringodium_isoetifolium"
+    },
+    {
+      "accepted": false,
+      "confidence": 0.32165657810376963,
+      "correct": true,
+      "predicted": "syringodium_isoetifolium",
+      "rel_path": "Syringodium isoetifolium dataset (all)/inaturalist/39695622_1_inat.jpeg",
+      "true": "syringodium_isoetifolium"
+    },
+    {
+      "accepted": true,
+      "confidence": 0.9298234501264764,
+      "correct": true,
+      "predicted": "syringodium_isoetifolium",
+      "rel_path": "Syringodium isoetifolium dataset (all)/inaturalist/99182022_1_inat.jpeg",
+      "true": "syringodium_isoetifolium"
+    }
+  ]
+}

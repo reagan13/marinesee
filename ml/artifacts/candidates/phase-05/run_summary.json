@@ -1,0 +1,89 @@
+{
+  "schema_version": "phase5-1.0",
+  "phase": "phase-05-svm-optimization",
+  "owner": "Agent 5",
+  "decision": "D-015 (Phase 5 authorization)",
+  "date": "2026-11-18",
+  "started_at": "2026-11-18T20:35:33Z",
+  "finished_at": "2026-11-18T20:36:18Z",
+  "commit": "4189a49a41b99ce345230cfa720020f7aa4654d8",
+  "branch": "main",
+  "data_root": "D:\\pepot\\marinesee\\assets\\species\\Seagrass",
+  "command": "D:\\pepot\\marinesee\\.venv\\Scripts\\python.exe -m ml.experiments.seagrass_ml.svm.run_phase5 --run-all",
+  "feature_version": "v3",
+  "feature_length": 156,
+  "augmentation_control": "A2_current",
+  "candidate_count": 65,
+  "control_id": "S0_control_rbf_C100_g0.01_none",
+  "winner_id": "S0_control_rbf_C100_g0.01_none",
+  "winner_params": {
+    "kernel": "rbf",
+    "C": 100.0,
+    "gamma": 0.01,
+    "class_weight": null
+  },
+  "control_metrics": {
+    "val_accuracy": 0.5387755102040817,
+    "val_macro_f1": 0.47443749645258915,
+    "gap_macro_f1": 0.5255625035474109
+  },
+  "winner_metrics": {
+    "val_accuracy": 0.5387755102040817,
+    "val_macro_f1": 0.47443749645258915,
+    "gap_macro_f1": 0.5255625035474109
+  },
+  "delta_macro_f1": 0.0,
+  "delta_accuracy": 0.0,
+  "materially_better": false,
+  "stability_ok": true,
+  "promote": false,
+  "no_improvement": true,
+  "threshold": {
+    "retake_threshold": 0.44,
+    "retake_rule": "best accepted accuracy with coverage >= 0.50",
+    "study_line_met": false,
+    "val_accepted_accuracy": 0.6549295774647887,
+    "val_accepted_coverage": 0.5795918367346938,
+    "val_accepted": 142,
+    "fit_scope": "validation only"
+  },
+  "test_access": {
+    "accessed": false,
+    "decision": "locked (D-012/D-015)",
+    "note": "Test rows counted from the manifest only; no test image opened, loaded, featurized, or scored."
+  },
+  "test_rows_counted": 245,
+  "test_rows_loaded": 0,
+  "all_checks_pass": true,
+  "failed_checks": [],
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.5.4",
+    "sklearn": "1.9.1",
+    "skimage": "0.26.0",
+    "scipy": "1.18.1",
+    "PIL": "12.3.0",
+    "joblib": "1.6.0",
+    "tqdm": "4.70.1"
+  },
+  "artifacts": {
+    "search_space": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-05\\search_space.json",
+    "search_results": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-05\\search_results.json",
+    "comparison": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-05\\comparison.json",
+    "checks": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-05\\checks.json",
+    "manifest_binding": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-05\\manifest_binding.json",
+    "winner": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-05\\winner",
+    "report": "D:\\pepot\\marinesee\\reports\\PHASE_5_SVM_OPTIMIZATION.md"
+  },
+  "reports": {
+    "report": "D:\\pepot\\marinesee\\reports\\PHASE_5_SVM_OPTIMIZATION.md",
+    "copy": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-05\\phase5_report.md",
+    "handoff": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-05\\handoff.md",
+    "log_row": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-05\\experiment_log_row.md",
+    "log_rows": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-05\\experiment_log_rows.md",
+    "all_checks_pass": true,
+    "status": "COMPLETE (pending review)",
+    "winner": "S0_control_rbf_C100_g0.01_none"
+  }
+}

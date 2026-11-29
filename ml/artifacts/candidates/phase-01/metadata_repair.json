@@ -1,0 +1,47 @@
+{
+  "kind": "metadata_repair",
+  "timestamp": "2026-11-18T15:52:42Z",
+  "script": "ml/experiments/seagrass_ml/baseline/repair_metadata.py",
+  "rationale": "D-010 authorizes one test access; metadata-only repair avoids a second test scoring.",
+  "fixes": {
+    "counts.n_train_real": {
+      "from": 8,
+      "to": 1142
+    },
+    "recorded_at": {
+      "from": "2026-11-18T14:37:42Z",
+      "to": "2026-11-18T14:57:42Z"
+    },
+    "started_at": "2026-11-18T14:42:04Z",
+    "finished_at": "2026-11-18T14:57:42Z",
+    "test_metrics.authorization": {
+      "from": null,
+      "to": "D-010"
+    },
+    "split_fingerprint": "54502bc7fa7bac17ad75086fa685477cab1cd1489d36946451ea473f741127cf"
+  },
+  "proof_unchanged": {
+    "model_path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-01\\svm_seagrass_phase01.joblib",
+    "model_sha256_before": "268db1ebf5311568ab854c14efb0f26b631443215fa628d5c8f9e35db6ae8008",
+    "model_sha256_after": "268db1ebf5311568ab854c14efb0f26b631443215fa628d5c8f9e35db6ae8008",
+    "metric_fingerprint_before": "c2b36aa3536594bdb61727444a46b59a7b6887687b113e2c68b59b5af4fd13b6",
+    "metric_fingerprint_after": "c2b36aa3536594bdb61727444a46b59a7b6887687b113e2c68b59b5af4fd13b6",
+    "manifest_sha256": "6c073420a9f086e56c3df2e31a9cf8262129ef821135a240f474e32360a3eba8"
+  },
+  "schema_validation": {
+    "run_record": {
+      "valid": true,
+      "errors": []
+    },
+    "metrics": {
+      "valid": true,
+      "errors": []
+    },
+    "provenance": {
+      "valid": true,
+      "errors": []
+    }
+  },
+  "schema_negative_test_failed_as_expected": true,
+  "baseline_comparison_all_pass": true
+}

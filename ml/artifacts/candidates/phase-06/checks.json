@@ -1,0 +1,122 @@
+{
+  "all_pass": true,
+  "checks": [
+    {
+      "detail": 4,
+      "name": "candidate_count",
+      "passed": true
+    },
+    {
+      "detail": [
+        "P2-C1_control_none",
+        "P3-A2_current",
+        "P4-F0_v3_control",
+        "P5-S0_control_rbf_C100_g0.01_none"
+      ],
+      "name": "all_approved_candidates_present",
+      "passed": true
+    },
+    {
+      "detail": {},
+      "name": "candidate_flags_empty",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "same_validation_manifest",
+      "passed": true
+    },
+    {
+      "detail": [
+        "P5-S0_control_rbf_C100_g0.01_none",
+        "P4-F0_v3_control",
+        "P3-A2_current",
+        "P2-C1_control_none"
+      ],
+      "name": "ranking_deterministic",
+      "passed": true
+    },
+    {
+      "detail": "P5-S0_control_rbf_C100_g0.01_none",
+      "name": "selected_matches_ranking",
+      "passed": true
+    },
+    {
+      "detail": "P5-S0_control_rbf_C100_g0.01_none",
+      "name": "selected_control",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "test_locked",
+      "passed": true
+    },
+    {
+      "detail": {
+        "blocked_by": "Separate written test-access authorization after this freeze.",
+        "runs_completed": 0,
+        "status": "PENDING"
+      },
+      "name": "official_test_pending",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "freeze_hash",
+      "passed": true
+    },
+    {
+      "detail": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-06\\frozen\\model.joblib",
+      "name": "frozen_model_exists",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "frozen_model_hash",
+      "passed": true
+    },
+    {
+      "detail": 0.44,
+      "name": "frozen_threshold",
+      "passed": true
+    },
+    {
+      "detail": [],
+      "name": "no_test_metrics",
+      "passed": true
+    },
+    {
+      "detail": [],
+      "name": "shared_ml_src_unchanged",
+      "passed": true
+    },
+    {
+      "detail": "D:\\pepot\\marinesee\\reports\\PHASE_6_SELECTION.md",
+      "name": "report_exists",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "report_selected_id",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "report_has_freeze_hash",
+      "passed": true
+    },
+    {
+      "detail": null,
+      "name": "report_test_pending",
+      "passed": true
+    },
+    {
+      "detail": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-06",
+      "name": "evidence_dir",
+      "passed": true
+    }
+  ],
+  "failed": [],
+  "phase": "phase-06-evaluation",
+  "schema_version": "phase6-1.0"
+}

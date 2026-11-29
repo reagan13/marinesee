@@ -1,0 +1,70 @@
+{
+  "counts": {
+    "augmented_copies": 525,
+    "test": 245,
+    "train_augmented": 1667,
+    "train_real": 1142,
+    "val": 245
+  },
+  "data_root": "D:\\pepot\\marinesee\\assets\\species\\Seagrass",
+  "default_model_preference": "v2 (unchanged; D-020)",
+  "environment": {
+    "joblib": "1.6.0",
+    "numpy": "2.5.4",
+    "python": "3.12.10",
+    "scikit-image": "0.26.0",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1"
+  },
+  "feature": {
+    "image_size": 256,
+    "length": 156,
+    "spec_sha256": "d9eacbf0a73058119891ad1113bfa271aa6f6cc2ef7950cc9da50bfa5fccaaee",
+    "version": "v3"
+  },
+  "manifest": {
+    "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-01\\split_manifest.json",
+    "sha256": "6c073420a9f086e56c3df2e31a9cf8262129ef821135a240f474e32360a3eba8",
+    "split_fingerprint": "54502bc7fa7bac17ad75086fa685477cab1cd1489d36946451ea473f741127cf"
+  },
+  "metrics": {
+    "test_accepted_accuracy": 0.6,
+    "test_accepted_coverage": 0.5918367346938775,
+    "test_accuracy": 0.49387755102040815,
+    "test_macro_f1": 0.40568956658440986,
+    "val_accuracy": 0.5387755102040817,
+    "val_macro_f1": 0.47443749645258915
+  },
+  "official_test": {
+    "accessed_at": "2026-11-18T21:37:16Z",
+    "checks_path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-06\\official_test\\official_test_checks.json",
+    "checks_sha256": "928f798144ce266b28cff131497e165463269937bb2236585c4ac44783094b7e",
+    "freeze_sha256": "461187652363f354e85762684775ccc15b470d6f7376287473cd179abe3770f4",
+    "metrics_path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-06\\official_test\\official_metrics.json",
+    "metrics_sha256": "7e3a921e6568f66175c49a02eaacb5881cdc732aa46ef56307bc65642ebddbd1"
+  },
+  "owner": "Agent 7",
+  "packaged_at": "2026-11-18T22:10:26Z",
+  "packaging_commit": "4189a49a41b99ce345230cfa720020f7aa4654d8",
+  "phase": "phase-07-integration",
+  "schema_version": "phase7-1.0",
+  "source": {
+    "freeze_sha256": "461187652363f354e85762684775ccc15b470d6f7376287473cd179abe3770f4",
+    "frozen_at": "2026-11-18T21:24:21Z",
+    "phase": "phase-06-evaluation",
+    "selected": "P5-S0_control_rbf_C100_g0.01_none",
+    "source_commit": "4189a49a41b99ce345230cfa720020f7aa4654d8"
+  },
+  "svm": {
+    "C": 100.0,
+    "class_weight": null,
+    "gamma": 0.01,
+    "kernel": "rbf",
+    "probability": true
+  },
+  "threshold": {
+    "fit_scope": "validation only",
+    "retake_threshold": 0.44,
+    "rule": "best accepted accuracy with coverage >= 0.50"
+  }
+}

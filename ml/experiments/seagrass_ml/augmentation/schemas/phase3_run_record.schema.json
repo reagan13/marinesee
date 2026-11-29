@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Phase 3 Run Record (phase-scoped, D-012/D-013; no test metrics)",
+  "type": "object",
+  "required": [
+    "schema_version", "experiment_id", "condition_id", "phase", "owner", "date",
+    "recorded_at", "started_at", "finished_at", "run_id", "commit", "data_root",
+    "manifest_sha256", "split_fingerprint", "seed", "feature_version", "feature_length",
+    "test_access_decision", "config", "changed_factor", "control_id", "command",
+    "environment", "counts", "copy_plan_summary", "validation_metrics", "train_metrics",
+    "confusion_matrix_val", "train_val_gap_macro_f1", "checks", "test_access",
+    "model_path", "runtime", "artifacts", "known_limitations", "status", "recommended_next_action"
+  ],
+  "not": {
+    "anyOf": [
+      {"required": ["test_metrics"]},
+      {"required": ["test_accuracy"]},
+      {"required": ["test_report"]},
+      {"required": ["confusion_matrix_test"]}
+    ]
+  },
+  "properties": {
+    "schema_version": {"type": "string"},
+    "experiment_id": {"type": "string"},
+    "condition_id": {"type": "string"},
+    "phase": {"type": "string", "const": "phase-03-augmentation"},
+    "owner": {"type": "string", "const": "Agent 3"},
+    "date": {"type": "string"},
+    "recorded_at": {"type": "string"},
+    "started_at": {"type": "string"},
+    "finished_at": {"type": "string"},
+    "run_id": {"type": "string"},
+    "commit": {"type": "string"},
+    "data_root": {"type": "string"},
+    "manifest_sha256": {"type": "string"},
+    "split_fingerprint": {"type": "string"},
+    "seed": {"type": "integer", "const": 42},
+    "feature_version": {"type": "string", "const": "v3"},
+    "feature_length": {"type": "integer", "const": 156},
+    "test_access_decision": {"type": "string", "const": "locked (D-012/D-013)"},
+    "config": {
+      "type": "object",
+      "required": ["condition", "best_params", "class_weight", "image_size", "copy_budget",
+                   "seed", "families", "tuning_metric", "probability"],
+      "properties": {
+        "condition": {"type": "object"},
+        "best_params": {"type": "object"},
+        "class_weight": {"type": ["null", "string"]},
+        "image_size": {"type": "integer", "const": 256},
+        "copy_budget": {"type": "integer"},
+        "seed": {"type": "integer", "const": 42},
+        "families": {"type": "object"},
+        "tuning_metric": {"type": "string"},
+        "probability": {"type": "boolean", "const": false}
+      }
+    },
+    "changed_factor": {"type": "string"},
+    "control_id": {"type": "string", "const": "A2_current"},
+    "command": {"type": "string"},
+    "environment": {"type": "object"},
+    "counts": {"type": "object"},
+    "copy_plan_summary": {"type": "object"},
+    "validation_metrics": {"$ref": "#/$defs/metrics"},
+    "train_metrics": {"$ref": "#/$defs/metrics"},
+    "confusion_matrix_val": {"type": "array"},
+    "train_val_gap_macro_f1": {"type": "number"},
+    "checks": {"type": "object"},
+    "test_access": {
+      "type": "object",
+      "required": ["accessed", "decision"],
+      "additionalProperties": false,
+      "properties": {
+        "accessed": {"const": false},
+        "decision": {"type": "string", "const": "locked (D-012/D-013)"}
+      }
+    },
+    "model_path": {"type": "string"},
+    "runtime": {"type": "object", "required": ["fit_seconds", "elapsed_seconds"]},
+    "artifacts": {"type": "object", "required": ["model", "metrics", "run_record", "val_confusion_matrix", "copy_plan"]},
+    "known_limitations": {"type": "array", "items": {"type": "string"}},
+    "status": {"type": "string", "const": "COMPLETE (pending review)"},
+    "recommended_next_action": {"type": "string"}
+  },
+  "$defs": {
+    "metrics": {
+      "type": "object",
+      "required": ["accuracy", "macro_f1", "per_class"],
+      "properties": {
+        "accuracy": {"type": "number"},
+        "macro_f1": {"type": "number"},
+        "per_class": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "required": ["precision", "recall", "f1", "support"]
+          }
+        }
+      }
+    }
+  }
+}

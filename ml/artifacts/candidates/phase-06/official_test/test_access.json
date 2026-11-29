@@ -1,0 +1,35 @@
+{
+  "accessed": true,
+  "accessed_at": "2026-11-18T21:37:16Z",
+  "commit": "4189a49a41b99ce345230cfa720020f7aa4654d8",
+  "decision": "D-018 (official test access)",
+  "feature_parity": {
+    "checked": 245,
+    "labels_checked": 8,
+    "max_abs_diff": 0.0,
+    "mismatches": [],
+    "pass": true,
+    "scope": "validation rows only; test rows not opened",
+    "seconds": 48.49043020000681
+  },
+  "feature_pipeline": "ml.src.preprocess.load_prepared -> ml.src.features.extract_vector(v3)",
+  "freeze_sha256": "461187652363f354e85762684775ccc15b470d6f7376287473cd179abe3770f4",
+  "model_sha256": "a38aa57811f16484aa0dafb7bb7dae75e83a4236196b7a13e1c033d58ab58f7c",
+  "operator": "Agent 6 (authorized by human project owner via D-018)",
+  "phase": "phase-06-evaluation",
+  "prohibited_after_access": [
+    "model change",
+    "feature change",
+    "threshold change",
+    "split or label change",
+    "second test run",
+    "post-test tuning"
+  ],
+  "runs_completed": 1,
+  "schema_version": "phase6-1.0",
+  "test_images_opened": 245,
+  "test_rows_in_manifest": 245,
+  "test_rows_loaded": 245,
+  "test_scored": true,
+  "x_test_sha256": "653a7a5fe78df7cfaebc8a469625a68311006b8e4ac672b278383b5922f83e74"
+}

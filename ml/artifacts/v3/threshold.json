@@ -1,0 +1,9 @@
+{
+  "retake_threshold": 0.44,
+  "retake_rule": "best accepted accuracy with coverage >= 0.50",
+  "study_line_met": false,
+  "val_accepted_accuracy": 0.6549295774647887,
+  "val_accepted_coverage": 0.5795918367346938,
+  "val_accepted": 142,
+  "fit_scope": "validation only"
+}

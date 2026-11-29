@@ -1,0 +1,24 @@
+{
+  "augmentation_control": "A2_current",
+  "candidate_id": "P5-S0_control_rbf_C100_g0.01_none",
+  "condition_id": "S0_control_rbf_C100_g0.01_none",
+  "feature_length": 156,
+  "feature_spec": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-06\\frozen\\feature_spec.json",
+  "feature_version": "v3",
+  "image_size": 256,
+  "label_map": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-06\\frozen\\label_map.json",
+  "model": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-06\\frozen\\model.joblib",
+  "retake_rule": "best accepted accuracy with coverage >= 0.50",
+  "retake_threshold": 0.44,
+  "seed": 42,
+  "source_phase": "phase-05-svm-optimization",
+  "svm": {
+    "C": 100.0,
+    "class_weight": null,
+    "gamma": 0.01,
+    "kernel": "rbf",
+    "probability": true
+  },
+  "validation_accuracy": 0.5387755102040817,
+  "validation_macro_f1": 0.47443749645258915
+}

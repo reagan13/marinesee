@@ -1,0 +1,104 @@
+{
+  "phase": "phase-04-feature-engineering",
+  "owner": "Agent 4",
+  "decision": "D-014 (Phase 4 authorization)",
+  "out_dir": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04",
+  "started_at": "2026-11-18T19:34:53Z",
+  "finished_at": "2026-11-18T19:35:07Z",
+  "cache": {
+    "source": "phase4_cache",
+    "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\features_cache.npz"
+  },
+  "commit": "4189a49a41b99ce345230cfa720020f7aa4654d8",
+  "winner": "F0_v3_control",
+  "recommendation": "Keep F0_v3_control for Phase 5: no candidate reaches the +0.005 validation macro-F1 threshold. Best alternative F7_morph_v4 delta -0.010171.",
+  "control_reproduction": true,
+  "all_checks_pass": true,
+  "test_rows_loaded": 0,
+  "conditions": {
+    "F0_v3_control": {
+      "val_accuracy": 0.5387755102040817,
+      "val_macro_f1": 0.47443749645258915,
+      "delta_vs_control": 0.0,
+      "feature_length": 156,
+      "fit_seconds": 0.247
+    },
+    "F1_color_only": {
+      "val_accuracy": 0.3795918367346939,
+      "val_macro_f1": 0.3621306415178664,
+      "delta_vs_control": -0.11230685493472276,
+      "feature_length": 102,
+      "fit_seconds": 0.228
+    },
+    "F2_texture_only": {
+      "val_accuracy": 0.3469387755102041,
+      "val_macro_f1": 0.2424244844136485,
+      "delta_vs_control": -0.23201301203894065,
+      "feature_length": 36,
+      "fit_seconds": 0.271
+    },
+    "F3_shape_only": {
+      "val_accuracy": 0.34285714285714286,
+      "val_macro_f1": 0.312142200869745,
+      "delta_vs_control": -0.16229529558284417,
+      "feature_length": 18,
+      "fit_seconds": 0.166
+    },
+    "F4_no_color": {
+      "val_accuracy": 0.3673469387755102,
+      "val_macro_f1": 0.2823646380903334,
+      "delta_vs_control": -0.19207285836225574,
+      "feature_length": 54,
+      "fit_seconds": 0.266
+    },
+    "F5_no_texture": {
+      "val_accuracy": 0.46938775510204084,
+      "val_macro_f1": 0.4276751286568607,
+      "delta_vs_control": -0.046762367795728454,
+      "feature_length": 120,
+      "fit_seconds": 0.211
+    },
+    "F6_no_shape": {
+      "val_accuracy": 0.4326530612244898,
+      "val_macro_f1": 0.3863659340900629,
+      "delta_vs_control": -0.08807156236252622,
+      "feature_length": 138,
+      "fit_seconds": 0.286
+    },
+    "F7_morph_v4": {
+      "val_accuracy": 0.5306122448979592,
+      "val_macro_f1": 0.4642668588840188,
+      "delta_vs_control": -0.01017063756857034,
+      "feature_length": 164,
+      "fit_seconds": 0.258
+    },
+    "F8_masked_bg_v3": {
+      "val_accuracy": 0.46122448979591835,
+      "val_macro_f1": 0.43294744149691333,
+      "delta_vs_control": -0.041490054955675815,
+      "feature_length": 156,
+      "fit_seconds": 0.283
+    },
+    "F9_select64_v3": {
+      "val_accuracy": 0.4489795918367347,
+      "val_macro_f1": 0.34606959165903123,
+      "delta_vs_control": -0.12836790479355792,
+      "feature_length": 64,
+      "fit_seconds": 0.221
+    },
+    "F10_pca32_v3": {
+      "val_accuracy": 0.42448979591836733,
+      "val_macro_f1": 0.35293803002254726,
+      "delta_vs_control": -0.12149946643004189,
+      "feature_length": 32,
+      "fit_seconds": 0.189
+    },
+    "F11_morph_select64_v4": {
+      "val_accuracy": 0.42857142857142855,
+      "val_macro_f1": 0.3524096650061566,
+      "delta_vs_control": -0.12202783144643253,
+      "feature_length": 64,
+      "fit_seconds": 0.167
+    }
+  }
+}

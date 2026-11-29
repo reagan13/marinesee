@@ -1,0 +1,354 @@
+{
+  "schema_version": "phase4-1.0",
+  "phase": "phase-04-feature-engineering",
+  "owner": "Agent 4",
+  "seed": 42,
+  "decision": "D-014 (Phase 4 authorization)",
+  "manifest_sha256": "6c073420a9f086e56c3df2e31a9cf8262129ef821135a240f474e32360a3eba8",
+  "split_fingerprint": "54502bc7fa7bac17ad75086fa685477cab1cd1489d36946451ea473f741127cf",
+  "test_rows_counted": 245,
+  "test_rows_loaded": 0,
+  "test_access": {
+    "accessed": false,
+    "decision": "locked (D-012/D-014)",
+    "note": "Test rows counted from the manifest only; no test image opened, loaded, featurized, or scored."
+  },
+  "decisions_cited": [
+    "D-003",
+    "D-004",
+    "D-008",
+    "D-012",
+    "D-014"
+  ],
+  "feature_source": "phase4_cache",
+  "val_features_digest": "e97debd3d697369e155b89ab65079b8883f38504dec728d63aa7530496ed396c",
+  "shared_file_hashes": {
+    "ml/src/features.py": "fe5d6bba6b096d5d2ec2e78d9eda6b23f5e057b28f66c5f5a66a187ad7b1214a",
+    "ml/src/leaf_focus.py": "8c57506f562f609856ce2650c8800ab2a1820f4eade880b81831f30165618faa",
+    "ml/src/preprocess.py": "f4aa279f3ca23a6e2c5696283a4d3c3c9edf84692f1c85da87cc483f9246fa3b"
+  },
+  "shared_files_status": {
+    "changed": [],
+    "pass": true
+  },
+  "validation_file_hashes": {
+    "checked": 245,
+    "mismatches": [],
+    "pass": true
+  },
+  "selector_probes": [
+    {
+      "condition_id": "F0_v3_control",
+      "applicable": false,
+      "passed": true
+    },
+    {
+      "condition_id": "F1_color_only",
+      "applicable": false,
+      "passed": true
+    },
+    {
+      "condition_id": "F2_texture_only",
+      "applicable": false,
+      "passed": true
+    },
+    {
+      "condition_id": "F3_shape_only",
+      "applicable": false,
+      "passed": true
+    },
+    {
+      "condition_id": "F4_no_color",
+      "applicable": false,
+      "passed": true
+    },
+    {
+      "condition_id": "F5_no_texture",
+      "applicable": false,
+      "passed": true
+    },
+    {
+      "condition_id": "F6_no_shape",
+      "applicable": false,
+      "passed": true
+    },
+    {
+      "condition_id": "F7_morph_v4",
+      "applicable": false,
+      "passed": true
+    },
+    {
+      "condition_id": "F8_masked_bg_v3",
+      "applicable": false,
+      "passed": true
+    },
+    {
+      "condition_id": "F9_select64_v3",
+      "applicable": true,
+      "method": "select",
+      "fit_rows": 1667,
+      "val_rows_used_for_fit": 0,
+      "fresh_train_only_matches_fitted": true,
+      "passed": true
+    },
+    {
+      "condition_id": "F10_pca32_v3",
+      "applicable": true,
+      "method": "pca",
+      "fit_rows": 1667,
+      "val_rows_used_for_fit": 0,
+      "fresh_train_only_matches_fitted": true,
+      "passed": true
+    },
+    {
+      "condition_id": "F11_morph_select64_v4",
+      "applicable": true,
+      "method": "select",
+      "fit_rows": 1667,
+      "val_rows_used_for_fit": 0,
+      "fresh_train_only_matches_fitted": true,
+      "passed": true
+    }
+  ],
+  "feature_parity": {
+    "checked": 36,
+    "failures": [],
+    "pass": true,
+    "indices": {
+      "train": [
+        0,
+        4,
+        15,
+        33,
+        571,
+        1141
+      ],
+      "val": [
+        0,
+        122,
+        244
+      ],
+      "a2": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "control_reproduction": {
+    "reference_path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-03\\conditions\\A2_current\\model.joblib",
+    "reference_metrics_path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-03\\conditions\\A2_current\\metrics.json",
+    "reference_metrics": {
+      "accuracy": 0.5387755102040817,
+      "macro_f1": 0.47443749645258915
+    },
+    "observed_metrics": {
+      "accuracy": 0.5387755102040817,
+      "macro_f1": 0.47443749645258915
+    },
+    "metric_matches": {
+      "accuracy": true,
+      "macro_f1": true
+    },
+    "model_arrays_match": {
+      "support_vectors": true,
+      "dual_coef": true,
+      "intercept": true,
+      "scaler_mean": true,
+      "scaler_scale": true
+    },
+    "predictions_match": true,
+    "passed": true
+  },
+  "checks": {
+    "manifest_hash_match": true,
+    "split_fingerprint_match": true,
+    "order_replay_membership_match": true,
+    "train_counts_match_manifest": true,
+    "val_counts_match_manifest": true,
+    "test_rows_counted_from_manifest": true,
+    "test_rows_loaded_zero": true,
+    "validation_hashes_match_manifest": true,
+    "no_test_key_in_phase3_cache": true,
+    "no_test_key_in_phase4_cache": true,
+    "no_test_metric_keys": true,
+    "same_svm_config": true,
+    "same_validation_labels": true,
+    "feature_specs_valid": true,
+    "condition_feature_lengths": true,
+    "feature_parity": true,
+    "selector_train_only": true,
+    "control_reproduction": true,
+    "v2_v3_unchanged": true,
+    "all_conditions_run": true,
+    "fixed_augmentation_control": true,
+    "schemas_valid": true,
+    "negative_schema_test": true,
+    "materiality_threshold_0.005": true,
+    "no_learned_representation": true,
+    "control_is_phase3_a2": true,
+    "all_pass": true
+  },
+  "all_pass": true,
+  "schema_results": {
+    "F0_v3_control": {
+      "run_record": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\conditions\\F0_v3_control\\run_record.json"
+      },
+      "metrics": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\conditions\\F0_v3_control\\metrics.json"
+      }
+    },
+    "F1_color_only": {
+      "run_record": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\conditions\\F1_color_only\\run_record.json"
+      },
+      "metrics": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\conditions\\F1_color_only\\metrics.json"
+      }
+    },
+    "F2_texture_only": {
+      "run_record": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\conditions\\F2_texture_only\\run_record.json"
+      },
+      "metrics": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\conditions\\F2_texture_only\\metrics.json"
+      }
+    },
+    "F3_shape_only": {
+      "run_record": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\conditions\\F3_shape_only\\run_record.json"
+      },
+      "metrics": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\conditions\\F3_shape_only\\metrics.json"
+      }
+    },
+    "F4_no_color": {
+      "run_record": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\conditions\\F4_no_color\\run_record.json"
+      },
+      "metrics": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\conditions\\F4_no_color\\metrics.json"
+      }
+    },
+    "F5_no_texture": {
+      "run_record": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\conditions\\F5_no_texture\\run_record.json"
+      },
+      "metrics": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\conditions\\F5_no_texture\\metrics.json"
+      }
+    },
+    "F6_no_shape": {
+      "run_record": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\conditions\\F6_no_shape\\run_record.json"
+      },
+      "metrics": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\conditions\\F6_no_shape\\metrics.json"
+      }
+    },
+    "F7_morph_v4": {
+      "run_record": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\conditions\\F7_morph_v4\\run_record.json"
+      },
+      "metrics": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\conditions\\F7_morph_v4\\metrics.json"
+      }
+    },
+    "F8_masked_bg_v3": {
+      "run_record": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\conditions\\F8_masked_bg_v3\\run_record.json"
+      },
+      "metrics": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\conditions\\F8_masked_bg_v3\\metrics.json"
+      }
+    },
+    "F9_select64_v3": {
+      "run_record": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\conditions\\F9_select64_v3\\run_record.json"
+      },
+      "metrics": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\conditions\\F9_select64_v3\\metrics.json"
+      }
+    },
+    "F10_pca32_v3": {
+      "run_record": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\conditions\\F10_pca32_v3\\run_record.json"
+      },
+      "metrics": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\conditions\\F10_pca32_v3\\metrics.json"
+      }
+    },
+    "F11_morph_select64_v4": {
+      "run_record": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\conditions\\F11_morph_select64_v4\\run_record.json"
+      },
+      "metrics": {
+        "valid": true,
+        "errors": [],
+        "path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-04\\conditions\\F11_morph_select64_v4\\metrics.json"
+      }
+    }
+  },
+  "negative_schema_test": {
+    "valid_record_accepted": true,
+    "valid_metrics_accepted": true,
+    "test_metrics_rejected": true,
+    "test_access_true_rejected": true,
+    "approved_status_rejected": true,
+    "test_metric_document_rejected": true,
+    "passed": true
+  },
+  "notes": [
+    "Test rows were counted from the manifest only; no test image was opened.",
+    "The A2_current augmentation plan is fixed across all feature conditions.",
+    "SelectKBest and PCA are fit on train rows only; probes refit on train and compare.",
+    "No learned or deep representation is used; all features are handcrafted."
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "method": "dHash (PIL 9x8 grayscale difference, on load_prepared output)",
+  "threshold_hamming": 8,
+  "selected_images_audited": 1632,
+  "groups_found": 9,
+  "cross_split_groups": 5,
+  "items_in_cross_split_groups": 10,
+  "same_label_groups": 8,
+  "cross_label_groups": 1,
+  "groups": [
+    {
+      "size": 2,
+      "splits": [
+        "test",
+        "train"
+      ],
+      "labels": [
+        "cymodocea_rotundata"
+      ],
+      "cross_split": true,
+      "items": [
+        {
+          "rel_path": "Cymodocea rotundata dataset/inaturalist/305211954_1_inat.jpg",
+          "split": "test",
+          "label_slug": "cymodocea_rotundata",
+          "file_sha256": "449fe561ca7d6fdcf6ff38afd83b4568fe4d367d8992f41bd411e74bc5a658fe",
+          "dhash": "9854087094148841664"
+        },
+        {
+          "rel_path": "Cymodocea rotundata dataset/inaturalist/305211954_2_inat.jpg",
+          "split": "train",
+          "label_slug": "cymodocea_rotundata",
+          "file_sha256": "4f52089a87ed4a7f8ef5acbabe167c63d61929019bd9458f52dc746dcb952d15",
+          "dhash": "16195199346730393792"
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "splits": [
+        "train",
+        "val"
+      ],
+      "labels": [
+        "enhalus_acoroides"
+      ],
+      "cross_split": true,
+      "items": [
+        {
+          "rel_path": "Enhalus acoroides dataset (all)/inaturalist/305510651_1_inat.jpg",
+          "split": "val",
+          "label_slug": "enhalus_acoroides",
+          "file_sha256": "6e72e4a1b9f2b6d542bedfacf42c74034eed65abbb9019962ea0e428e32fc965",
+          "dhash": "17361619335682521328"
+        },
+        {
+          "rel_path": "Enhalus acoroides dataset (all)/inaturalist/388635752_2_inat.jpg",
+          "split": "train",
+          "label_slug": "enhalus_acoroides",
+          "file_sha256": "71024f5f24e5b9fb823f95279a12b440101ce12d68c8a93a12a1bff1e98206a3",
+          "dhash": "17361650225085206752"
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "splits": [
+        "test",
+        "val"
+      ],
+      "labels": [
+        "enhalus_acoroides",
+        "halodule_uninervis"
+      ],
+      "cross_split": true,
+      "items": [
+        {
+          "rel_path": "Enhalus acoroides dataset (all)/inaturalist/330846955_1_inat.jpg",
+          "split": "test",
+          "label_slug": "enhalus_acoroides",
+          "file_sha256": "b90276f1c3fd1967ab9a1cacba78bc44884d219698faac4d3441a398037b8794",
+          "dhash": "17940362829348532464"
+        },
+        {
+          "rel_path": "Halodule uninervis dataset (all)/inaturalist/19727455_2_inat.jpg",
+          "split": "val",
+          "label_slug": "halodule_uninervis",
+          "file_sha256": "29bfc1865f17c5a0b15d04c1cd4f6dfccc17dbb7a22306109ceb72e41c9566c8",
+          "dhash": "17357137881242591456"
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "splits": [
+        "test",
+        "train"
+      ],
+      "labels": [
+        "halodule_uninervis"
+      ],
+      "cross_split": true,
+      "items": [
+        {
+          "rel_path": "Halodule uninervis dataset (all)/inaturalist/3333842_3_inat.jpg",
+          "split": "test",
+          "label_slug": "halodule_uninervis",
+          "file_sha256": "1ed19411dfb0556dee76cab0e1327c1527970b58f495d3ba12bb0eba471fc3fa",
+          "dhash": "11583399533169740812"
+        },
+        {
+          "rel_path": "Halodule uninervis dataset (all)/inaturalist/3333842_4_inat.jpg",
+          "split": "train",
+          "label_slug": "halodule_uninervis",
+          "file_sha256": "37bc9315f589219613e44779b41dc0c1aa85f42d9ae75c73b2000a4b1193ca14",
+          "dhash": "11574462698372599309"
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "splits": [
+        "train",
+        "val"
+      ],
+      "labels": [
+        "syringodium_isoetifolium"
+      ],
+      "cross_split": true,
+      "items": [
+        {
+          "rel_path": "Syringodium isoetifolium dataset (all)/inaturalist/66131775_1_inat.jpeg",
+          "split": "train",
+          "label_slug": "syringodium_isoetifolium",
+          "file_sha256": "071fc0d076233b1f89296c664f374cdbc3715a73ce253c3f40669c57f3bd4c79",
+          "dhash": "72976009901510283"
+        },
+        {
+          "rel_path": "Syringodium isoetifolium dataset (all)/inaturalist/66131775_2_inat.jpeg",
+          "split": "val",
+          "label_slug": "syringodium_isoetifolium",
+          "file_sha256": "e258a316a47a506066628e1d7aa7588b76b116a0db2820530ce5e56fb5b1ff1d",
+          "dhash": "72984805995581067"
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "splits": [
+        "train"
+      ],
+      "labels": [
+        "enhalus_acoroides"
+      ],
+      "cross_split": false,
+      "items": [
+        {
+          "rel_path": "Enhalus acoroides dataset (all)/inaturalist/25045116_1_inat.jpg",
+          "split": "train",
+          "label_slug": "enhalus_acoroides",
+          "file_sha256": "5d92f167e6cf33509dabf5ebe6926ba3e0973f0dd4f55505f8b268276707a248",
+          "dhash": "10237584130264558644"
+        },
+        {
+          "rel_path": "Enhalus acoroides dataset (all)/inaturalist/25045116_2_inat.jpg",
+          "split": "train",
+          "label_slug": "enhalus_acoroides",
+          "file_sha256": "e4761ceed38dd85904c6f2570a576e932b0280aa5a4fb7fefba6557fa84e17de",
+          "dhash": "10246872804496354356"
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "splits": [
+        "train"
+      ],
+      "labels": [
+        "halodule_uninervis"
+      ],
+      "cross_split": false,
+      "items": [
+        {
+          "rel_path": "Halodule uninervis dataset (all)/inaturalist/3333842_1_inat.jpg",
+          "split": "train",
+          "label_slug": "halodule_uninervis",
+          "file_sha256": "53421a5a6d2d64352e63e2fec833fd300a69a187557089115ee867e68b00a954",
+          "dhash": "1153012293565579780"
+        },
+        {
+          "rel_path": "Halodule uninervis dataset (all)/inaturalist/3333842_2_inat.jpg",
+          "split": "train",
+          "label_slug": "halodule_uninervis",
+          "file_sha256": "4ac26004c064f99ddc3e454e7767b22c3fe945077cbe41339b242d9045c608be",
+          "dhash": "2483319818322436"
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "splits": [
+        "train"
+      ],
+      "labels": [
+        "halophila_ovalis"
+      ],
+      "cross_split": false,
+      "items": [
+        {
+          "rel_path": "Halophila ovalis dataset (all)/inaturalist/160874731_1_inat.jpg",
+          "split": "train",
+          "label_slug": "halophila_ovalis",
+          "file_sha256": "47412c3956593214198a202b1f1e756595b67ae622674ffbed0c4dbe63abc1ae",
+          "dhash": "1156610460921137071"
+        },
+        {
+          "rel_path": "Halophila ovalis dataset (all)/inaturalist/160874731_2_inat.jpg",
+          "split": "train",
+          "label_slug": "halophila_ovalis",
+          "file_sha256": "6fa42748da7a6b288d9ab7e769cbbe0f19436ff9e503f233e4af6512c7f20375",
+          "dhash": "1235423454400136879"
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "splits": [
+        "train"
+      ],
+      "labels": [
+        "syringodium_isoetifolium"
+      ],
+      "cross_split": false,
+      "items": [
+        {
+          "rel_path": "Syringodium isoetifolium dataset (all)/inaturalist/318023294_1_inat.jpg",
+          "split": "train",
+          "label_slug": "syringodium_isoetifolium",
+          "file_sha256": "82a83b7863a2dd8362548fa73980a83982a75b42fd4191179975d14bc03bddd3",
+          "dhash": "4064045026539615757"
+        },
+        {
+          "rel_path": "Syringodium isoetifolium dataset (all)/inaturalist/318023294_2_inat.jpg",
+          "split": "train",
+          "label_slug": "syringodium_isoetifolium",
+          "file_sha256": "ff011edd5d3d607a367f3a8129ab44791503ddf258a82fc748bbbfc75fa86deb",
+          "dhash": "9812331364611405325"
+        }
+      ]
+    }
+  ],
+  "groups_truncated": 0,
+  "manifest_sha256": "6c073420a9f086e56c3df2e31a9cf8262129ef821135a240f474e32360a3eba8",
+  "split_fingerprint": "54502bc7fa7bac17ad75086fa685477cab1cd1489d36946451ea473f741127cf",
+  "audited_at": "2026-11-18T15:28:01Z",
+  "source_manifest": "ml\\artifacts\\candidates\\phase-01\\split_manifest.json",
+  "decision_reference": "D-003",
+  "note": "Report only. No split changed. Cross-split groups are leakage candidates; D-003 remains open until a group-aware split is approved."
+}

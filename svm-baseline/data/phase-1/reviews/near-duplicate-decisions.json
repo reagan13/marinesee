@@ -1,0 +1,32 @@
+﻿[
+    {
+        "left":  "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/151309153_2_inat.jpeg",
+        "right":  "assets/species/Seagrass/Enhalus acoroides dataset (all)/inaturalist/285933494_1_inat.jpg",
+        "decision":  "different_photos",
+        "notes":  "Blade arrangements, water color, and framing differ."
+    },
+    {
+        "left":  "assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/11418353_1_inat.png",
+        "right":  "assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/11418352_1_inat.png",
+        "decision":  "hold_cross_label_same_capture",
+        "notes":  "The same foreground animal and surrounding plants appear in both photos under different candidate labels. Confirm the target and label before use."
+    },
+    {
+        "left":  "assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/163938137_2_inat.jpg",
+        "right":  "assets/species/Seagrass/Halophila ovalis dataset (all)/inaturalist/163938211_1_inat.jpg",
+        "decision":  "same_capture",
+        "notes":  "The plant and substrate pattern match across the two images."
+    },
+    {
+        "left":  "assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/144060919_2_inat.jpeg",
+        "right":  "assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/259611861_1_inat.jpg",
+        "decision":  "same_capture",
+        "notes":  "The blade, waterline, and background line up across the two images."
+    },
+    {
+        "left":  "assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/264076531_1_inat.jpeg",
+        "right":  "assets/species/Seagrass/Thalassia hemprichii dataset (all)/inaturalist/265149275_1_inat.jpg",
+        "decision":  "same_capture",
+        "notes":  "The rock and leaf pattern match across the two images."
+    }
+]

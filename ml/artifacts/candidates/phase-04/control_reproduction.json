@@ -1,0 +1,25 @@
+{
+  "reference_path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-03\\conditions\\A2_current\\model.joblib",
+  "reference_metrics_path": "D:\\pepot\\marinesee\\ml\\artifacts\\candidates\\phase-03\\conditions\\A2_current\\metrics.json",
+  "reference_metrics": {
+    "accuracy": 0.5387755102040817,
+    "macro_f1": 0.47443749645258915
+  },
+  "observed_metrics": {
+    "accuracy": 0.5387755102040817,
+    "macro_f1": 0.47443749645258915
+  },
+  "metric_matches": {
+    "accuracy": true,
+    "macro_f1": true
+  },
+  "model_arrays_match": {
+    "support_vectors": true,
+    "dual_coef": true,
+    "intercept": true,
+    "scaler_mean": true,
+    "scaler_scale": true
+  },
+  "predictions_match": true,
+  "passed": true
+}

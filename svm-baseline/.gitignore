@@ -1,0 +1,14 @@
+/data/raw/
+/data/processed/
+/artifacts/**/*.joblib
+/artifacts/**/*.pkl
+/artifacts/**/*.npz
+
+# Rebuildable audit inventories
+/data/phase-1/*.json
+/data/audit/labels/cache/
+/data/audit/pilots/plant-region-features.npz
+
+# Local audit environment
+/.audit-venv/
+

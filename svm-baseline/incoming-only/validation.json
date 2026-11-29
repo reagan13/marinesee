@@ -1,0 +1,354 @@
+[
+  {
+    "index": 0,
+    "settings": {
+      "kernel": "linear",
+      "C": 0.1,
+      "gamma": null,
+      "class_weight": null
+    },
+    "accuracy": 0.6926926926926927,
+    "macro_f1": 0.6588003885781907
+  },
+  {
+    "index": 1,
+    "settings": {
+      "kernel": "linear",
+      "C": 0.1,
+      "gamma": null,
+      "class_weight": "balanced"
+    },
+    "accuracy": 0.6946946946946947,
+    "macro_f1": 0.6594133888787703
+  },
+  {
+    "index": 2,
+    "settings": {
+      "kernel": "linear",
+      "C": 1,
+      "gamma": null,
+      "class_weight": null
+    },
+    "accuracy": 0.6896896896896897,
+    "macro_f1": 0.6542972707041739
+  },
+  {
+    "index": 3,
+    "settings": {
+      "kernel": "linear",
+      "C": 1,
+      "gamma": null,
+      "class_weight": "balanced"
+    },
+    "accuracy": 0.6886886886886887,
+    "macro_f1": 0.6537695276855691
+  },
+  {
+    "index": 4,
+    "settings": {
+      "kernel": "linear",
+      "C": 10,
+      "gamma": null,
+      "class_weight": null
+    },
+    "accuracy": 0.6896896896896897,
+    "macro_f1": 0.6542972707041739
+  },
+  {
+    "index": 5,
+    "settings": {
+      "kernel": "linear",
+      "C": 10,
+      "gamma": null,
+      "class_weight": "balanced"
+    },
+    "accuracy": 0.6896896896896897,
+    "macro_f1": 0.6542972707041739
+  },
+  {
+    "index": 6,
+    "settings": {
+      "kernel": "linear",
+      "C": 100,
+      "gamma": null,
+      "class_weight": null
+    },
+    "accuracy": 0.6896896896896897,
+    "macro_f1": 0.6542972707041739
+  },
+  {
+    "index": 7,
+    "settings": {
+      "kernel": "linear",
+      "C": 100,
+      "gamma": null,
+      "class_weight": "balanced"
+    },
+    "accuracy": 0.6896896896896897,
+    "macro_f1": 0.6542972707041739
+  },
+  {
+    "index": 8,
+    "settings": {
+      "kernel": "rbf",
+      "C": 0.1,
+      "gamma": 0.0001,
+      "class_weight": null
+    },
+    "accuracy": 0.3923923923923924,
+    "macro_f1": 0.20652228871440195
+  },
+  {
+    "index": 9,
+    "settings": {
+      "kernel": "rbf",
+      "C": 0.1,
+      "gamma": 0.0001,
+      "class_weight": "balanced"
+    },
+    "accuracy": 0.35535535535535534,
+    "macro_f1": 0.27066694720054973
+  },
+  {
+    "index": 10,
+    "settings": {
+      "kernel": "rbf",
+      "C": 0.1,
+      "gamma": 0.001,
+      "class_weight": null
+    },
+    "accuracy": 0.5395395395395396,
+    "macro_f1": 0.39881795401142717
+  },
+  {
+    "index": 11,
+    "settings": {
+      "kernel": "rbf",
+      "C": 0.1,
+      "gamma": 0.001,
+      "class_weight": "balanced"
+    },
+    "accuracy": 0.5495495495495496,
+    "macro_f1": 0.48996244276819706
+  },
+  {
+    "index": 12,
+    "settings": {
+      "kernel": "rbf",
+      "C": 0.1,
+      "gamma": 0.01,
+      "class_weight": null
+    },
+    "accuracy": 0.22122122122122123,
+    "macro_f1": 0.05101778718491264
+  },
+  {
+    "index": 13,
+    "settings": {
+      "kernel": "rbf",
+      "C": 0.1,
+      "gamma": 0.01,
+      "class_weight": "balanced"
+    },
+    "accuracy": 0.2042042042042042,
+    "macro_f1": 0.15472609812768942
+  },
+  {
+    "index": 14,
+    "settings": {
+      "kernel": "rbf",
+      "C": 1,
+      "gamma": 0.0001,
+      "class_weight": null
+    },
+    "accuracy": 0.5775775775775776,
+    "macro_f1": 0.44428974665029153
+  },
+  {
+    "index": 15,
+    "settings": {
+      "kernel": "rbf",
+      "C": 1,
+      "gamma": 0.0001,
+      "class_weight": "balanced"
+    },
+    "accuracy": 0.5795795795795796,
+    "macro_f1": 0.5280264104802906
+  },
+  {
+    "index": 16,
+    "settings": {
+      "kernel": "rbf",
+      "C": 1,
+      "gamma": 0.001,
+      "class_weight": null
+    },
+    "accuracy": 0.7307307307307307,
+    "macro_f1": 0.6762917703967714
+  },
+  {
+    "index": 17,
+    "settings": {
+      "kernel": "rbf",
+      "C": 1,
+      "gamma": 0.001,
+      "class_weight": "balanced"
+    },
+    "accuracy": 0.7137137137137137,
+    "macro_f1": 0.685827242701842
+  },
+  {
+    "index": 18,
+    "settings": {
+      "kernel": "rbf",
+      "C": 1,
+      "gamma": 0.01,
+      "class_weight": null
+    },
+    "accuracy": 0.6016016016016016,
+    "macro_f1": 0.4878740854106433
+  },
+  {
+    "index": 19,
+    "settings": {
+      "kernel": "rbf",
+      "C": 1,
+      "gamma": 0.01,
+      "class_weight": "balanced"
+    },
+    "accuracy": 0.5745745745745746,
+    "macro_f1": 0.49441730001397677
+  },
+  {
+    "index": 20,
+    "settings": {
+      "kernel": "rbf",
+      "C": 10,
+      "gamma": 0.0001,
+      "class_weight": null
+    },
+    "accuracy": 0.7217217217217218,
+    "macro_f1": 0.6734710993100419
+  },
+  {
+    "index": 21,
+    "settings": {
+      "kernel": "rbf",
+      "C": 10,
+      "gamma": 0.0001,
+      "class_weight": "balanced"
+    },
+    "accuracy": 0.6996996996996997,
+    "macro_f1": 0.6654640561621847
+  },
+  {
+    "index": 22,
+    "settings": {
+      "kernel": "rbf",
+      "C": 10,
+      "gamma": 0.001,
+      "class_weight": null
+    },
+    "accuracy": 0.7797797797797797,
+    "macro_f1": 0.7493524580375023
+  },
+  {
+    "index": 23,
+    "settings": {
+      "kernel": "rbf",
+      "C": 10,
+      "gamma": 0.001,
+      "class_weight": "balanced"
+    },
+    "accuracy": 0.7757757757757757,
+    "macro_f1": 0.7497842265604122
+  },
+  {
+    "index": 24,
+    "settings": {
+      "kernel": "rbf",
+      "C": 10,
+      "gamma": 0.01,
+      "class_weight": null
+    },
+    "accuracy": 0.6206206206206206,
+    "macro_f1": 0.5230266099088658
+  },
+  {
+    "index": 25,
+    "settings": {
+      "kernel": "rbf",
+      "C": 10,
+      "gamma": 0.01,
+      "class_weight": "balanced"
+    },
+    "accuracy": 0.6206206206206206,
+    "macro_f1": 0.5230266099088658
+  },
+  {
+    "index": 26,
+    "settings": {
+      "kernel": "rbf",
+      "C": 100,
+      "gamma": 0.0001,
+      "class_weight": null
+    },
+    "accuracy": 0.7447447447447447,
+    "macro_f1": 0.7137795444939181
+  },
+  {
+    "index": 27,
+    "settings": {
+      "kernel": "rbf",
+      "C": 100,
+      "gamma": 0.0001,
+      "class_weight": "balanced"
+    },
+    "accuracy": 0.7387387387387387,
+    "macro_f1": 0.706658505938528
+  },
+  {
+    "index": 28,
+    "settings": {
+      "kernel": "rbf",
+      "C": 100,
+      "gamma": 0.001,
+      "class_weight": null
+    },
+    "accuracy": 0.7727727727727728,
+    "macro_f1": 0.7467577373376897
+  },
+  {
+    "index": 29,
+    "settings": {
+      "kernel": "rbf",
+      "C": 100,
+      "gamma": 0.001,
+      "class_weight": "balanced"
+    },
+    "accuracy": 0.7727727727727728,
+    "macro_f1": 0.7467577373376897
+  },
+  {
+    "index": 30,
+    "settings": {
+      "kernel": "rbf",
+      "C": 100,
+      "gamma": 0.01,
+      "class_weight": null
+    },
+    "accuracy": 0.6206206206206206,
+    "macro_f1": 0.5230266099088658
+  },
+  {
+    "index": 31,
+    "settings": {
+      "kernel": "rbf",
+      "C": 100,
+      "gamma": 0.01,
+      "class_weight": "balanced"
+    },
+    "accuracy": 0.6206206206206206,
+    "macro_f1": 0.5230266099088658
+  }
+]

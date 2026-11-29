@@ -1,0 +1,219 @@
+{
+  "all_pass": true,
+  "checks": [
+    {
+      "check": "artifact_files_present",
+      "detail": [
+        "artifact_manifest.json",
+        "checks.json",
+        "feature_spec.json",
+        "label_map.json",
+        "metrics.json",
+        "provenance.json",
+        "run_summary.json",
+        "svm_seagrass_v3.joblib",
+        "threshold.json"
+      ],
+      "pass": true
+    },
+    {
+      "check": "artifact_manifest_hashes",
+      "detail": {
+        "feature_spec.json": {
+          "bytes": 2302,
+          "sha256": "d9eacbf0a73058119891ad1113bfa271aa6f6cc2ef7950cc9da50bfa5fccaaee"
+        },
+        "label_map.json": {
+          "bytes": 247,
+          "sha256": "2277c0c1b917f6277b438be3606a2e1d5d74680de990e446385541768a256216"
+        },
+        "metrics.json": {
+          "bytes": 4187,
+          "sha256": "a20547490073827e14d05f48934c2d1630279c6c22d898d8518ad0a6fa38a32e"
+        },
+        "provenance.json": {
+          "bytes": 2575,
+          "sha256": "c196ac32cca67fb5c25cc57ca7dacf6af8ed5c2b4c4ebbdb6a5e90d6f7174475"
+        },
+        "svm_seagrass_v3.joblib": {
+          "bytes": 2090601,
+          "sha256": "a38aa57811f16484aa0dafb7bb7dae75e83a4236196b7a13e1c033d58ab58f7c"
+        },
+        "threshold.json": {
+          "bytes": 283,
+          "sha256": "89fc8257dcc0d25cfedb537f440f3aea013a0abcca0dda8f1b44b54f1059d766"
+        }
+      },
+      "pass": true
+    },
+    {
+      "check": "source_freeze_matches",
+      "detail": "461187652363f354e85762684775ccc15b470d6f7376287473cd179abe3770f4",
+      "pass": true
+    },
+    {
+      "check": "model_bytes_exact",
+      "detail": "a38aa57811f16484aa0dafb7bb7dae75e83a4236196b7a13e1c033d58ab58f7c",
+      "pass": true
+    },
+    {
+      "check": "feature_spec_exact",
+      "detail": "v3",
+      "pass": true
+    },
+    {
+      "check": "label_map_exact",
+      "detail": {
+        "0": "cymodocea_rotundata",
+        "1": "cymodocea_serrulata",
+        "2": "enhalus_acoroides",
+        "3": "halodule_pinifolia",
+        "4": "halodule_uninervis",
+        "5": "halophila_minor",
+        "6": "halophila_ovalis",
+        "7": "syringodium_isoetifolium"
+      },
+      "pass": true
+    },
+    {
+      "check": "feature_length",
+      "detail": 156,
+      "pass": true
+    },
+    {
+      "check": "clean_process_load",
+      "detail": 156,
+      "pass": true
+    },
+    {
+      "check": "classes_match",
+      "detail": [
+        "cymodocea_rotundata",
+        "cymodocea_serrulata",
+        "enhalus_acoroides",
+        "halodule_pinifolia",
+        "halodule_uninervis",
+        "halophila_minor",
+        "halophila_ovalis",
+        "syringodium_isoetifolium"
+      ],
+      "pass": true
+    },
+    {
+      "check": "feature_vector_length",
+      "detail": [
+        156
+      ],
+      "pass": true
+    },
+    {
+      "check": "model_input_length",
+      "detail": 156,
+      "pass": true
+    },
+    {
+      "check": "probability_sum",
+      "detail": 0.9999999999999998,
+      "pass": true
+    },
+    {
+      "check": "api_identify_status",
+      "detail": 200,
+      "pass": true
+    },
+    {
+      "check": "api_success_keys",
+      "detail": [
+        "data",
+        "success"
+      ],
+      "pass": true
+    },
+    {
+      "check": "api_data_keys",
+      "detail": [
+        "confidence",
+        "low_confidence",
+        "slug",
+        "top"
+      ],
+      "pass": true
+    },
+    {
+      "check": "api_slug",
+      "detail": "cymodocea_rotundata",
+      "pass": true
+    },
+    {
+      "check": "api_confidence",
+      "detail": 0.4202083369375733,
+      "pass": true
+    },
+    {
+      "check": "api_low_confidence",
+      "detail": true,
+      "pass": true
+    },
+    {
+      "check": "api_top3",
+      "detail": [
+        {
+          "p": 0.4202083369375733,
+          "slug": "cymodocea_rotundata"
+        },
+        {
+          "p": 0.22024996062766744,
+          "slug": "halophila_ovalis"
+        },
+        {
+          "p": 0.1299540039806548,
+          "slug": "enhalus_acoroides"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "check": "api_threshold",
+      "detail": 0.44,
+      "pass": true
+    },
+    {
+      "check": "health_default_v2",
+      "detail": "svm_v2",
+      "pass": true
+    },
+    {
+      "check": "error_empty",
+      "detail": "empty body",
+      "pass": true
+    },
+    {
+      "check": "error_oversize",
+      "detail": "oversize body",
+      "pass": true
+    },
+    {
+      "check": "error_unreadable",
+      "detail": "invalid image",
+      "pass": true
+    },
+    {
+      "check": "app_parser_contract",
+      "detail": "api_classifier.dart",
+      "pass": true
+    },
+    {
+      "check": "baseline_artifacts_unchanged",
+      "detail": "v1/v2 hashes",
+      "pass": true
+    },
+    {
+      "check": "official_test_not_rerun",
+      "detail": 1,
+      "pass": true
+    }
+  ],
+  "owner": "Agent 7",
+  "phase": "phase-07-integration",
+  "schema_version": "phase7-1.0"
+}

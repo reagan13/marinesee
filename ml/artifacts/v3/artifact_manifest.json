@@ -1,0 +1,31 @@
+{
+  "artifact_version": "v3",
+  "files": {
+    "feature_spec.json": {
+      "bytes": 2302,
+      "sha256": "d9eacbf0a73058119891ad1113bfa271aa6f6cc2ef7950cc9da50bfa5fccaaee"
+    },
+    "label_map.json": {
+      "bytes": 247,
+      "sha256": "2277c0c1b917f6277b438be3606a2e1d5d74680de990e446385541768a256216"
+    },
+    "metrics.json": {
+      "bytes": 4187,
+      "sha256": "a20547490073827e14d05f48934c2d1630279c6c22d898d8518ad0a6fa38a32e"
+    },
+    "provenance.json": {
+      "bytes": 2575,
+      "sha256": "c196ac32cca67fb5c25cc57ca7dacf6af8ed5c2b4c4ebbdb6a5e90d6f7174475"
+    },
+    "svm_seagrass_v3.joblib": {
+      "bytes": 2090601,
+      "sha256": "a38aa57811f16484aa0dafb7bb7dae75e83a4236196b7a13e1c033d58ab58f7c"
+    },
+    "threshold.json": {
+      "bytes": 283,
+      "sha256": "89fc8257dcc0d25cfedb537f440f3aea013a0abcca0dda8f1b44b54f1059d766"
+    }
+  },
+  "schema_version": "phase7-1.0",
+  "source_freeze_sha256": "461187652363f354e85762684775ccc15b470d6f7376287473cd179abe3770f4"
+}

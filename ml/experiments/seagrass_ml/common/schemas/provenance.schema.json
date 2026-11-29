@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Phase 1 Provenance",
+  "type": "object",
+  "required": [
+    "schema_version", "commit", "branch", "phase", "data_root",
+    "manifest_sha256", "split_fingerprint", "seed", "feature_version",
+    "config", "counts", "environment", "shared_files_unchanged",
+    "test_access_decision", "recorded_at", "started_at", "finished_at"
+  ],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "commit": {"type": "string"},
+    "branch": {"type": "string"},
+    "phase": {"type": "string"},
+    "data_root": {"type": "string"},
+    "manifest_sha256": {"type": "string"},
+    "split_fingerprint": {"type": "string"},
+    "seed": {"type": "integer"},
+    "feature_version": {"type": "string"},
+    "test_access_decision": {"type": "string"},
+    "recorded_at": {"type": "string"},
+    "started_at": {"type": "string"},
+    "finished_at": {"type": "string"},
+    "run_id": {"type": "string"},
+    "config": {
+      "type": "object",
+      "required": ["max_per_class", "variant", "image_size", "augment", "selection"],
+      "properties": {
+        "max_per_class": {"type": "integer"},
+        "variant": {"type": "string"},
+        "image_size": {"type": "integer"},
+        "augment": {"type": "object"},
+        "selection": {"type": "object"}
+      }
+    },
+    "counts": {
+      "type": "object",
+      "required": [
+        "listed", "kept", "skipped", "duplicates_dropped", "after_cap",
+        "n_train_real", "n_train_augmented", "n_val", "n_test",
+        "train_real_counts", "train_class_counts"
+      ],
+      "properties": {
+        "listed": {"type": "integer"},
+        "kept": {"type": "integer"},
+        "skipped": {"type": "integer"},
+        "duplicates_dropped": {"type": "integer"},
+        "after_cap": {"type": "integer"},
+        "n_train_real": {"type": "integer"},
+        "n_train_augmented": {"type": "integer"},
+        "n_val": {"type": "integer"},
+        "n_test": {"type": "integer"},
+        "train_real_counts": {"type": "object", "additionalProperties": {"type": "integer"}},
+        "train_class_counts": {"type": "object", "additionalProperties": {"type": "integer"}}
+      }
+    },
+    "environment": {
+      "type": "object",
+      "required": ["python", "platform", "numpy", "sklearn", "skimage", "scipy", "PIL", "joblib", "tqdm"],
+      "properties": {
+        "python": {"type": "string"},
+        "platform": {"type": "string"},
+        "numpy": {"type": "string"},
+        "sklearn": {"type": "string"},
+        "skimage": {"type": "string"},
+        "scipy": {"type": "string"},
+        "PIL": {"type": "string"},
+        "joblib": {"type": "string"},
+        "tqdm": {"type": "string"}
+      }
+    },
+    "shared_files_unchanged": {"type": "boolean"},
+    "artifact_paths": {
+      "type": "object",
+      "required": ["model", "label_map", "feature_spec", "metrics", "manifest"],
+      "properties": {
+        "model": {"type": "string"},
+        "label_map": {"type": "string"},
+        "feature_spec": {"type": "string"},
+        "metrics": {"type": "string"},
+        "manifest": {"type": "string"}
+      }
+    },
+    "notes": {"type": "array", "items": {"type": "string"}}
+  }
+}

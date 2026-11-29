@@ -1,0 +1,38 @@
+{
+  "schema_version": "phase3-1.0",
+  "phase": "phase-03-augmentation",
+  "condition_id": "A1_none",
+  "family": "none",
+  "seed": 42,
+  "source_split": "train",
+  "max_copies_per_photo": 0,
+  "stop_count": 0,
+  "requested_per_class": {
+    "cymodocea_rotundata": 0,
+    "cymodocea_serrulata": 0,
+    "enhalus_acoroides": 0,
+    "halodule_pinifolia": 0,
+    "halodule_uninervis": 0,
+    "halophila_minor": 0,
+    "halophila_ovalis": 0,
+    "syringodium_isoetifolium": 0
+  },
+  "achieved_per_class": {},
+  "reachable_per_class": {
+    "cymodocea_rotundata": true,
+    "cymodocea_serrulata": true,
+    "enhalus_acoroides": true,
+    "halodule_pinifolia": true,
+    "halodule_uninervis": true,
+    "halophila_minor": true,
+    "halophila_ovalis": true,
+    "syringodium_isoetifolium": true
+  },
+  "copy_budget": 3426,
+  "kinds_by_copy": {},
+  "test_access": {
+    "accessed": false,
+    "decision": "locked (D-012/D-013)"
+  },
+  "copies": []
+}
